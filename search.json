@@ -60,7 +60,21 @@
     "href": "projects/shinkansen-map.html#shinkansen-lines-and-train-types",
     "title": "Mapping Japan’s Shinkansen Network",
     "section": "Shinkansen lines and train types",
-    "text": "Shinkansen lines and train types\nTrain types as of December 2026. Inspection trains are not included.\n\n\n\n\n\n\n\nLine\nRoute\nTrain types\n\n\n\n\nTokaido\nTokyo – Shin-Osaka\nN700S; N700A\n\n\nSanyo\nShin-Osaka – Hakata\nN700S; N700A; N700; 700\n\n\nKyushu\nHakata – Kagoshima-Chuo\nN700 (7000/8000); 800\n\n\nNishi-Kyushu\nTakeo-Onsen – Nagasaki\nN700S (8000)\n\n\nTohoku\nTokyo – Shin-Aomori\nE5; H5; E6 (coupled with Komachi); E8 (coupled with Tsubasa); E2 (limited)\n\n\nJoetsu\nOmiya – Niigata\nE7\n\n\nHokuriku\nTakasaki – Tsuruga\nE7; W7\n\n\nHokkaido\nShin-Aomori – Shin-Hakodate-Hokuto\nH5; E5\n\n\nAkita\nMorioka – Akita\nE6\n\n\nYamagata\nFukushima – Shinjo\nE8"
+    "text": "Shinkansen lines and train types\nTrain types as of December 2026. Inspection trains are not included.\n\n\n\n\n\n\n\nLine\nRoute\nTrain types\n\n\n\n\nTokaido\nTokyo – Shin-Osaka\nN700S; N700A\n\n\nSanyo\nShin-Osaka – Hakata\nN700S; N700A; N700; 700\n\n\nKyushu\nHakata – Kagoshima-Chuo\nN700 (7000/8000); 800\n\n\nNishi-Kyushu\nTakeo-Onsen – Nagasaki\nN700S (8000)\n\n\nTohoku\nTokyo – Shin-Aomori\nE5; H5; E6 (Komachi; coupled with E5); E8 (Tsubasa; coupled with E5); E2 (limited)\n\n\nJoetsu\nOmiya – Niigata\nE7\n\n\nHokuriku\nTakasaki – Tsuruga\nE7; W7\n\n\nHokkaido\nShin-Aomori – Shin-Hakodate-Hokuto\nH5; E5\n\n\nAkita\nMorioka – Akita\nE6\n\n\nYamagata\nFukushima – Shinjo\nE8"
+  },
+  {
+    "objectID": "projects/shinkansen-map.html#train-gallery",
+    "href": "projects/shinkansen-map.html#train-gallery",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Train gallery",
+    "text": "Train gallery\n\n\n\n\n\n\nN700S (Tokaido, Sanyo, Nishi-Kyushu). Photo: MaedaAkihiko, CC BY-SA 4.0\n\n\n\n\n\n\n\n800 series (Kyushu). Photo: MK Products, CC BY-SA 4.0\n\n\n\n\n\n\n\nE5 (Tohoku, Hokkaido). Photo: Gzzz, CC BY-SA 4.0\n\n\n\n\n\n\n\n\n\nE7 (Joetsu, Hokuriku). Photo: Toki200, CC BY-SA 4.0\n\n\n\n\n\n\n\nE6 (Akita). Photo: MaedaAkihiko, CC BY-SA 4.0\n\n\n\n\n\n\n\nE8 (Yamagata). Photo: 掬茶, CC BY-SA 4.0"
+  },
+  {
+    "objectID": "projects/shinkansen-map.html#workflow",
+    "href": "projects/shinkansen-map.html#workflow",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Workflow",
+    "text": "Workflow\n\n\n\n\n\n\nflowchart LR\n    A[N02 railway data&lt;br&gt;MLIT Japan] --&gt; B[Filter Shinkansen&lt;br&gt;+ Akita & Yamagata]\n    B --&gt; C[Simplify geometry&lt;br&gt;shinkansen.geojson]\n    D[train_types.csv&lt;br&gt;Dec 2026] --&gt; E[Attribute join]\n    C --&gt; E\n    E --&gt; F[Interactive map&lt;br&gt;Folium]\n    D --&gt; G[Table]"
   },
   {
     "objectID": "projects/shinkansen-map.html#map",
@@ -109,6 +123,6 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
   }
 ]
