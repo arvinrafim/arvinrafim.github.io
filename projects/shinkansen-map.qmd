@@ -3,6 +3,7 @@ title: "Mapping Japan's Shinkansen Network"
 description: "An interactive map of Japan's high-speed rail lines and the train types running on each line."
 date: 2026-12-06
 categories: [Transportation, Web Map, Python]
+image: ../images/shinkansen-cover.png
 draft: false
 ---
 
@@ -34,6 +35,34 @@ table = pd.read_csv("../data/train_types.csv")
 table.columns = ["Line", "Route", "Train types"]
 table.style.hide(axis="index")
 ```
+
+## Train gallery
+
+::: {layout-ncol=3}
+![N700S (Tokaido, Sanyo, Nishi-Kyushu). Photo: [MaedaAkihiko](https://commons.wikimedia.org/wiki/File:Series-N700S-J2.jpg), CC BY-SA 4.0](../images/trains/n700s.jpg){fig-alt="N700S Shinkansen train"}
+
+![800 series (Kyushu). Photo: [MK Products](https://commons.wikimedia.org/wiki/File:Kyushu_Shinkansen_800_series_Shin-Minamata_20041123.jpg), CC BY-SA 4.0](../images/trains/800.jpg){fig-alt="800 series Shinkansen train"}
+
+![E5 (Tohoku, Hokkaido). Photo: [Gzzz](https://commons.wikimedia.org/wiki/File:Shinkansen_E5.jpg), CC BY-SA 4.0](../images/trains/e5.jpg){fig-alt="E5 Shinkansen train"}
+
+![E7 (Joetsu, Hokuriku). Photo: [Toki200](https://commons.wikimedia.org/wiki/File:JOETSU-Shinkansen_Type_E7.jpg), CC BY-SA 4.0](../images/trains/e7.jpg){fig-alt="E7 Shinkansen train"}
+
+![E6 (Akita). Photo: [MaedaAkihiko](https://commons.wikimedia.org/wiki/File:Series-E6_Z14_Komachi.jpg), CC BY-SA 4.0](../images/trains/e6.jpg){fig-alt="E6 Shinkansen train"}
+
+![E8 (Yamagata). Photo: [掬茶](https://commons.wikimedia.org/wiki/File:E8_series_Shinkansen_G9_train_set_at_Shinjo_20250426a.jpg), CC BY-SA 4.0](../images/trains/e8.jpg){fig-alt="E8 Shinkansen train"}
+:::
+## Workflow
+
+```{mermaid}
+flowchart LR
+    A[N02 railway data<br>MLIT Japan] --> B[Filter Shinkansen<br>+ Akita & Yamagata]
+    B --> C[Simplify geometry<br>shinkansen.geojson]
+    D[train_types.csv<br>Dec 2026] --> E[Attribute join]
+    C --> E
+    E --> F[Interactive map<br>Folium]
+    D --> G[Table]
+```
+
 ## Map
 
 Dashed lines show the Akita and Yamagata "mini-Shinkansen", which run on
