@@ -45,9 +45,11 @@ table.style.hide(axis="index")
 
 ![E5 (Tohoku, Hokkaido). Photo: [Gzzz](https://commons.wikimedia.org/wiki/File:Shinkansen_E5.jpg), CC BY-SA 4.0](../images/trains/e5.jpg){fig-alt="E5 Shinkansen train"}
 
+![E6 (Akita). Photo: [MaedaAkihiko](https://commons.wikimedia.org/wiki/File:Series-E6_Z14_Komachi.jpg), CC BY-SA 4.0](../images/trains/e6.jpg){fig-alt="E6 Shinkansen train"}
+
+
 ![E7 (Joetsu, Hokuriku). Photo: [Toki200](https://commons.wikimedia.org/wiki/File:JOETSU-Shinkansen_Type_E7.jpg), CC BY-SA 4.0](../images/trains/e7.jpg){fig-alt="E7 Shinkansen train"}
 
-![E6 (Akita). Photo: [MaedaAkihiko](https://commons.wikimedia.org/wiki/File:Series-E6_Z14_Komachi.jpg), CC BY-SA 4.0](../images/trains/e6.jpg){fig-alt="E6 Shinkansen train"}
 
 ![E8 (Yamagata). Photo: [掬茶](https://commons.wikimedia.org/wiki/File:E8_series_Shinkansen_G9_train_set_at_Shinjo_20250426a.jpg), CC BY-SA 4.0](../images/trains/e8.jpg){fig-alt="E8 Shinkansen train"}
 :::
