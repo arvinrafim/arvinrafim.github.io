@@ -1,0 +1,62 @@
+/* Indonesian passport visa map: shared component for the artifact and the Quarto page */
+.pv{--pv-ink:#16211c;--pv-mute:#5b6762;--pv-line:#dcdcd2;--pv-card:#fff;--pv-bg:#f6f6f1;
+  --H:#0b2a7a;--F:#22b14c;--C:#a6dba0;--V:#b5e61d;--B:#7fcf4a;--E:#6ccfac;--P:#ff9f1c;--Q:#f6b26b;--S:#2f5fd0;--R:#c4c4c4;--N:#ececec;
+  color:var(--pv-ink);font-size:16px;line-height:1.5}
+:root[data-theme=dark] .pv,body.quarto-dark .pv{--pv-ink:#e8eee9;--pv-mute:#a0aea8;--pv-line:#2b3632;--pv-card:#161f1c;--pv-bg:#0f1513;--R:#4b5157;--N:#262d2b;--H:#5b7fe0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .pv.pv-auto{--pv-ink:#e8eee9;--pv-mute:#a0aea8;--pv-line:#2b3632;--pv-card:#161f1c;--pv-bg:#0f1513;--R:#4b5157;--N:#262d2b;--H:#5b7fe0}}
+.pv *{box-sizing:border-box;min-width:0}
+/* shield the component from Quarto's page grid (page-columns / page-full put children into named grid columns) */
+.pv{display:block!important}
+.pv>*,.pv .pv-below>*{grid-column:auto!important;grid-row:auto!important}
+.pv>*,.pv .pv-map{width:100%!important;max-width:none!important;float:none!important}
+.pv button,.pv input{font:inherit;color:inherit}
+.pv :focus-visible{outline:3px solid var(--S);outline-offset:2px}
+
+.pv-bar{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin:18px 0 16px}
+.pv-big{font-weight:800;font-size:clamp(40px,6vw,64px);line-height:1;font-variant-numeric:tabular-nums}
+.pv-stats{display:flex;flex-wrap:wrap;gap:14px 36px;align-items:flex-start}
+.pv-stat{max-width:44ch}
+.pv-stat-s .pv-big{color:var(--S)}
+.pv-stat[hidden]{display:none}
+.pv-lbl{color:var(--pv-mute);font-size:14px;line-height:1.4;margin-top:4px}
+.pv-sw{display:flex;align-items:center;gap:12px;margin-left:auto;border:1px solid var(--pv-line);background:var(--pv-card);border-radius:12px;padding:10px 14px;cursor:pointer;min-height:44px;text-align:left}
+.pv-sw[aria-pressed=true]{border-color:var(--S);box-shadow:inset 0 0 0 1px var(--S)}
+.pv-knob{width:42px;height:24px;border-radius:12px;background:var(--R);position:relative;flex:none;transition:background .2s}
+.pv-knob::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+.pv-sw[aria-pressed=true] .pv-knob{background:var(--S)}.pv-sw[aria-pressed=true] .pv-knob::after{transform:translateX(18px)}
+.pv-sw b{display:block;font-size:15px}.pv-sw span span{font-size:13px;color:var(--pv-mute)}
+.pv.pv-xs .pv-sw{margin-left:0;width:100%}
+
+/* one column: map, then number + switch, then details and list (side by side when there is room) */
+.pv{width:100%}
+.pv-below{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.pv.pv-narrow .pv-below{grid-template-columns:minmax(0,1fr)}
+.pv-mapbox,.pv-card{background:var(--pv-card);border:1px solid var(--pv-line);border-radius:14px}
+.pv-mapbox{overflow:hidden}
+.pv-map{height:clamp(360px,62vh,640px);position:relative}
+.pv-msg{position:absolute;inset:0;display:grid;place-items:center;color:var(--pv-mute);padding:20px;text-align:center}
+.pv-legend{display:flex;flex-wrap:wrap;gap:4px 12px;padding:10px 14px;border-top:1px solid var(--pv-line);font-size:13px}
+.pv-legend button{display:flex;align-items:center;gap:6px;border:0;background:none;padding:4px 2px;cursor:pointer;min-height:32px}
+.pv-legend button[aria-pressed=false]{opacity:.38}
+.pv-legend i,.pv-rows i{width:13px;height:13px;border-radius:3px;display:inline-block;flex:none}
+.pv-legend em{font-style:normal;color:var(--pv-mute)}
+.pv-reset{margin-left:auto;border:1px solid var(--pv-line)!important;border-radius:8px;padding:4px 10px!important}
+
+.pv-card{padding:16px}
+.pv-det h3{font-size:22px;line-height:1.15;margin:0}
+.pv-badge{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin:10px 0 4px;color:#fff}
+.pv-badge.lt{color:#16211c}
+.pv-kv{font-size:14px;margin:4px 0}.pv-kv span{color:var(--pv-mute)}
+.pv-notes{font-size:14px;color:var(--pv-mute);margin:10px 0 0;padding-left:18px}
+.pv-notes li{margin-bottom:4px}
+.pv-sch{margin-top:12px;padding:10px 12px;border-radius:10px;background:color-mix(in srgb,var(--S) 12%,transparent);border-left:4px solid var(--S);font-size:14px}
+.pv-empty{color:var(--pv-mute);margin:0}
+.pv-list input{width:100%;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--pv-line);background:var(--pv-bg);min-height:44px}
+.pv-rows{list-style:none;margin:10px 0 0;padding:0;max-height:420px;overflow:auto}
+.pv-rows button{display:flex;width:100%;align-items:center;gap:10px;border:0;background:none;text-align:left;padding:7px 6px;border-radius:8px;cursor:pointer;min-height:40px;font-size:15px}
+.pv-rows button:hover,.pv-rows button.on{background:color-mix(in srgb,var(--pv-ink) 7%,transparent)}
+.pv-rows small{margin-left:auto;color:var(--pv-mute);font-size:13px;white-space:nowrap}
+.pv-src{font-size:13px;color:var(--pv-mute);margin-top:14px}
+.pv-src a{color:inherit}
+@media (prefers-reduced-motion:reduce){.pv *{transition:none!important}}
+.pv.pv-xs .pv-map{height:clamp(240px,62vw,380px)}

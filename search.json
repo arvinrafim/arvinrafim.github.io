@@ -28,6 +28,55 @@
     "text": "Student achievements\n(Write your students’ results here.)"
   },
   {
+    "objectID": "projects/visa-map.html",
+    "href": "projects/visa-map.html",
+    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
+    "section": "",
+    "text": "This map shows the entry requirements for every country and territory for holders of an ordinary Indonesian passport. The categories follow the legend of the map on the Wikipedia page Visa requirements for Indonesian citizens. Click a country on the map or in the list to see its requirements and notes.\nTurn on I have a Schengen visa to see the destinations that open up once you hold a Schengen visa. Besides the 29 Schengen member states, the visa also works for microstates such as Andorra and Vatican City, and for countries such as Taiwan, Saudi Arabia, Mexico and several Balkan states."
+  },
+  {
+    "objectID": "projects/visa-map.html#how-it-works",
+    "href": "projects/visa-map.html#how-it-works",
+    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
+    "section": "How it works",
+    "text": "How it works\nThe data is scraped from Wikipedia with scrape_visa.py and saved as visa_indonesia.json. Each row of the table gets a category from its Visa requirement column. The “substitute visa” categories and the Schengen-visa status are read from the notes column.\npython scrape_visa.py   # refresh visa_indonesia.json\nquarto render"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Arvin",
+    "section": "",
+    "text": "I’m a geospatial developer and researcher based in Indonesia. I work on Geographic Information Systems Data Analytics."
+  },
+  {
+    "objectID": "index.html#my-education-background",
+    "href": "index.html#my-education-background",
+    "title": "Hi, I’m Arvin",
+    "section": "My Education Background",
+    "text": "My Education Background\n\nMaster of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)\nBachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)"
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Hi, I’m Arvin",
+    "section": "What I do",
+    "text": "What I do\n\nSpatial data analysis with Python, GeoPandas, and DuckDB\nRemote sensing with Google Earth Engine\nCoaching students for the national Earth Science Olympiad"
+  },
+  {
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
+    "title": "Hi, I’m Arvin",
+    "section": "Get in touch",
+    "text": "Get in touch\nFind my work on GitHub or email me at arvin.rafi.muhammad@gmail.com."
+  },
+  {
     "objectID": "projects/shinkansen-map.html",
     "href": "projects/shinkansen-map.html",
     "title": "Mapping Japan’s Shinkansen Network",
@@ -84,45 +133,10 @@
     "text": "Map\nDashed lines show the Akita and Yamagata “mini-Shinkansen”, which run on upgraded conventional lines shared with local trains.\n\n\nMake this Notebook Trusted to load map: File -&gt; Trust Notebook"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Hi, I’m Arvin",
-    "section": "",
-    "text": "I’m a geospatial developer and researcher based in Indonesia. I work on Geographic Information Systems Data Analytics."
-  },
-  {
-    "objectID": "index.html#my-education-background",
-    "href": "index.html#my-education-background",
-    "title": "Hi, I’m Arvin",
-    "section": "My Education Background",
-    "text": "My Education Background\n\nMaster of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)\nBachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)"
-  },
-  {
-    "objectID": "index.html#what-i-do",
-    "href": "index.html#what-i-do",
-    "title": "Hi, I’m Arvin",
-    "section": "What I do",
-    "text": "What I do\n\nSpatial data analysis with Python, GeoPandas, and DuckDB\nRemote sensing with Google Earth Engine\nCoaching students for the national Earth Science Olympiad"
-  },
-  {
-    "objectID": "index.html#get-in-touch",
-    "href": "index.html#get-in-touch",
-    "title": "Hi, I’m Arvin",
-    "section": "Get in touch",
-    "text": "Get in touch\nFind my work on GitHub or email me at arvin.rafi.muhammad@gmail.com."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
     "objectID": "projects.html",
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
   }
 ]

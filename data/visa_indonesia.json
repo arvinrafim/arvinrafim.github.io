@@ -1,0 +1,2947 @@
+[
+ {
+  "name": "Afghanistan",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa (conditional)",
+  "stay": "30 days",
+  "notes": [
+   "e-Visa : Visitors must arrive at Kabul International (KBL).",
+   "Visitors may apply for an e-Visa in other countries, excluding some countries of residence (include Indonesia).",
+   "As of November 2020, due to safety concerns, Indonesian government advises its citizens not to visit Afghanistan."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Albania",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "90 days",
+  "notes": [
+   "Nationals of Indonesia holding a valid, multiple-entry Schengen, UK, or US visa; A residence permit from a Schengen member state; or a 10-year residence permit of the UAE are permitted to enter Albania without a visa for 90 days."
+  ],
+  "cat": "E",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free for 90 days with a multiple-entry Schengen visa."
+  }
+ },
+ {
+  "name": "Algeria",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Persons may be denied entry if entering with a passport containing visas or stamps issued by Israel.",
+   "Visitors on tours organized to some southern regions by an approved travel agency may obtain a visa on arrival for up to 30 days."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Andorra",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "There are no visa requirements for entry into Andorra, but it can only be accessed by passing through France or Spain. A multiple-entry Schengen visa is required to re-enter either France or Spain when leaving Andorra."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Needs a multiple-entry Schengen visa to re-enter France or Spain."
+  }
+ },
+ {
+  "name": "Angola",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [
+   "30 days per trip, but no more than 90 days within any 1 calendar year for tourism purposes only.",
+   "Visitors must have a return/onward ticket and a hotel reservation confirmation.",
+   "An International Certificate of Vaccination is required."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Antigua and Barbuda",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [
+   "A visa-exemption agreement was signed on 27 August 2021."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Argentina",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "A maximum of 90 days of stay per period. Electronic Travel Authorization (AVE) is available for holders of US B2 visa (with at least 3 months of validity left) at a fee of 50 USD, for a stay of up to 90 days."
+  ],
+  "cat": "P",
+  "sch": null
+ },
+ {
+  "name": "Armenia",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "120 days",
+  "notes": [
+   "Visa on arrival is available for holders of a valid sticker visa or resident card issued by Australia, Canada, GCC countries, Japan, New Zealand, Russia, South Korea, EU or Schengen Area member states, United Kingdom or United States."
+  ],
+  "cat": "B",
+  "sch": {
+   "cat": null,
+   "note": "Visa on arrival is available to Schengen visa holders."
+  }
+ },
+ {
+  "name": "Australia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "An Online Visitor visa can be obtained.",
+   "Transit visa is not required.",
+   "Australian visitor visa is granted up to 3 years for tourism purpose and up to 5 years for business purpose for nationals of Indonesia."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Austria",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Azerbaijan",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "30 days",
+  "notes": [
+   "e-Visa option is also available for Indonesian citizens for maximum stay of 30 days."
+  ],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Bahamas",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "3 months",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Bahrain",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "14 days",
+  "notes": [
+   "e-Visa application required.",
+   "Only Nationals of Indonesia holding a Schengen, United Arab Emirates, United Kingdom, United States of America or Saudi Arabia visa (except Hajji/Umroh visa) are eligible to obtain visa on arrival."
+  ],
+  "cat": "B",
+  "sch": {
+   "cat": null,
+   "note": "Visa on arrival only for holders of a Schengen, UAE, UK, US or Saudi visa."
+  }
+ },
+ {
+  "name": "Bangladesh",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa on arrival",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "V",
+  "sch": null
+ },
+ {
+  "name": "Barbados",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Belarus",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required / eVisa",
+  "stay": "30 days",
+  "notes": [
+   "Indonesian citizens must arrive and depart via Minsk National Airport and are not on flights to or from Russia since these are regarded as the Union State internal flights with no border controls.",
+   "Indonesian citizens must also have plane tickets with confirmation of a departure date within 30 days and medical insurance in the amount of at least €10,000."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Belgium",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Belize",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa requirement is waived for valid, multiple-entry Canada, US and Schengen visa holders."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free with a valid multiple-entry Schengen visa."
+  }
+ },
+ {
+  "name": "Benin",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "30 days",
+  "notes": [
+   "Must have an international vaccination certificate.",
+   "Three types of electronic visa are offered: the e-Visa valid for 30 days for a single entry (50 EUR), the e-Visa valid for 30 days for several (multiple) entries (75 EUR), and the e-Visa valid for 90 days to make several (multiple) entries (100 EUR)."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Bhutan",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "90 days",
+  "notes": [
+   "The Sustainable Development Fee (SDF) of 200 USD per person, per night for almost all visitors to Bhutan. Additionally, if payment is made in US dollars from September 1, 2023 to August 31, 2027, the SDF is 100 USD."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Bolivia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Bosnia and Herzegovina",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa requirement is waived for valid multiple-entry Schengen visa or residency permit holders, with a maximum of 15 days of stay."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free for up to 15 days with a multiple-entry Schengen visa."
+  }
+ },
+ {
+  "name": "Botswana",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "3 months",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Brazil",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Brunei",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "14 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Bulgaria",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Burkina Faso",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Burundi",
+  "group": "main",
+  "parent": null,
+  "requirement": "Online Visa / Visa on arrival",
+  "stay": "1 month",
+  "notes": [],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Cambodia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Cameroon",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Canada",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "A Transit Without Visa (TWOV) is available if the Indonesian national holds a valid US visa, is traveling on an approved airline, and enters through an approved Canadian airport. However, nationals may not leave the airport during their stopover.",
+   "Canada Visitor Visa issued to nationals of Indonesia is valid up to 10 years or until the passport expiry whichever shorter.",
+   "Starting 26 May 2026, Indonesian visitors who have either held a Canadian visa in the last 10 years or who \"currently hold a valid United States non-immigrant visa\" can now apply for an eTA for up to 6 months instead of a visa when travelling to Canada by air."
+  ],
+  "cat": "P",
+  "sch": null
+ },
+ {
+  "name": "Cape Verde",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Central African Republic",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Chad",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Chile",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "60 days",
+  "notes": [
+   "Nationals of Indonesia are eligible to extend for additional 90 days for a total maximum stay of 150 days."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "China",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required (conditional) Visa not required",
+  "stay": "",
+  "notes": [
+   "240-hour (10-day) visa-free transit to a third country or region (including Hong Kong, Macau or Taiwan) using any mode of transport. Must have a confirmed onward ticket/itinerary, and enter through 1 of 64 approved ports.",
+   "During which, may freely travel within the 24 provinces permitted for visa-free transit and engage in tourism, business, and visits.",
+   "24-hour visa-free transit to a third country or region (including Hong Kong, Macau, and Taiwan), is available at most international airports, without leaving the airport.",
+   "Travellers who need to leave the airport may obtain a temporary entry permit from immigration.",
+   "5-day port visa (Visa on Arrival) for Shenzhen if arriving at designated ports of entry from Hong Kong by land or sea, for stays within Shenzhen.",
+   "3-day port visa (Visa on Arrival) if arriving in Zhuhai or Xiamen at designated ports of entry, for stays within the respective city.",
+   "15-day visa-free entry for cruise ship passengers in tour groups, if arriving at any cruise port along China's coastline, including but not limited to Tianjin; Dalian; Shanghai; Lianyungang; Wenzhou; Zhoushan; Xiamen; Qingdao; Guangzhou; Shenzhen; Beihai; Haikou; Sanya. May further travel inland to all regions of coastal provinces (and equivalents) and Beijing.",
+   "May apply for a port visa (Visa on Arrival) if travelling for an urgent, qualified reason. Prior clearance for port visa is highly recommended or may be denied boarding by airlines.",
+   "Visa not required when arriving and departing from Haikou Meilan International Airport, Hainan.",
+   "Passengers traveling as tourists can obtain a visa on arrival at Shenzhen Bao'an International Airport, Shenzen, for a maximum stay of 5 days. They must not leave Shenzhen during their stay. This is commonly done by entering Shenzhen from Hong Kong through the Lo Wu border crossing where VoA formalities are done."
+  ],
+  "cat": "C",
+  "sch": null
+ },
+ {
+  "name": "Colombia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [
+   "Can be extended to a maximum of 180 days within a 1-year period."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Comoros",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa on arrival",
+  "stay": "45 days",
+  "notes": [],
+  "cat": "V",
+  "sch": null
+ },
+ {
+  "name": "Republic of the Congo",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Democratic Republic of the Congo",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "7 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Costa Rica",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa requirement is waived for US and Canada visa holders."
+  ],
+  "cat": "P",
+  "sch": null
+ },
+ {
+  "name": "Côte d'Ivoire",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "3 months",
+  "notes": [
+   "e-Visa holders must enter through Félix-Houphouët-Boigny International Airport."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Croatia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Cuba",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Cyprus",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Nationals of Indonesia holding a valid, double or multiple-entry Schengen visa or a residence permit from a Schengen member state are permitted to enter Cyprus without a visa for 90 days within any 180-day period"
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free for 90 days in 180 with a double- or multiple-entry Schengen visa."
+  }
+ },
+ {
+  "name": "Czech Republic",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Denmark",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Djibouti",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Dominica",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "21 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Dominican Republic",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa is not required for nationals of Indonesia holding Canada, Ireland, United States, United Kingdom or Schengen visa holders."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free with a Schengen visa."
+  }
+ },
+ {
+  "name": "Ecuador",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [
+   "Extendable stay.",
+   "Galapagos : A maximum of 60 days of stay; Visitors must pre-register to receive a 20 USD Transit Control Card (TCT)."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Egypt",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Passengers with a valid and used visa issued by Australia, Canada, Japan, New Zealand, USA, United Kingdom or a Schengen Member State can obtain a visa on arrival for a maximum stay of 30 days.",
+   "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Egypt."
+  ],
+  "cat": "Q",
+  "sch": {
+   "cat": "S",
+   "note": "Visa on arrival for 30 days if the Schengen visa has been used before."
+  }
+ },
+ {
+  "name": "El Salvador",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Equatorial Guinea",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [
+   "Required if travelling from a country with risk of yellow fever."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Eritrea",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "A maximum of 30 days of stay from the day of arrival.",
+   "Extendable at the Immigration Office in Asmara."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Estonia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Eswatini",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Ethiopia",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "90 days",
+  "notes": [
+   "Visa on arrival is obtainable only at Addis Ababa Bole International Airport.",
+   "e-Visa holders must arrive via Addis Ababa Bole International Airport.",
+   "e-Visa is available for 30 or 90 days."
+  ],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Fiji",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "120 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Finland",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "France",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Gabon",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "90 days",
+  "notes": [
+   "e-Visa holders must arrive through Libreville International Airport."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Gambia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Georgia",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "30 days",
+  "notes": [
+   "An e-Visa will be valid for 120 days with the right to stay in Georgia up to 30 days during the validity period.",
+   "Visa may be substituted with a valid visa or residence permit issued by USA, UK, Japan, Canada, Australia, New Zealand, Israel, South Korea, Schengen, and GCC countries, whose holders may be granted visa-free entry for 90 days in any 180 days. The visa and other documentation must be presented at the border."
+  ],
+  "cat": "E",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free for 90 days in 180 with a valid Schengen visa."
+  }
+ },
+ {
+  "name": "Germany",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Ghana",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa on arrival or an emergency entry visa may be obtained."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Greece",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Grenada",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Guatemala",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Guinea",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Guinea-Bissau",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa on arrival",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "V",
+  "sch": null
+ },
+ {
+  "name": "Guyana",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Haiti",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Honduras",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Hungary",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Iceland",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "India",
+  "group": "main",
+  "parent": null,
+  "requirement": "Free eVisa",
+  "stay": "90 days",
+  "notes": [
+   "e-Visa holders must arrive via 32 designated airports or 5 designated seaports.",
+   "An Indian e-Tourist Visa may only be obtained twice within 1 calendar year.",
+   "Foreigners of Pakistani origin or who hold a Pakistani Passport are not eligible for an e-Visa. Foreigners who are not Pakistani nationals, but whose parents or grandparents (either paternal or maternal) were born in, or were permanent residents in Pakistan, are also not eligible for an e-Visa.",
+   "e-Visa is issued free of charge with validity up to 5 years for nationals of Indonesia."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Iran",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "15 days",
+  "notes": [
+   "Maximum stay of 15 days within any 180-day period as a tourist.",
+   "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Iran."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Iraq",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "30 days",
+  "notes": [
+   "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Iraq."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Ireland",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa is issued free of charge for nationals of Indonesia.",
+   "Nationals of Indonesia with a valid UK standard visitor visa, if they have first entered the United Kingdom and been granted a stay of 180 days in the United Kingdom, are visa exempt for a maximum stay of 90 days in Ireland (Rep.) or until the end of the period of stay granted in the United Kingdom, whichever is shorter. Not applicable to short-stay visas issued for the purpose of transit, marriage or to enter into a civil partnership, and to long-term student visas."
+  ],
+  "cat": "P",
+  "sch": null
+ },
+ {
+  "name": "Israel",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Confirmation from Israeli Foreign Ministry is required before a visa is issued.",
+   "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Israel."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Italy",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Jamaica",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Japan",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required (conditional)",
+  "stay": "15 days",
+  "notes": [
+   "Visa exemption is valid only if registered either through Japanese consulates or through the JAVES online portal."
+  ],
+  "cat": "C",
+  "sch": null
+ },
+ {
+  "name": "Jordan",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "30 days",
+  "notes": [
+   "Visa can be obtained upon arrival, at a fee of 40 JOD.",
+   "The visa is obtainable at most international ports of entry and land border crossings, except Allenby Bridge.",
+   "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Jordan."
+  ],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Kazakhstan",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Kenya",
+  "group": "main",
+  "parent": null,
+  "requirement": "Electronic Travel Authorization",
+  "stay": "90 days",
+  "notes": [
+   "Applications can be submitted up to 90 days prior to travel and must be submitted at least 3 days in advance.",
+   "eTA fee is 32.50 USD.",
+   "Proof of reservation at the hotel where visitors plan to stay is required (if staying with friends, an invitation letter is also acceptable).",
+   "Yellow fever vaccination certificate is required if coming from endemic countries."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Kiribati",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [
+   "90 days within any 12-month period."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "North Korea",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "South Korea",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa not required for a maximum stay of 30 days if the traveler:",
+   "Holds a visa issued by Australia, Canada, USA or New Zealand, and only if they transit from or to those countries via South Korea.",
+   "Arrives and departs from Jeju International Airport, Jeju Island, for tourism purposes.",
+   "Group tourists can only travel to the Gangwon-do region and the metropolitan area of South Korea, and the maximum stay is 15 days.",
+   "Starting 28 May 2026 until December 2026, group travelers of 3 persons or more can enter South Korea without visa for maximum stay of 15 days if:",
+   "Travelers' names previously registered by travel agents authorized by the South Korean government, reviewed and accepted by South Korean Ministry of Justice, and",
+   "The travelers enter and depart South Korea through the same flight or ship booking."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Kuwait",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Kyrgyzstan",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "60 days",
+  "notes": [
+   "Visa on arrival or e-Visa is for every types of passport.",
+   "Visa on arrival is available at Manas International Airport.",
+   "e-Visa holders must arrive via Manas International Airport or Osh Airport or through land crossings with China (at Irkeshtam or Torugart), Kazakhstan (at Ak-jol, Ak-Tilek, Chaldybar, or Chon-Kapka), Tajikistan (at Bor-Dobo, Kulundu, or Kyzyl-Bel), or Uzbekistan (at Dostuk)."
+  ],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Laos",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Latvia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Lebanon",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "In addition to a visa, an approval should be obtained from the immigration department of the General Directorate of General Security.",
+   "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Lebanon."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Lesotho",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Liberia",
+  "group": "main",
+  "parent": null,
+  "requirement": "e-VOA",
+  "stay": "3 months",
+  "notes": [],
+  "cat": "V",
+  "sch": null
+ },
+ {
+  "name": "Libya",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [
+   "As of March 2015, due to safety concerns, Indonesian government advises its citizens not to visit Libya."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Liechtenstein",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Lithuania",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Luxembourg",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Madagascar",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "90 days",
+  "notes": [
+   "For stays of 61 to 90 days, the visa fee is 59 USD."
+  ],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Malawi",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Malaysia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Maldives",
+  "group": "main",
+  "parent": null,
+  "requirement": "Free visa on arrival",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Mali",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Malta",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Marshall Islands",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa on arrival",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "V",
+  "sch": null
+ },
+ {
+  "name": "Mauritania",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Mauritius",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa on arrival",
+  "stay": "60 days",
+  "notes": [],
+  "cat": "V",
+  "sch": null
+ },
+ {
+  "name": "Mexico",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa requirement is waived for valid US, Canada, Japan, UK or Schengen visa holders."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free with a valid Schengen visa."
+  }
+ },
+ {
+  "name": "Micronesia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Moldova",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "A letter of invitation is required.",
+   "Citizens holding a residence permit or a valid visa issued by one of the member states of the European Union or one of the parties to the Schengen Agreement can apply for an e-Visa without an invitation."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": null,
+   "note": "Can apply for an eVisa without an invitation letter."
+  }
+ },
+ {
+  "name": "Monaco",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "There are no visa requirements for entry into Monaco, but it can only be accessed by passing through France or Mediterranean sea. A multiple-entry Schengen visa is required to re-enter either France when leaving Monaco."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Needs a multiple-entry Schengen visa to re-enter France."
+  }
+ },
+ {
+  "name": "Mongolia",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Montenegro",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Holders of travel documents containing a valid Schengen visa, a valid visa of the United States of America, United Kingdom, Ireland, as well as residence permits from those countries, may enter and stay in, or transit through, the territory of Montenegro for up to 30 days, but no longer than the expiration of their visa if the validity period is shorter than 30 days."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free for up to 30 days (or until the visa expires)."
+  }
+ },
+ {
+  "name": "Morocco",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Mozambique",
+  "group": "main",
+  "parent": null,
+  "requirement": "Electronic Travel Authorization",
+  "stay": "30 days",
+  "notes": [
+   "Visitors must register their ETA on the e-Visa platform at least 48 hours before travel and pay a processing fee of 48 USD."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Myanmar",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "14 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Namibia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Nauru",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Nepal",
+  "group": "main",
+  "parent": null,
+  "requirement": "Online Visa / Visa on arrival",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Netherlands",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "New Zealand",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "May transit without visa if transit is through Auckland Airport and for no longer than 24 hours, subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure.",
+   "Holders of an Australian Permanent Resident Visa or Resident Return Visa may be granted a New Zealand Resident Visa on arrival permitting indefinite stay (pursuant to the Trans-Tasman Travel Arrangement), subject to meeting character requirements and obtaining an Electronic Travel Authority prior to departure."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Nicaragua",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Niger",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Nigeria",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "North Macedonia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa is not needed for holders of a multiple-entry Schengen visa (type C) valid for at least 5 (five) days beyond the intended stay in the Republic of North Macedonia, or for holders of permanent residence in an EU Member State or a country signatory to the Schengen Agreement. Eligible individuals may stay no longer than 15 (fifteen) days upon every entry into the territory of the Republic of North Macedonia as long as the total length of stay does not exceed 90 days in any 180-day period."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Multiple-entry type C Schengen visa valid at least 5 days beyond the stay; up to 15 days per entry."
+  }
+ },
+ {
+  "name": "Norway",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Oman",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required / eVisa",
+  "stay": "14 days / 30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Pakistan",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "3 months",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Palau",
+  "group": "main",
+  "parent": null,
+  "requirement": "Free visa on arrival",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Panama",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa requirement is waived for multiple-entry, 1 year valid USA, Australia, Canada or UK visa holders. Schengen visa holders are also included in this category."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free with a multiple-entry Schengen visa."
+  }
+ },
+ {
+  "name": "Papua New Guinea",
+  "group": "main",
+  "parent": null,
+  "requirement": "Easy Visitor Permit / Visa on arrival",
+  "stay": "60 days",
+  "notes": [
+   "Available at Gurney Airport, Mount Hagen Airport, Port Moresby Airport and Tokua Airport."
+  ],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Paraguay",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa on arrival",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "V",
+  "sch": null
+ },
+ {
+  "name": "Peru",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Philippines",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [
+   "A single or multiple entry eVisa for stays of up to 59 days is also available."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Poland",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Portugal",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Qatar",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Romania",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Russia",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "30 days",
+  "notes": [
+   "72-hour visa-free visit to St. Petersburg, if travelling using St. Peter Line."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Rwanda",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Saint Kitts and Nevis",
+  "group": "main",
+  "parent": null,
+  "requirement": "Electronic Travel Authorisation",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Saint Lucia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Saint Vincent and the Grenadines",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "3 months",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Samoa",
+  "group": "main",
+  "parent": null,
+  "requirement": "Entry permit on arrival",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "San Marino",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Only accessible via Italy, therefore a Schengen visa is required,"
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Reached through Italy with a Schengen visa."
+  }
+ },
+ {
+  "name": "São Tomé and Príncipe",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Saudi Arabia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Passengers and first-degree family members of passengers with a tourist or business visa issued by USA, United Kingdom, or a Schengen Member State traveling as tourists can obtain a visa on arrival for a maximum stay of 90 days. The visa must have been used at least once and should have an entry stamp of the issuing country. Passengers are allowed a total stay of 90 days within a period of 12 months.",
+   "Travellers holding Umroh Visa can now travel outside Medina and Mekkah for tourism purposes."
+  ],
+  "cat": "Q",
+  "sch": {
+   "cat": "S",
+   "note": "Visa on arrival for up to 90 days if a Schengen tourist/business visa has been used (entry stamp)."
+  }
+ },
+ {
+  "name": "Senegal",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Serbia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [
+   "30 days within period of 1 year."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Seychelles",
+  "group": "main",
+  "parent": null,
+  "requirement": "Electronic Border System",
+  "stay": "3 months",
+  "notes": [
+   "Application can be submitted up to 30 days before travel.",
+   "Visitors must upload a reservation confirmation(s) for each visitor's location of stay in Seychelles.",
+   "Yellow fever vaccination certificate is required if coming from endemic countries.",
+   "Payment of the fee (EUR 10) by credit or debit card.",
+   "Valid for one journey only and it expires once exit the country."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Sierra Leone",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "3 months / 30 days",
+  "notes": [],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Singapore",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Slovakia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Slovenia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Solomon Islands",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Somalia",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "South Africa",
+  "group": "main",
+  "parent": null,
+  "requirement": "Electronic Travel Authorisation",
+  "stay": "90 days",
+  "notes": [
+   "Indonesian passport holders may apply for instant South African electronic travel authorisation (ETA), provided the entry is via O.R. Tambo International Airport, Cape Town International Airport or Lanseria International Airport."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "South Sudan",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [
+   "Obtainable online 30 days single entry for 100 USD, 90 days multiple entry for 200 USD and 180 days multiple entry for 350 USD.",
+   "Printed visa authorization must be presented at the time of travel."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Spain",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Sri Lanka",
+  "group": "main",
+  "parent": null,
+  "requirement": "Free ETA/Free Visa on arrival",
+  "stay": "30 days",
+  "notes": [
+   "ETA is issued free of charge for nationals of Indonesia."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Sudan",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Suriname",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [
+   "An entrance fee of USD 50 or EUR 50 must be paid online prior to arrival.",
+   "Multiple entry e-Visa is also available."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Sweden",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Switzerland",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "90 days within any 180-day period in the Schengen Area.",
+   "Schengen Visa is now valid up to 5 years for nationals of Indonesia on second application."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Schengen member: up to 90 days in any 180-day period."
+  }
+ },
+ {
+  "name": "Syria",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [
+   "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Syria."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Tajikistan",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required / eVisa",
+  "stay": "30 days / 60 days",
+  "notes": [
+   "60 days with e-Visa.",
+   "Visitors to the GBAO (Gorno-Badakhshan Autonomous Oblast) must obtain special permission. This can be applied for through the e-Visa website."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Tanzania",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Thailand",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "60 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Timor-Leste",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [
+   "Extendable once."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Togo",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "15 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Tonga",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Trinidad and Tobago",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Tunisia",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Turkey",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [
+   "30 days per entry. A maximum of 90 days of stay within a 180-day period."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Turkmenistan",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "An eVisa can be obtianed only through the event organiser or a tour agency. Independent travel remains prohibited.",
+   "10-day visa on arrival if holding a letter of invitation provided by a company registered in Turkmenistan with a prior approval from the Foreign Ministry. Visitors can apply to extend their stay for an additional 10 days.",
+   "When transiting between two non-bordering countries, visitors can obtain a Turkmenistan transit visa for a five-day stay. This must be applied for in advance at the Turkmenistan Embassy. Visitors must also submit copies of the visas for the country of entry into Turkmenistan and the country of departure from Turkmenistan. Visa fee is 20 USD."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Tuvalu",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa on arrival",
+  "stay": "1 month",
+  "notes": [],
+  "cat": "V",
+  "sch": null
+ },
+ {
+  "name": "Uganda",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "3 months",
+  "notes": [
+   "Can also be entered on an East Africa Tourist Visa issued by Kenya or Rwanda."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Ukraine",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "30 days",
+  "notes": [
+   "Agreement on mutual visa abolishment (30 days) was approved on 18 November 2020. Visa exemption (30 days) agreement was signed in Kyiv, Ukraine on 29 June 2022.",
+   "This have not yet to be ratified."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "United Arab Emirates",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "May apply using 'Smart service'.",
+   "Visa on arrival available for Indonesian ordinary passport holders that hold valid residence permit issued by USA, EU Member States, United Kingdom, Australia, Japan, Singapore, South Korea, Canada, or New Zealand."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "United Kingdom",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "24-hour visa-free transit:",
+   "when in transit to/from Australia, Canada, New Zealand or USA,",
+   "or if holder of residence permit issued by Australia, Canada, New Zealand or USA,",
+   "or if holder of certain EEA or Switzerland visas,",
+   "or if holder of certain Irish visas."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "United States",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "B1/B2 visa issued to nationals of Indonesia is valid up to 5 years"
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Uruguay",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "No visa applications are considered further notice, this is yet to be confirmed whether it applies to every nationals that need a visa"
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Uzbekistan",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Vanuatu",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "120 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Vatican City",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Only accessible via Italy, therefore a Schengen visa is required."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Reached through Italy with a Schengen visa."
+  }
+ },
+ {
+  "name": "Venezuela",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Vietnam",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "14 days",
+  "notes": [
+   "90 days e-Visa also available."
+  ],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Yemen",
+  "group": "main",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Separately, Yemen introduced an e-Visa system for visitors who meet certain eligibility requirements (group travel of 10 or more people, business trips, and transit etc.).",
+   "As of April 2024, due to safety concerns, Indonesian government advises its citizens not to visit Yemen."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Zambia",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa",
+  "stay": "90 days",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Zimbabwe",
+  "group": "main",
+  "parent": null,
+  "requirement": "eVisa / Visa on arrival",
+  "stay": "1 month",
+  "notes": [],
+  "cat": "B",
+  "sch": null
+ },
+ {
+  "name": "Abkhazia",
+  "group": "partial",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Tourists from all countries (except Georgia) can visit Abkhazia for a period not exceeding 24 hours as part of an organized tourist group."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Kosovo",
+  "group": "partial",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "No visa needed for holders of a multi-entry Schengen visa, or a biometric valid residency permit from a Schengen member states."
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free with a multiple-entry Schengen visa."
+  }
+ },
+ {
+  "name": "Northern Cyprus",
+  "group": "partial",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Palestine",
+  "group": "partial",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "South Ossetia",
+  "group": "partial",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "To enter South Ossetia, visitors must have a multiple-entry visa for Russia and register their stay with the Migration Service of the Ministry of Internal Affairs within 3 days."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Taiwan",
+  "group": "partial",
+  "parent": null,
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Online Application for Travel Authorization Certificate (TAC) available for Indonesian passport holders if:",
+   "holding visa/residence permit/permanent residence certificate issued by USA/Canada/South Korea/UK/Schengen Convention countries, which may be valid or has expired less than 10 years prior to the date of arrival",
+   "holding electronic visa issued by Australia/New Zealand, that is still valid by the date of arrival",
+   "holding Japanese visa/visa waiver together with proof of record of entering Japan or confirmed onward ticket to Japan",
+   "holding South Korean visa together with proof of record of entering South Korea.",
+   "holding visa/residence permit issued by Taiwan (ROC) which has expired less than 10 years prior to the date of arrival; holders of entry visas bearing the remark FL (migrant worker), X (others), or P with \"Special permission from MOFA\" (visa and eVisa for \"Project for Simplifying Visa Regulations for High-end Group Tourists from Southeast Asian Countries (Project Kuan-Hong)\" ever issued), as well as holders of Taiwan (ROC) resident cards with stated purpose of residence being migrant worker (移工), are not eligible for a TAC"
+  ],
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Online Travel Authorization Certificate; the Schengen visa may be valid or expired less than 10 years ago."
+  }
+ },
+ {
+  "name": "Transnistria",
+  "group": "partial",
+  "parent": null,
+  "requirement": "Visa not required",
+  "stay": "",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Anguilla",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Ascension Island",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "eVisa",
+  "stay": "3 months within any year.",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Bermuda",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "British Virgin Islands",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "British Indian Ocean Territory",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Those visiting the Territory must have prior approval. Visiting yachts to the Outer Islands require a permit before arrival."
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Cayman Islands",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Falkland Islands",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Gibraltar",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa requirement is waived for holders of Schengen family residency permits"
+  ],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Guernsey",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Isle of Man",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Jersey",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Montserrat",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [
+   "Visa may be obtained online."
+  ],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Saint Helena",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "eVisa",
+  "stay": "",
+  "notes": [],
+  "cat": "E",
+  "sch": null
+ },
+ {
+  "name": "Turks and Caicos Islands",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Tristan da Cunha",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Prior permission of the island Council required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Pitcairn Islands",
+  "group": "territory",
+  "parent": "United Kingdom",
+  "requirement": "Visa not required",
+  "stay": "",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Hainan (China)",
+  "group": "territory",
+  "parent": "China",
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Hong Kong",
+  "group": "territory",
+  "parent": "China",
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Macau",
+  "group": "territory",
+  "parent": "China",
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Faroe Islands",
+  "group": "territory",
+  "parent": "Denmark",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Greenland",
+  "group": "territory",
+  "parent": "Denmark",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Aruba",
+  "group": "territory",
+  "parent": "Netherlands",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa requirement is waived for holders of Schengen residency permits"
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free with a valid multiple-entry Schengen visa (Dutch Caribbean visa rules, Netherlands Worldwide)."
+  }
+ },
+ {
+  "name": "Caribbean Netherlands",
+  "group": "territory",
+  "parent": "Netherlands",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Includes Bonaire, Sint Eustatius and Saba Visa requirement is waived for holders of Schengen residency permits"
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free with a valid multiple-entry Schengen visa (Dutch Caribbean visa rules, Netherlands Worldwide)."
+  }
+ },
+ {
+  "name": "Curaçao",
+  "group": "territory",
+  "parent": "Netherlands",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa requirement is waived for holders of Schengen residency permits"
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free with a valid multiple-entry Schengen visa (Dutch Caribbean visa rules, Netherlands Worldwide)."
+  }
+ },
+ {
+  "name": "Sint Maarten",
+  "group": "territory",
+  "parent": "Netherlands",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "Visa requirement is waived for holders of Schengen residency permits"
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "Visa-free with a valid multiple-entry Schengen visa (Dutch Caribbean visa rules, Netherlands Worldwide)."
+  }
+ },
+ {
+  "name": "French Guiana",
+  "group": "territory",
+  "parent": "France",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "No visa required for holders of a permanent residency of France or one of the Schengen signatory states. Per July 2026, it also applies to Indonesian nationals holding French multiple-entry visa with validy between 6 months to 5 years."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "If the Schengen visa was issued by France, is multiple-entry and valid 6 months to 5 years (since July 2026)."
+  }
+ },
+ {
+  "name": "French Polynesia",
+  "group": "territory",
+  "parent": "France",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "No visa required for holders of a permanent residency of France or one of the Schengen signatory states. Per July 2026, it also applies to Indonesian nationals holding French multiple-entry visa with validy between 6 months to 5 years."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "If the Schengen visa was issued by France, is multiple-entry and valid 6 months to 5 years (since July 2026)."
+  }
+ },
+ {
+  "name": "French West Indies",
+  "group": "territory",
+  "parent": "France",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "No visa required for holders of a permanent residency of France or one of the Schengen signatory states. includes overseas departments of Guadeloupe and Martinique and overseas collectivities of Saint Martin and Saint Barthélemy Per July 2026, it also applies to Indonesian nationals holding French multiple-entry visa with validy between 6 months to 5 years."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "If the Schengen visa was issued by France, is multiple-entry and valid 6 months to 5 years (since July 2026)."
+  }
+ },
+ {
+  "name": "Mayotte",
+  "group": "territory",
+  "parent": "France",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "No visa required for holders of a permanent residency of France or one of the Schengen signatory states. Per July 2026, it also applies to Indonesian nationals holding French multiple-entry visa with validy between 6 months to 5 years."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "If the Schengen visa was issued by France, is multiple-entry and valid 6 months to 5 years (since July 2026)."
+  }
+ },
+ {
+  "name": "New Caledonia",
+  "group": "territory",
+  "parent": "France",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "No visa required for holders of a permanent residency of France or one of the Schengen signatory states. Per July 2026, it also applies to Indonesian nationals holding French multiple-entry visa with validy between 6 months to 5 years."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "If the Schengen visa was issued by France, is multiple-entry and valid 6 months to 5 years (since July 2026)."
+  }
+ },
+ {
+  "name": "Réunion",
+  "group": "territory",
+  "parent": "France",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "No visa required for holders of a permanent residency of France or one of the Schengen signatory states. Per July 2026, it also applies to Indonesian nationals holding French multiple-entry visa with validy between 6 months to 5 years."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "If the Schengen visa was issued by France, is multiple-entry and valid 6 months to 5 years (since July 2026)."
+  }
+ },
+ {
+  "name": "Saint Pierre and Miquelon",
+  "group": "territory",
+  "parent": "France",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [
+   "No visa required for holders of a permanent residency of France or one of the Schengen signatory states. Per July 2026, it also applies to Indonesian nationals holding French multiple-entry visa with validy between 6 months to 5 years."
+  ],
+  "cat": "R",
+  "sch": {
+   "cat": "S",
+   "note": "If the Schengen visa was issued by France, is multiple-entry and valid 6 months to 5 years (since July 2026)."
+  }
+ },
+ {
+  "name": "Wallis and Futuna",
+  "group": "territory",
+  "parent": "France",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Cook Islands",
+  "group": "territory",
+  "parent": "New Zealand",
+  "requirement": "Visa not required",
+  "stay": "31 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Niue",
+  "group": "territory",
+  "parent": "New Zealand",
+  "requirement": "Visa not required",
+  "stay": "30 days",
+  "notes": [],
+  "cat": "F",
+  "sch": null
+ },
+ {
+  "name": "Tokelau",
+  "group": "territory",
+  "parent": "New Zealand",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "American Samoa",
+  "group": "territory",
+  "parent": "United States",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Guam",
+  "group": "territory",
+  "parent": "United States",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Northern Mariana Islands",
+  "group": "territory",
+  "parent": "United States",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "U.S. Virgin Islands",
+  "group": "territory",
+  "parent": "United States",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ },
+ {
+  "name": "Puerto Rico",
+  "group": "territory",
+  "parent": "United States",
+  "requirement": "Visa required",
+  "stay": "",
+  "notes": [],
+  "cat": "R",
+  "sch": null
+ }
+]
