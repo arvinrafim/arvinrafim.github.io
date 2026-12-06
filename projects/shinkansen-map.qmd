@@ -1,0 +1,83 @@
+---
+title: "Mapping Japan's Shinkansen Network"
+description: "An interactive map of Japan's high-speed rail lines and the train types running on each line."
+date: 2026-12-06
+categories: [Transportation, Web Map, Python]
+draft: false
+---
+
+## Overview
+
+Japan's Shinkansen is one of the world's best-known high-speed rail networks.
+This project maps each Shinkansen line and the train types that run on it.
+
+## Goals
+
+- Map all Shinkansen lines in one interactive map
+- Show which train types operate on each line
+- Make the map clickable: click a line to see its details
+
+## Data
+
+- Line routes: OpenStreetMap
+- Train types: (source to be added)
+
+## Shinkansen lines and train types
+
+Train types as of December 2026. Inspection trains are not included.
+
+```{python}
+#| echo: false
+import pandas as pd
+
+table = pd.read_csv("../data/train_types.csv")
+table.columns = ["Line", "Route", "Train types"]
+table.style.hide(axis="index")
+```
+## Map
+
+Dashed lines show the Akita and Yamagata "mini-Shinkansen", which run on
+upgraded conventional lines shared with local trains.
+
+```{python}
+#| echo: false
+import geopandas as gpd
+import pandas as pd
+import folium
+
+gdf = gpd.read_file("../data/shinkansen.geojson")
+info = pd.read_csv("../data/train_types.csv")
+gdf = gdf.merge(info, on="line", how="left")
+
+colors = {
+    "Tokaido": "#1f77b4",
+    "Sanyo": "#ff7f0e",
+    "Kyushu": "#d62728",
+    "Nishi-Kyushu": "#9467bd",
+    "Tohoku": "#2ca02c",
+    "Joetsu": "#e377c2",
+    "Hokuriku": "#8c564b",
+    "Hokkaido": "#17becf",
+    "Akita": "#bcbd22",
+    "Yamagata": "#7f7f7f",
+}
+mini = ["Akita", "Yamagata"]
+
+m = folium.Map(location=[36.5, 137.5], zoom_start=5, tiles="OpenStreetMap")
+
+folium.GeoJson(
+    gdf,
+    style_function=lambda feature: {
+        "color": colors[feature["properties"]["line"]],
+        "weight": 4,
+        "dashArray": "8 6" if feature["properties"]["line"] in mini else None,
+    },
+    tooltip=folium.GeoJsonTooltip(fields=["line"], aliases=["Line:"]),
+    popup=folium.GeoJsonPopup(
+        fields=["line", "route", "train_types"],
+        aliases=["Line:", "Route:", "Train types:"],
+    ),
+).add_to(m)
+
+m
+```

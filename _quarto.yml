@@ -1,0 +1,30 @@
+project:
+  type: website
+
+website:
+  title: "Arvin Portfolio"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: teaching.qmd
+        text: Teaching
+      - href: about.qmd
+        text: About
+
+    right:
+      - icon: github
+        href: https://github.com/arvinrafim
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+
+

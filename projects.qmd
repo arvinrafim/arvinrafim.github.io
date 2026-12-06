@@ -1,0 +1,10 @@
+---
+title: "Projects"
+listing:
+  contents: projects
+  type: grid
+  sort: "date desc"
+  categories: true
+---
+
+A selection of my geospatial analysis work.

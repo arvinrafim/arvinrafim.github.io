@@ -1,0 +1,8 @@
+---
+title: "Sample Project"
+description: "A placeholder to test the project listing."
+date: 2026-01-01
+categories: [Test]
+---
+
+This is a placeholder page.

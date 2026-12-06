@@ -1,0 +1,27 @@
+---
+title: "This is Arvin Portfolio"
+---
+
+---
+title: "Hi, I'm Arvin"
+---
+
+I'm a **geospatial developer and researcher** based in Indonesia.
+I work on Geographic Information Systems Data Analytics.
+
+## My Education Background
+- Master of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)
+- Bachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)
+
+## What I do
+
+- Spatial data analysis with Python, GeoPandas, and DuckDB
+- Remote sensing with Google Earth Engine
+- Coaching students for the national Earth Science Olympiad
+
+## Get in touch
+
+Find my work on [GitHub](https://github.com/arvinrafim) or
+email me at [arvin.rafi.muhammad@gmail.com](mailto:arvin.rafi.muhammad@gmail.com).
+
+![](images/profile.jpg){width=200}
