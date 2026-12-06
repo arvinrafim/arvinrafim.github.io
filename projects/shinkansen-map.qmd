@@ -3,7 +3,7 @@ title: "Mapping Japan's Shinkansen Network"
 description: "An interactive map of Japan's high-speed rail lines and the train types running on each line."
 date: 2026-12-06
 categories: [Transportation, Web Map, Python]
-image: ../images/shinkansen-cover.png
+image: ../images/shinkansen-cover.jpg
 draft: false
 ---
 

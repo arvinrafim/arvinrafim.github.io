@@ -1,0 +1,39 @@
+---
+title: "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?"
+description: "An interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option."
+date: 2026-12-06
+categories: [Web Map, JavaScript, Python]
+page-layout: full
+css: ../assets/peta-visa.css
+include-after-body:
+  text: |
+    <script src="../assets/peta-visa.js"></script>
+resources:
+  - ../data/visa_indonesia.json
+  - ../assets/peta-visa.js
+---
+
+This map shows the entry requirements for every country and territory for holders of an
+ordinary Indonesian passport. The categories follow the legend of the map on the Wikipedia
+page *Visa requirements for Indonesian citizens*. Click a country on the map or in the list
+to see its requirements and notes.
+
+Turn on **I have a Schengen visa** to see the destinations that open up once you hold a
+Schengen visa. Besides the 29 Schengen member states, the visa also works for microstates
+such as Andorra and Vatican City, and for countries such as Taiwan, Saudi Arabia, Mexico and
+several Balkan states.
+
+::: {#peta-visa .column-page data-src="../data/visa_indonesia.json"}
+:::
+
+## How it works
+
+The data is scraped from Wikipedia with `scrape_visa.py` and saved as
+`visa_indonesia.json`. Each row of the table gets a category from its *Visa requirement*
+column. The "substitute visa" categories and the Schengen-visa status are read from the
+notes column.
+
+```bash
+python scrape_visa.py   # refresh visa_indonesia.json
+quarto render
+```
