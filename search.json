@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "For over five years, I have coached high school students for the Indonesian National Science Olympiad (OSN) in Earth Science, covering geology, meteorology, oceanography, and astronomy."
+  },
+  {
+    "objectID": "teaching.html#training-programs",
+    "href": "teaching.html#training-programs",
+    "title": "Teaching",
+    "section": "Training programs",
+    "text": "Training programs\n\nProvincial Olympiad Prep Course 2026\nA four-day intensive course for students preparing for the provincial-level competition.\n\nTopics: statistics, map reading, epicenter triangulation, integrated case studies\nIncludes a full mock test"
+  },
+  {
+    "objectID": "teaching.html#teaching-materials",
+    "href": "teaching.html#teaching-materials",
+    "title": "Teaching",
+    "section": "Teaching materials",
+    "text": "Teaching materials\n\nProblem sets with worked solutions\nCurriculum modules on data analysis and maps"
+  },
+  {
+    "objectID": "teaching.html#student-achievements",
+    "href": "teaching.html#student-achievements",
+    "title": "Teaching",
+    "section": "Student achievements",
+    "text": "Student achievements\n(Write your students’ results here.)"
+  },
+  {
+    "objectID": "projects/shinkansen-map.html",
+    "href": "projects/shinkansen-map.html",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "",
+    "text": "Japan’s Shinkansen is one of the world’s best-known high-speed rail networks. This project maps each Shinkansen line and the train types that run on it."
+  },
+  {
+    "objectID": "projects/shinkansen-map.html#overview",
+    "href": "projects/shinkansen-map.html#overview",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "",
+    "text": "Japan’s Shinkansen is one of the world’s best-known high-speed rail networks. This project maps each Shinkansen line and the train types that run on it."
+  },
+  {
+    "objectID": "projects/shinkansen-map.html#goals",
+    "href": "projects/shinkansen-map.html#goals",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Goals",
+    "text": "Goals\n\nMap all Shinkansen lines in one interactive map\nShow which train types operate on each line\nMake the map clickable: click a line to see its details"
+  },
+  {
+    "objectID": "projects/shinkansen-map.html#data",
+    "href": "projects/shinkansen-map.html#data",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Data",
+    "text": "Data\n\nLine routes: OpenStreetMap\nTrain types: (source to be added)"
+  },
+  {
+    "objectID": "projects/shinkansen-map.html#shinkansen-lines-and-train-types",
+    "href": "projects/shinkansen-map.html#shinkansen-lines-and-train-types",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Shinkansen lines and train types",
+    "text": "Shinkansen lines and train types\nTrain types as of December 2026. Inspection trains are not included.\n\n\n\n\n\n\n\nLine\nRoute\nTrain types\n\n\n\n\nTokaido\nTokyo – Shin-Osaka\nN700S; N700A\n\n\nSanyo\nShin-Osaka – Hakata\nN700S; N700A; N700; 700\n\n\nKyushu\nHakata – Kagoshima-Chuo\nN700 (7000/8000); 800\n\n\nNishi-Kyushu\nTakeo-Onsen – Nagasaki\nN700S (8000)\n\n\nTohoku\nTokyo – Shin-Aomori\nE5; H5; E6 (coupled with Komachi); E8 (coupled with Tsubasa); E2 (limited)\n\n\nJoetsu\nOmiya – Niigata\nE7\n\n\nHokuriku\nTakasaki – Tsuruga\nE7; W7\n\n\nHokkaido\nShin-Aomori – Shin-Hakodate-Hokuto\nH5; E5\n\n\nAkita\nMorioka – Akita\nE6\n\n\nYamagata\nFukushima – Shinjo\nE8"
+  },
+  {
+    "objectID": "projects/shinkansen-map.html#map",
+    "href": "projects/shinkansen-map.html#map",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Map",
+    "text": "Map\nDashed lines show the Akita and Yamagata “mini-Shinkansen”, which run on upgraded conventional lines shared with local trains.\n\n\nMake this Notebook Trusted to load map: File -&gt; Trust Notebook"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Arvin",
+    "section": "",
+    "text": "I’m a geospatial developer and researcher based in Indonesia. I work on Geographic Information Systems Data Analytics."
+  },
+  {
+    "objectID": "index.html#my-education-background",
+    "href": "index.html#my-education-background",
+    "title": "Hi, I’m Arvin",
+    "section": "My Education Background",
+    "text": "My Education Background\n\nMaster of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)\nBachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)"
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Hi, I’m Arvin",
+    "section": "What I do",
+    "text": "What I do\n\nSpatial data analysis with Python, GeoPandas, and DuckDB\nRemote sensing with Google Earth Engine\nCoaching students for the national Earth Science Olympiad"
+  },
+  {
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
+    "title": "Hi, I’m Arvin",
+    "section": "Get in touch",
+    "text": "Get in touch\nFind my work on GitHub or email me at arvin.rafi.muhammad@gmail.com."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+  }
+]
