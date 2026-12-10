@@ -28,13 +28,6 @@
     "text": "How it works\nThe data is scraped from Wikipedia with scrape_visa.py and saved as visa_indonesia.json. Each row of the table gets a category from its Visa requirement column. The “substitute visa” categories and the Schengen-visa status are read from the notes column.\npython scrape_visa.py   # refresh visa_indonesia.json\nquarto render"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Hi, I’m Arvin",
@@ -61,6 +54,20 @@
     "title": "Hi, I’m Arvin",
     "section": "Get in touch",
     "text": "Get in touch\nFind my work on GitHub or email me at arvin.rafi.muhammad@gmail.com."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "projects/foodpricemap.html",
+    "href": "projects/foodpricemap.html",
+    "title": "Healthy Diet Costs and Affordability",
+    "section": "",
+    "text": "This map combines two indicators from the World Bank Food Prices for Nutrition database:\n\nCost of a healthy diet (CoHD_PPP): cost per person per day, in 2021 PPP dollars.\nPopulation unable to afford it (CoHD_headcount): as a percentage of the population.\n\nEach indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.\n\n\n\n\n\n\n  Year: \n  \n\n\n\n\n  \n    \n      \n      \n    \n  \n\n\n\n\nNotes:\n\nTertile classes are recalculated every year, so the colors show each country’s position relative to others in that year, not absolute change over time.\nThe unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see CoHD_unafford_n.\nCountry boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.\n\nSource: World Bank, Food Prices for Nutrition (July 2026 update), read directly from data/food_prices_for_nutrition.csv."
   },
   {
     "objectID": "projects/shinkansen-map.html",
@@ -123,6 +130,6 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
   }
 ]

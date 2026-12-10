@@ -2,6 +2,7 @@
   {
     "listing": "/projects.html",
     "items": [
+      "/projects/foodpricemap.html",
       "/projects/shinkansen-map.html",
       "/projects/visa-map.html"
     ]
