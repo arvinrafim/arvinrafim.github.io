@@ -1,0 +1,239 @@
+---
+title: "Healthy Diet Costs and Affordability"
+subtitle: "Bivariate map: cost of a healthy diet (PPP$) × share of the population unable to afford it"
+format:
+  html:
+    page-layout: full
+image: ../images/food.jpg
+resources:
+  - ../data/food_prices_for_nutrition.csv
+---
+
+This map combines two indicators from the World Bank *Food Prices for Nutrition* database:
+
+- **Cost of a healthy diet** (`CoHD_PPP`): cost per person per day, in 2021 PPP dollars.
+- **Population unable to afford it** (`CoHD_headcount`): as a percentage of the population.
+
+Each indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.
+
+```{=html}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<style>
+  #map { height: 600px; border-radius: 8px; background: #dde8ef; }   /* ocean color */
+  .map-ctrl { background: white; padding: 8px 10px; border-radius: 6px;
+              box-shadow: 0 1px 4px rgba(0,0,0,.3); font: 13px/1.4 sans-serif; }
+  .legend-grid { display: grid; grid-template-columns: repeat(3, 22px); gap: 2px; }
+  .legend-grid div { width: 22px; height: 22px; }
+  .legend-wrap { display: grid; grid-template-columns: auto auto; align-items: end; gap: 4px; }
+  .legend-y { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; }
+</style>
+
+<p>
+  <label for="year">Year: </label>
+  <select id="year"></select>
+</p>
+
+<!-- Hatch pattern for countries without data -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <pattern id="nodata-hatch" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#f5f5f5"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#9e9e9e" stroke-width="2"/>
+    </pattern>
+  </defs>
+</svg>
+<div id="map"></div>
+
+<script>
+// CSV location relative to this page (projects/ -> data/)
+const CSV_URL = "../data/food_prices_for_nutrition.csv";
+const GEO_URL = "https://cdn.jsdelivr.net/gh/nvkelso/natural-earth-vector@master/geojson/ne_110m_admin_0_countries.geojson";
+// Point locations of tiny countries that are missing from the 1:110m polygons (Singapore, Malta, Bahrain, ...)
+const TINY_URL = "https://cdn.jsdelivr.net/gh/nvkelso/natural-earth-vector@master/geojson/ne_110m_admin_0_tiny_countries.geojson";
+
+let DATA = {};   // {ISO3: {n: name, p: [CoHD_PPP per year], u: [CoHD_headcount per year]}}
+let YEARS = [];
+
+// Split one CSV line, respecting quotes ("Korea, Rep.")
+function parseLine(line) {
+  const out = []; let cur = "", q = false;
+  for (const ch of line) {
+    if (ch === '"') q = !q;
+    else if (ch === "," && !q) { out.push(cur); cur = ""; }
+    else cur += ch;
+  }
+  out.push(cur);
+  return out;
+}
+
+// Turn the DataBank CSV export into the DATA object
+function buildData(text) {
+  const lines = text.split(/\r?\n/).filter(l => l.trim() !== "");
+  const head = parseLine(lines[0]);
+  const yearCols = head.map((h, i) => [h, i]).filter(([h]) => /^\d{4} \[YR/.test(h));
+  YEARS = yearCols.map(([h]) => +h.slice(0, 4));
+  const iName = head.indexOf("Country Name"), iCode = head.indexOf("Country Code"),
+        iSer = head.indexOf("Series Code");
+
+  const rows = lines.slice(1).map(parseLine).filter(r => r[iCode]);
+  const num = v => (v === ".." || v === "" || v === undefined) ? null : +v;
+
+  // Aggregates (regions, income groups, World) are identified by the *_PPP_PoP indicator, which is only filled for aggregates
+  const aggregates = new Set(rows
+    .filter(r => r[iSer] === "CoHD_PPP_PoP" && yearCols.some(([, i]) => num(r[i]) !== null))
+    .map(r => r[iCode]));
+
+  const data = {};
+  rows.forEach(r => {
+    const code = r[iCode], key = { CoHD_PPP: "p", CoHD_headcount: "u" }[r[iSer]];
+    if (!key || aggregates.has(code)) return;
+    data[code] = data[code] || { n: r[iName] };
+    data[code][key] = yearCols.map(([, i]) => num(r[i]));
+  });
+  return data;
+}
+
+// 3x3 bivariate palette (Joshua Stevens). Rows = population unable to afford (u), columns = cost (p)
+// Higher cost = bluer, larger share unable to afford = redder
+const COLORS = [
+  ["#e8e8e8", "#b0d5df", "#64acbe"],  // low u
+  ["#e4acac", "#ad9ea5", "#627f8c"],  // medium u
+  ["#c85a5a", "#985356", "#574249"]   // high u
+];
+const NODATA = "url(#nodata-hatch)";   // grey hatch, defined in the <svg> above the map
+
+const sel = document.getElementById("year");
+
+const map = L.map("map", { worldCopyJump: true }).setView([15, 10], 2);
+// No basemap tiles: the countries are fully colored, so the ocean is just the #map background color
+map.attributionControl.addAttribution("Data: World Bank Food Prices for Nutrition | Boundaries: Natural Earth");
+
+let layer, breaksP, breaksU;
+const dots = [];   // circle markers for small countries
+
+// Tertile breaks (33% and 67%)
+function tertiles(values) {
+  const v = values.slice().sort((a, b) => a - b);
+  const q = f => v[Math.floor(f * (v.length - 1))];
+  return [q(1/3), q(2/3)];
+}
+const cls = (x, b) => x <= b[0] ? 0 : x <= b[1] ? 1 : 2;
+
+// Match Natural Earth country codes to World Bank codes
+function lookup(props) {
+  const keys = [props.ISO_A3, props.ISO_A3_EH, props.ADM0_A3, props.WB_A3];
+  const k = keys.find(k => DATA[k]);
+  return k ? DATA[k] : null;
+}
+
+function style(f) {
+  const d = lookup(f.properties), i = YEARS.indexOf(+sel.value);
+  let fill = NODATA;
+  if (d && d.p?.[i] != null && d.u?.[i] != null) {
+    fill = COLORS[cls(d.u[i], breaksU)][cls(d.p[i], breaksP)];
+  }
+  return { fillColor: fill, fillOpacity: 0.9, color: "#666", weight: 0.8 };   // country borders
+}
+
+function tooltip(f) {
+  const d = lookup(f.properties), i = YEARS.indexOf(+sel.value);
+  if (!d) return `<b>${f.properties.NAME}</b><br>No data`;
+  const p = d.p?.[i] != null ? `$${d.p[i].toFixed(2)} / person / day` : "no data";
+  const u = d.u?.[i] != null ? `${d.u[i].toLocaleString("en-US")}%` : "no data";
+  return `<b>${d.n}</b> (${sel.value})<br>Cost of a healthy diet: ${p}<br>Unable to afford: ${u}`;
+}
+
+function update() {
+  const i = YEARS.indexOf(+sel.value);
+  const both = Object.values(DATA).filter(d => d.p?.[i] != null && d.u?.[i] != null);
+  breaksP = tertiles(both.map(d => d.p[i]));
+  breaksU = tertiles(both.map(d => d.u[i]));
+  layer.setStyle(style);
+  layer.eachLayer(l => l.setTooltipContent(tooltip(l.feature)));
+  dots.forEach(m => { m.setStyle(style(m.feature)); m.setTooltipContent(tooltip(m.feature)); });
+  updateLegend();
+}
+
+// Legend
+const legend = L.control({ position: "bottomleft" });
+legend.onAdd = () => L.DomUtil.create("div", "map-ctrl");
+legend.addTo(map);
+
+function updateLegend() {
+  let cells = "";
+  for (let r = 2; r >= 0; r--) for (let c = 0; c < 3; c++) {
+    cells += `<div style="background:${COLORS[r][c]}"></div>`;
+  }
+  legend.getContainer().innerHTML = `
+    <div class="legend-wrap">
+      <div class="legend-y">Unable to afford &rarr;</div>
+      <div class="legend-grid">${cells}</div>
+      <div></div><div>Cost &rarr;</div>
+    </div>
+    <div style="margin-top:6px">
+      Cost: &le;$${breaksP[0].toFixed(2)} | &le;$${breaksP[1].toFixed(2)} | higher<br>
+      Unable to afford: &le;${breaksU[0]}% | &le;${breaksU[1]}% | higher
+    </div>
+    <div style="margin-top:4px"><svg width="14" height="14" style="vertical-align:middle"><rect width="14" height="14" fill="${NODATA}" stroke="#999"/></svg> Incomplete data</div>`;
+}
+
+// Load the CSV (Windows-1252 encoding from DataBank), Natural Earth 1:110m country boundaries and tiny-country points
+Promise.all([
+  fetch(CSV_URL).then(r => r.arrayBuffer()).then(b => new TextDecoder("windows-1252").decode(b)),
+  fetch(GEO_URL).then(r => r.json()),
+  fetch(TINY_URL).then(r => r.json())
+]).then(([csv, geo, tiny]) => {
+  DATA = buildData(csv);
+  YEARS.forEach(y => sel.add(new Option(y, y)));
+  sel.value = YEARS[YEARS.length - 1];   // default: latest year
+
+  layer = L.geoJSON(geo, {
+    style: () => ({ fillColor: NODATA }),
+    onEachFeature: (f, l) => {
+      l.bindTooltip("", { sticky: true });
+      l.on("mouseover", () => l.setStyle({ weight: 2, color: "#333" }));
+      l.on("mouseout", () => layer.resetStyle(l));
+    }
+  }).addTo(map);
+  layer.options.style = style;   // resetStyle uses options.style
+
+  // Small countries get a circle marker so they stay visible when zoomed out
+  function addDot(feature, latlng) {
+    const m = L.circleMarker(latlng, { radius: 5 }).addTo(map);
+    m.feature = feature;
+    m.bindTooltip("", { sticky: true });
+    m.on("mouseover", () => m.setStyle({ weight: 2, color: "#333" }));
+    m.on("mouseout", () => m.setStyle(style(m.feature)));
+    dots.push(m);
+  }
+
+  // 1) Polygons that are very small (less than ~1.5 degrees across)
+  const drawn = new Set();
+  layer.eachLayer(l => {
+    drawn.add(l.feature.properties.ADM0_A3);
+    const b = l.getBounds(), p = l.feature.properties;
+    if (b.getEast() - b.getWest() < 1.5 && b.getNorth() - b.getSouth() < 1.5) addDot(l.feature, [p.LABEL_Y, p.LABEL_X]);
+  });
+
+  // 2) Tiny countries that have no polygon at 1:110m
+  tiny.features.forEach(f => {
+    if (drawn.has(f.properties.ADM0_A3)) return;
+    const [lng, lat] = f.geometry.coordinates;
+    addDot(f, [lat, lng]);
+  });
+  update();
+});
+
+sel.addEventListener("change", update);
+</script>
+```
+
+**Notes:**
+
+- Tertile classes are recalculated every year, so the colors show each country's position relative to others in that year, not absolute change over time.
+- The unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see `CoHD_unafford_n`.
+- Country boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.
+
+*Source: World Bank, Food Prices for Nutrition (July 2026 update), read directly from `data/food_prices_for_nutrition.csv`.*
