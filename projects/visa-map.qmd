@@ -8,6 +8,7 @@ css: ../assets/peta-visa.css
 include-after-body:
   text: |
     <script src="../assets/peta-visa.js"></script>
+image: ../images/passport_indonesian.jpg
 resources:
   - ../data/visa_indonesia.json
   - ../assets/peta-visa.js

@@ -1,6 +1,8 @@
 ---
 title: "Healthy Diet Costs and Affordability"
 subtitle: "Bivariate map: cost of a healthy diet (PPP$) × share of the population unable to afford it"
+date: 2026-12-06
+categories: [Food, Web Map]
 format:
   html:
     page-layout: full
