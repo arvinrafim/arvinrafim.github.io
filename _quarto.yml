@@ -11,6 +11,8 @@ website:
         text: Projects
       - href: teaching.qmd
         text: Teaching
+      - href: mengenalspasial.qmd
+        text: Mengenal Spasial
       - href: about.qmd
         text: About
 
