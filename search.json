@@ -14,67 +14,11 @@
     "text": "Training programs\n\nWith Mengenal Spasial\nMengenal Spasial is an organization that promotes spatial literacy in Indonesia. This includes a series of workshops on spatial thinking and geospatial technologies for high school students, university students, and the general public, whether or not they have prior experience with geography, earth science, GIS, and any related field.\nEstablished in July 2026, Mengenal Spasial has been actively conducting workshops and training sessions. The first training was held in July 2026 about data analysis training for preparation of the Indonesian National Science Olympiad (OSN) in Earth Science. The training was attended by more than 30 students from various high schools in Indonesia. Even it was new, the training received positive feedback from the participants and has send five students from Province level to National level. One of them got gold medal, one silver medal, and two honorable mention.\nWhile the current focus of Mengenal Spasial is for Geography and Earth Science Olympiad preparation, the organization is keep expanding its programs. One of the successful program is IELTS maps training, which was held in October 2026. The participants are general public who are interested in improving their IELTS writing skills, especially in describing maps.\nIn the future, Mengenal Spasial will continue to provide training and workshops for students and general public, with the aim of promoting spatial literacy and geospatial technologies in Indonesia. The organization will also collaborate with other institutions and organizations to expand its reach and impact.\n\n\nPrivate\nI am open to private tutoring for Earth Science, Geography, and Astronomy for National Science Olympiad (Olimpiade Sains Nasional, OSN) preparation. The tutoring sessions can be conducted online or in-person, depending on the location and availability of the students. For this purpose, please contact me directly via email or social media to discuss the details and schedule of the tutoring sessions.\nI am also open for GIS tutoring. For now, I am able to teach general GIS with various software. I am proficient at ArcGIS and QGIS, and I can also teach programming for GIS using Python and R. I am also open to teach other GIS software, such as Google Earth Engine and its application using google colab, depending on the needs and interests."
   },
   {
-    "objectID": "projects/visa-map.html",
-    "href": "projects/visa-map.html",
-    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "This map shows the entry requirements for every country and territory for holders of an ordinary Indonesian passport. The categories follow the legend of the map on the Wikipedia page Visa requirements for Indonesian citizens. Click a country on the map or in the list to see its requirements and notes.\nTurn on I have a Schengen visa to see the destinations that open up once you hold a Schengen visa. Besides the 29 Schengen member states, the visa also works for microstates such as Andorra and Vatican City, and for countries such as Taiwan, Saudi Arabia, Mexico and several Balkan states."
-  },
-  {
-    "objectID": "projects/visa-map.html#how-it-works",
-    "href": "projects/visa-map.html#how-it-works",
-    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
-    "section": "How it works",
-    "text": "How it works\nThe data is scraped from Wikipedia with scrape_visa.py and saved as visa_indonesia.json. Each row of the table gets a category from its Visa requirement column. The “substitute visa” categories and the Schengen-visa status are read from the notes column.\npython scrape_visa.py   # refresh visa_indonesia.json\nquarto render"
-  },
-  {
-    "objectID": "mengenalspasial.html",
-    "href": "mengenalspasial.html",
-    "title": "Mengenal Spasial",
-    "section": "",
-    "text": "Follow @mengenalspasial on instagram for updated info\nThis site is reserved for Mengenal Spasial."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Hi, I’m Arvin",
-    "section": "",
-    "text": "I’m a geospatial developer and researcher based in Indonesia. I work on Geographic Information Systems Data Analytics."
-  },
-  {
-    "objectID": "index.html#my-education-background",
-    "href": "index.html#my-education-background",
-    "title": "Hi, I’m Arvin",
-    "section": "My Education Background",
-    "text": "My Education Background\n\nMaster of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)\nBachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)"
-  },
-  {
-    "objectID": "index.html#what-i-do",
-    "href": "index.html#what-i-do",
-    "title": "Hi, I’m Arvin",
-    "section": "What I do",
-    "text": "What I do\n\nSpatial data analysis with Python, GeoPandas, and DuckDB\nRemote sensing with Google Earth Engine\nCoaching students for the national Earth Science Olympiad"
-  },
-  {
-    "objectID": "index.html#get-in-touch",
-    "href": "index.html#get-in-touch",
-    "title": "Hi, I’m Arvin",
-    "section": "Get in touch",
-    "text": "Get in touch\nFind my work on GitHub or email me at arvin.rafi.muhammad@gmail.com."
-  },
-  {
-    "objectID": "projects/foodpricemap.html",
-    "href": "projects/foodpricemap.html",
-    "title": "Healthy Diet Costs and Affordability",
-    "section": "",
-    "text": "This map combines two indicators from the World Bank Food Prices for Nutrition database:\n\nCost of a healthy diet (CoHD_PPP): cost per person per day, in 2021 PPP dollars.\nPopulation unable to afford it (CoHD_headcount): as a percentage of the population.\n\nEach indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.\n\n\n\n\n\n\n  Year: \n  \n\n\n\n\n  \n    \n      \n      \n    \n  \n\n\n\n\nNotes:\n\nTertile classes are recalculated every year, so the colors show each country’s position relative to others in that year, not absolute change over time.\nThe unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see CoHD_unafford_n.\nCountry boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.\n\nSource: World Bank, Food Prices for Nutrition (July 2026 update), read directly from data/food_prices_for_nutrition.csv."
+    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/shinkansen-map.html",
@@ -133,10 +77,73 @@
     "text": "Map\nDashed lines show the Akita and Yamagata “mini-Shinkansen”, which run on upgraded conventional lines shared with local trains.\n\n\nMake this Notebook Trusted to load map: File -&gt; Trust Notebook"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "projects/foodpricemap.html",
+    "href": "projects/foodpricemap.html",
+    "title": "Healthy Diet Costs and Affordability",
     "section": "",
-    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "This map combines two indicators from the World Bank Food Prices for Nutrition database:\n\nCost of a healthy diet (CoHD_PPP): cost per person per day, in 2021 PPP dollars.\nPopulation unable to afford it (CoHD_headcount): as a percentage of the population.\n\nEach indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.\n\n\n\n\n\n\n  Year: \n  \n\n\n\n\n  \n    \n      \n      \n    \n  \n\n\n\n\nNotes:\n\nTertile classes are recalculated every year, so the colors show each country’s position relative to others in that year, not absolute change over time.\nThe unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see CoHD_unafford_n.\nCountry boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.\n\nSource: World Bank, Food Prices for Nutrition (July 2026 update), read directly from data/food_prices_for_nutrition.csv."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Arvin",
+    "section": "",
+    "text": "I’m a geospatial developer and researcher based in Indonesia. I work on Geographic Information Systems Data Analytics."
+  },
+  {
+    "objectID": "index.html#my-education-background",
+    "href": "index.html#my-education-background",
+    "title": "Hi, I’m Arvin",
+    "section": "My Education Background",
+    "text": "My Education Background\n\nMaster of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)\nBachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)"
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Hi, I’m Arvin",
+    "section": "What I do",
+    "text": "What I do\n\nSpatial data analysis with Python, GeoPandas, and DuckDB\nRemote sensing with Google Earth Engine\nCoaching students for the national Earth Science Olympiad"
+  },
+  {
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
+    "title": "Hi, I’m Arvin",
+    "section": "Get in touch",
+    "text": "Get in touch\nFind my work on GitHub or email me at arvin.rafi.muhammad@gmail.com.\nConnect with me on LinkedIn for updates"
+  },
+  {
+    "objectID": "mengenalspasial.html",
+    "href": "mengenalspasial.html",
+    "title": "Mengenal Spasial",
+    "section": "",
+    "text": "Follow @mengenalspasial on instagram for updated info\nThis site is reserved for Mengenal Spasial."
+  },
+  {
+    "objectID": "projects/visa-map.html",
+    "href": "projects/visa-map.html",
+    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
+    "section": "",
+    "text": "This map shows the entry requirements for every country and territory for holders of an ordinary Indonesian passport. The categories follow the legend of the map on the Wikipedia page Visa requirements for Indonesian citizens. Click a country on the map or in the list to see its requirements and notes.\nTurn on I have a Schengen visa to see the destinations that open up once you hold a Schengen visa. Besides the 29 Schengen member states, the visa also works for microstates such as Andorra and Vatican City, and for countries such as Taiwan, Saudi Arabia, Mexico and several Balkan states."
+  },
+  {
+    "objectID": "projects/visa-map.html#how-it-works",
+    "href": "projects/visa-map.html#how-it-works",
+    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
+    "section": "How it works",
+    "text": "How it works\nThe data is scraped from Wikipedia with scrape_visa.py and saved as visa_indonesia.json. Each row of the table gets a category from its Visa requirement column. The “substitute visa” categories and the Schengen-visa status are read from the notes column.\npython scrape_visa.py   # refresh visa_indonesia.json\nquarto render"
+  },
+  {
+    "objectID": "services.html",
+    "href": "services.html",
+    "title": "Services",
+    "section": "",
+    "text": "I help organizations, researchers, and students turn spatial data into insight, and help learners build real geospatial skills."
+  },
+  {
+    "objectID": "services.html#lets-talk",
+    "href": "services.html#lets-talk",
+    "title": "Services",
+    "section": "Let’s talk",
+    "text": "Let’s talk\nAvailable for projects and tutoring, online or in person.\nEmail me LinkedIn\nFor olympiad preparation or getting to know the world of geography, earth science, and more, check out Mengenal Spasial:\nMengenal Spasial"
   }
 ]
