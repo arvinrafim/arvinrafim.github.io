@@ -1,0 +1,55 @@
+---
+title: "Services"
+toc: false
+---
+
+I help organizations, researchers, and students **turn spatial data into insight**,
+and help learners build real geospatial skills.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### 🗺️ Geospatial Analysis
+Spatial data processing, analysis, and mapping from various GIS sources, including vector (Shapefile, KML, GPKG, GeoJSON, GeoParquet, and more) and raster data (GeoTIFF and other remote sensing formats). I can also help with data scraping, cleaning, and processing for geospatial analysis, using ArcGIS, QGIS, RustGIS, and Google Earth Engine, as well as GIS programming in Python and R.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### 🛰️ Remote Sensing
+Google Earth Engine workflows: land cover, change detection, environmental monitoring. I've been worked with Landsat, Sentinel, MODIS, and other satellite imagery for various applications, including land use/land cover mapping, vegetation analysis, and environmental monitoring.
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### 💻 GIS Training & Tutoring
+Whether you want to upskill or learn GIS from scratch, I can teach you ArcGIS, QGIS, and GIS programming in Python/R. Available for private, small-group, or large-group sessions.
+
+*For: students, researchers, and professionals.*
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### 🏅 Olympiad Coaching
+OSN Earth Science, Geography, and Astronomy preparation, coaching since 2018. Many students got medal in national phase.
+
+*For: high school students.*
+
+[Learn more →](teaching.qmd)
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### 🌏 Learn the spatial mindset for everyone. Check out Mengenal Spasial. No basics needed 
+Learning is for everyone. Why not check out Mengenal Spasial, an organization that promotes spatial literacy in Indonesia. We provide workshops and training sessions for high school students, university students, and the general public, whether or not they have prior experience with geography, earth science, GIS, and any related field.
+
+[Learn more →](mengenalspasial.qmd)
+:::
+
+:::
+
+## Let's talk
+
+Available for projects and tutoring, online or in person.
+
+[Email me](mailto:arvin.rafi.muhammad@gmail.com){.btn .btn-primary}
+[LinkedIn](https://www.linkedin.com/in/arvinrafim/){.btn .btn-outline-primary}
+
+For olympiad preparation or getting to know the world of geography, earth science, and more, check out Mengenal Spasial:
+
+[Mengenal Spasial](mengenalspasial.qmd){.btn .btn-outline-primary}

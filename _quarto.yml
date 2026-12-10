@@ -13,8 +13,8 @@ website:
         text: Teaching
       - href: mengenalspasial.qmd
         text: Mengenal Spasial
-      - href: about.qmd
-        text: About
+      - href: services.qmd
+        text: services
 
     right:
       - icon: github
