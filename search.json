@@ -18,7 +18,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\nUrban Expansion of Jabodetabek, 1975–2020\n\n\n\nUrbanisation\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/shinkansen-map.html",
@@ -77,11 +77,18 @@
     "text": "Map\nDashed lines show the Akita and Yamagata “mini-Shinkansen”, which run on upgraded conventional lines shared with local trains.\n\n\nMake this Notebook Trusted to load map: File -&gt; Trust Notebook"
   },
   {
-    "objectID": "projects/foodpricemap.html",
-    "href": "projects/foodpricemap.html",
-    "title": "Healthy Diet Costs and Affordability",
+    "objectID": "projects/jabodetabek_urban.html",
+    "href": "projects/jabodetabek_urban.html",
+    "title": "Urban Expansion of Jabodetabek, 1975–2020",
     "section": "",
-    "text": "This map combines two indicators from the World Bank Food Prices for Nutrition database:\n\nCost of a healthy diet (CoHD_PPP): cost per person per day, in 2021 PPP dollars.\nPopulation unable to afford it (CoHD_headcount): as a percentage of the population.\n\nEach indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.\n\n\n\n\n\n\n  Year: \n  \n\n\n\n\n  \n    \n      \n      \n    \n  \n\n\n\n\nNotes:\n\nTertile classes are recalculated every year, so the colors show each country’s position relative to others in that year, not absolute change over time.\nThe unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see CoHD_unafford_n.\nCountry boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.\n\nSource: World Bank, Food Prices for Nutrition (July 2026 update), read directly from data/food_prices_for_nutrition.csv."
+    "text": "This map shows when each 200 m cell in Jabodetabek first became built-up (more than 20% of its area covered by buildings). Use the layer control to turn each period on or off.\nData: GHSL Built-up Surface (European Commission, JRC), processed with the Google Earth Engine Python API."
+  },
+  {
+    "objectID": "mengenalspasial.html",
+    "href": "mengenalspasial.html",
+    "title": "Mengenal Spasial",
+    "section": "",
+    "text": "Follow @mengenalspasial on instagram for updated info\nThis site is reserved for Mengenal Spasial."
   },
   {
     "objectID": "index.html",
@@ -112,11 +119,11 @@
     "text": "Get in touch\nFind my work on GitHub or email me at arvin.rafi.muhammad@gmail.com.\nConnect with me on LinkedIn for updates"
   },
   {
-    "objectID": "mengenalspasial.html",
-    "href": "mengenalspasial.html",
-    "title": "Mengenal Spasial",
+    "objectID": "projects/foodpricemap.html",
+    "href": "projects/foodpricemap.html",
+    "title": "Healthy Diet Costs and Affordability",
     "section": "",
-    "text": "Follow @mengenalspasial on instagram for updated info\nThis site is reserved for Mengenal Spasial."
+    "text": "This map combines two indicators from the World Bank Food Prices for Nutrition database:\n\nCost of a healthy diet (CoHD_PPP): cost per person per day, in 2021 PPP dollars.\nPopulation unable to afford it (CoHD_headcount): as a percentage of the population.\n\nEach indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.\n\n\n\n\n\n\n  Year: \n  \n\n\n\n\n  \n    \n      \n      \n    \n  \n\n\n\n\nNotes:\n\nTertile classes are recalculated every year, so the colors show each country’s position relative to others in that year, not absolute change over time.\nThe unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see CoHD_unafford_n.\nCountry boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.\n\nSource: World Bank, Food Prices for Nutrition (July 2026 update), read directly from data/food_prices_for_nutrition.csv."
   },
   {
     "objectID": "projects/visa-map.html",
