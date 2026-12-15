@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Jabodetabek public transport walking coverage – Arvin Portfolio</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-48eea8e06ff06eb442a2daacfce5ac08.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="../styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Arvin Portfolio</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../teaching.html"> 
+<span class="menu-text">Teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../mengenalspasial.html"> 
+<span class="menu-text">Mengenal Spasial</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../services.html"> 
+<span class="menu-text">services</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/arvinrafim"> <i class="bi bi-github" role="img">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#setup" id="toc-setup" class="nav-link active" data-scroll-target="#setup">0. Setup</a></li>
+  <li><a href="#study-area-jabodetabek" id="toc-study-area-jabodetabek" class="nav-link" data-scroll-target="#study-area-jabodetabek">1. Study area: Jabodetabek</a></li>
+  <li><a href="#rail-stations-openstreetmap" id="toc-rail-stations-openstreetmap" class="nav-link" data-scroll-target="#rail-stations-openstreetmap">2. Rail stations (OpenStreetMap)</a></li>
+  <li><a href="#transjakarta-and-mikrotrans-stops-official-gtfs" id="toc-transjakarta-and-mikrotrans-stops-official-gtfs" class="nav-link" data-scroll-target="#transjakarta-and-mikrotrans-stops-official-gtfs">3. Transjakarta and Mikrotrans stops (official GTFS)</a></li>
+  <li><a href="#combine-stops-inside-jabodetabek" id="toc-combine-stops-inside-jabodetabek" class="nav-link" data-scroll-target="#combine-stops-inside-jabodetabek">4. Combine stops inside Jabodetabek</a></li>
+  <li><a href="#walking-area-streets-reachable-within-1-km" id="toc-walking-area-streets-reachable-within-1-km" class="nav-link" data-scroll-target="#walking-area-streets-reachable-within-1-km">5–7. Walking area: streets reachable within 1 km</a>
+  <ul class="collapse">
+  <li><a href="#walkable-street-network-openstreetmap-no-toll-roads" id="toc-walkable-street-network-openstreetmap-no-toll-roads" class="nav-link" data-scroll-target="#walkable-street-network-openstreetmap-no-toll-roads">5. Walkable street network (OpenStreetMap, no toll roads)</a></li>
+  <li><a href="#walking-distance-from-the-nearest-stop" id="toc-walking-distance-from-the-nearest-stop" class="nav-link" data-scroll-target="#walking-distance-from-the-nearest-stop">6. Walking distance from the nearest stop</a></li>
+  <li><a href="#reachable-street-segments" id="toc-reachable-street-segments" class="nav-link" data-scroll-target="#reachable-street-segments">7. Reachable street segments</a></li>
+  </ul></li>
+  <li><a href="#population-grid-ghs-pop-2025-100-m" id="toc-population-grid-ghs-pop-2025-100-m" class="nav-link" data-scroll-target="#population-grid-ghs-pop-2025-100-m">8. Population grid (GHS-POP 2025, 100 m)</a></li>
+  <li><a href="#two-scenarios-on-a-10-m-sub-grid" id="toc-two-scenarios-on-a-10-m-sub-grid" class="nav-link" data-scroll-target="#two-scenarios-on-a-10-m-sub-grid">9. Two scenarios on a 10 m sub-grid</a></li>
+  <li><a href="#results-per-region-csv-for-the-website" id="toc-results-per-region-csv-for-the-website" class="nav-link" data-scroll-target="#results-per-region-csv-for-the-website">10. Results per region (CSV for the website)</a></li>
+  <li><a href="#quick-look-map-check-only-not-exported" id="toc-quick-look-map-check-only-not-exported" class="nav-link" data-scroll-target="#quick-look-map-check-only-not-exported">11. Quick-look map (check only, not exported)</a></li>
+  <li><a href="#website-files" id="toc-website-files" class="nav-link" data-scroll-target="#website-files">12. Website files</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Jabodetabek public transport walking coverage</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>How many people in Jabodetabek live more than a <strong>1 km walk along the street network</strong> from a rail station, a Transjakarta stop or a Mikrotrans stop?</p>
+<p>Two scenarios on the GHS-POP 100 m grid:</p>
+<ul>
+<li><strong>Scenario 1 (intersect):</strong> a cell is covered if any part of it touches the walking area</li>
+<li><strong>Scenario 2 (within):</strong> a cell is covered only if it lies fully inside the walking area</li>
+</ul>
+<p><strong>How to run (Windows):</strong> open a terminal, activate the Miniconda env, then start JupyterLab from the repo root (VS Code notebooks crash on this env because of conda activation issues):</p>
+<pre><code>&amp; C:\Users\Arvin\miniconda3\shell\condabin\conda-hook.ps1
+conda activate portfolio
+jupyter lab</code></pre>
+<p><strong>Inputs</strong> (in <code>data-raw/</code>, not committed): - <code>transjakarta_gtfs.zip</code>: official Transjakarta GTFS, https://gtfs.transjakarta.co.id/files/file_gtfs.zip - <code>GHS_POP_E2025*.tif</code>: GHS-POP R2023A, epoch 2025, 100 m, Mollweide (tile R10_C29)</p>
+<p><strong>Outputs</strong> (in <code>data/</code>, read by <code>projects/jabodetabek-transit.qmd</code>): <code>jabodetabek_transit_coverage.csv</code>, <code>jabodetabek_transit_grid.geojson</code>, <code>jabodetabek_rail_stations.geojson</code>, <code>jabodetabek_bus_stops.geojson</code>, <code>coverage_intersect.png</code>, <code>coverage_within.png</code>, <code>coverage_bounds.json</code></p>
+<p>Slow steps are cached in <code>data-raw/</code> (<code>walk_network.graphml</code>, <code>reach_lines.gpkg</code>), so a rerun after a crash skips them.</p>
+<p>Clear outputs before committing: <code>jupyter nbconvert --clear-output --inplace scripts/transit_coverage.ipynb</code></p>
+<section id="setup" class="level2">
+<h2 class="anchored" data-anchor-id="setup">0. Setup</h2>
+<div id="c2" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> os, sys, gc, json, zipfile</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co"># GDAL data path for conda envs on Windows (silences GDAL_DATA warnings)</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>os.environ.setdefault(<span class="st">"GDAL_DATA"</span>, os.path.join(sys.prefix, <span class="st">"Library"</span>, <span class="st">"share"</span>, <span class="st">"gdal"</span>))</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> geopandas <span class="im">as</span> gpd</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> networkx <span class="im">as</span> nx</span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> osmnx <span class="im">as</span> ox</span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> rasterio</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> matplotlib.pyplot <span class="im">as</span> plt</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> matplotlib.colors <span class="im">import</span> ListedColormap</span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> matplotlib.patches <span class="im">import</span> Patch</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> PIL <span class="im">import</span> Image</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> rasterio.features <span class="im">import</span> rasterize</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> rasterio.merge <span class="im">import</span> merge</span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> rasterio.transform <span class="im">import</span> array_bounds</span>
+<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> rasterio.warp <span class="im">import</span> calculate_default_transform, reproject, transform_bounds, Resampling</span>
+<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> scipy <span class="im">import</span> ndimage</span>
+<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> shapely.geometry <span class="im">import</span> box</span>
+<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> shapely.ops <span class="im">import</span> substring</span>
+<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a><span class="co"># Paths (works when the notebook runs from scripts/ or from the repo root)</span></span>
+<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>ROOT <span class="op">=</span> Path.cwd().parent <span class="cf">if</span> Path.cwd().name <span class="op">==</span> <span class="st">"scripts"</span> <span class="cf">else</span> Path.cwd()</span>
+<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>RAW <span class="op">=</span> ROOT <span class="op">/</span> <span class="st">"data-raw"</span>          <span class="co"># large inputs + caches, not committed</span></span>
+<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a>SITE_DATA <span class="op">=</span> ROOT <span class="op">/</span> <span class="st">"data"</span>        <span class="co"># small outputs for the website, committed</span></span>
+<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a>SITE_DATA.mkdir(exist_ok<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a>GTFS_ZIP <span class="op">=</span> RAW <span class="op">/</span> <span class="st">"transjakarta_gtfs.zip"</span></span>
+<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>GHS_FILES <span class="op">=</span> <span class="bu">sorted</span>(RAW.glob(<span class="st">"GHS_POP_E2025*.tif"</span>))</span>
+<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a><span class="co"># CRS</span></span>
+<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a>UTM <span class="op">=</span> <span class="st">"EPSG:32748"</span>    <span class="co"># meters: network distances and buffers</span></span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a>MOLL <span class="op">=</span> <span class="st">"ESRI:54009"</span>   <span class="co"># native GHS-POP grid (equal area)</span></span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a>WEB <span class="op">=</span> <span class="st">"EPSG:3857"</span>     <span class="co"># Web Mercator: PNG overlays for Leaflet</span></span>
+<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a><span class="co"># Parameters</span></span>
+<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a>MAX_DIST <span class="op">=</span> <span class="dv">1000</span>       <span class="co"># walking distance (m)</span></span>
+<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a>ROAD_BUF <span class="op">=</span> <span class="dv">50</span>         <span class="co"># half-width of the corridor around reachable streets (m)</span></span>
+<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a>MAX_HOLE_HA <span class="op">=</span> <span class="dv">5</span>       <span class="co"># enclosed gaps up to this size count as reachable (see step 9)</span></span>
+<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a>SUB <span class="op">=</span> <span class="dv">10</span>              <span class="co"># 10 x 10 sub-cells (10 m) per GHS cell</span></span>
+<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a>K <span class="op">=</span> <span class="dv">10</span>                <span class="co"># 10 x 100 m = 1 km grid for the website</span></span>
+<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a><span class="co"># OSMnx: cache downloads; VK Maps Overpass mirror (the main server is often at capacity)</span></span>
+<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a>ox.settings.use_cache <span class="op">=</span> <span class="va">True</span></span>
+<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a>ox.settings.cache_folder <span class="op">=</span> <span class="bu">str</span>(RAW <span class="op">/</span> <span class="st">"cache"</span>)</span>
+<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a>ox.settings.overpass_url <span class="op">=</span> <span class="st">"https://maps.mail.ru/osm/tools/overpass/api"</span></span>
+<span id="cb2-50"><a href="#cb2-50" aria-hidden="true" tabindex="-1"></a>ox.settings.overpass_rate_limit <span class="op">=</span> <span class="va">False</span>   <span class="co"># this mirror has no /status endpoint</span></span>
+<span id="cb2-51"><a href="#cb2-51" aria-hidden="true" tabindex="-1"></a>ox.settings.requests_timeout <span class="op">=</span> <span class="dv">600</span></span>
+<span id="cb2-52"><a href="#cb2-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-53"><a href="#cb2-53" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"GTFS:"</span>, GTFS_ZIP.exists())</span>
+<span id="cb2-54"><a href="#cb2-54" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"GHS-POP:"</span>, GHS_FILES)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="study-area-jabodetabek" class="level2">
+<h2 class="anchored" data-anchor-id="study-area-jabodetabek">1. Study area: Jabodetabek</h2>
+<p>13 cities/regencies. Kepulauan Seribu is excluded (not reachable by the mainland street network).</p>
+<div id="c4" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>aoi_file <span class="op">=</span> RAW <span class="op">/</span> <span class="st">"aoi.gpkg"</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> aoi_file.exists():</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    aoi <span class="op">=</span> gpd.read_file(aoi_file)</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a><span class="cf">else</span>:</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>    regions <span class="op">=</span> {</span>
+<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Jakarta Pusat"</span>: <span class="st">"Jakarta Pusat, Indonesia"</span>,</span>
+<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Jakarta Utara"</span>: <span class="st">"Jakarta Utara, Indonesia"</span>,</span>
+<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Jakarta Barat"</span>: <span class="st">"Jakarta Barat, Indonesia"</span>,</span>
+<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Jakarta Selatan"</span>: <span class="st">"Jakarta Selatan, Indonesia"</span>,</span>
+<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Jakarta Timur"</span>: <span class="st">"Jakarta Timur, Indonesia"</span>,</span>
+<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Kota Bogor"</span>: <span class="st">"Kota Bogor, Jawa Barat, Indonesia"</span>,</span>
+<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Kabupaten Bogor"</span>: <span class="st">"Kabupaten Bogor, Jawa Barat, Indonesia"</span>,</span>
+<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Kota Depok"</span>: <span class="st">"Kota Depok, Jawa Barat, Indonesia"</span>,</span>
+<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Kota Tangerang"</span>: <span class="st">"Kota Tangerang, Banten, Indonesia"</span>,</span>
+<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Kabupaten Tangerang"</span>: <span class="st">"Kabupaten Tangerang, Banten, Indonesia"</span>,</span>
+<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Kota Tangerang Selatan"</span>: <span class="st">"Kota Tangerang Selatan, Banten, Indonesia"</span>,</span>
+<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Kota Bekasi"</span>: <span class="st">"Kota Bekasi, Jawa Barat, Indonesia"</span>,</span>
+<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a>        <span class="st">"Kabupaten Bekasi"</span>: <span class="st">"Kabupaten Bekasi, Jawa Barat, Indonesia"</span>,</span>
+<span id="cb3-19"><a href="#cb3-19" aria-hidden="true" tabindex="-1"></a>    }</span>
+<span id="cb3-20"><a href="#cb3-20" aria-hidden="true" tabindex="-1"></a>    geo <span class="op">=</span> ox.geocode_to_gdf(<span class="bu">list</span>(regions.values()))</span>
+<span id="cb3-21"><a href="#cb3-21" aria-hidden="true" tabindex="-1"></a>    aoi <span class="op">=</span> gpd.GeoDataFrame({<span class="st">"region"</span>: <span class="bu">list</span>(regions.keys())}, geometry<span class="op">=</span>geo.geometry.values, crs<span class="op">=</span><span class="dv">4326</span>)</span>
+<span id="cb3-22"><a href="#cb3-22" aria-hidden="true" tabindex="-1"></a>    aoi.to_file(aoi_file)</span>
+<span id="cb3-23"><a href="#cb3-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb3-24"><a href="#cb3-24" aria-hidden="true" tabindex="-1"></a>aoi_union <span class="op">=</span> aoi.union_all()</span>
+<span id="cb3-25"><a href="#cb3-25" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(aoi), <span class="st">"regions"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="rail-stations-openstreetmap" class="level2">
+<h2 class="anchored" data-anchor-id="rail-stations-openstreetmap">2. Rail stations (OpenStreetMap)</h2>
+<p>KRL Commuter Line, MRT, LRT Jakarta, LRT Jabodebek, Whoosh Halim.</p>
+<div id="c6" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>osm_rail <span class="op">=</span> ox.features_from_polygon(aoi_union, {<span class="st">"railway"</span>: [<span class="st">"station"</span>, <span class="st">"halt"</span>]}).reset_index()</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>osm_rail <span class="op">=</span> osm_rail[osm_rail[<span class="st">"railway"</span>].isin([<span class="st">"station"</span>, <span class="st">"halt"</span>])]</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>rail <span class="op">=</span> gpd.GeoDataFrame(</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>    {<span class="st">"type"</span>: <span class="st">"rail"</span>, <span class="st">"category"</span>: <span class="st">"Rail"</span>, <span class="st">"name"</span>: osm_rail.get(<span class="st">"name"</span>), <span class="st">"routes"</span>: <span class="va">None</span>},</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>    geometry<span class="op">=</span>osm_rail.geometry.representative_point(),   <span class="co"># station polygons -&gt; points</span></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    crs<span class="op">=</span><span class="dv">4326</span>,</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(rail), <span class="st">"rail stations"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="transjakarta-and-mikrotrans-stops-official-gtfs" class="level2">
+<h2 class="anchored" data-anchor-id="transjakarta-and-mikrotrans-stops-official-gtfs">3. Transjakarta and Mikrotrans stops (official GTFS)</h2>
+<p>A stop served only by Mikrotrans routes (codes starting with <code>JAK</code>) is “Mikrotrans”; a stop served by any other Transjakarta route (BRT, non-BRT, Transjabodetabek) is “Transjakarta”. Only stops with scheduled trips are kept.</p>
+<div id="c8" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="cf">with</span> zipfile.ZipFile(GTFS_ZIP) <span class="im">as</span> z:</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    gstops <span class="op">=</span> pd.read_csv(z.<span class="bu">open</span>(<span class="st">"stops.txt"</span>), dtype<span class="op">=</span><span class="bu">str</span>)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    routes <span class="op">=</span> pd.read_csv(z.<span class="bu">open</span>(<span class="st">"routes.txt"</span>), dtype<span class="op">=</span><span class="bu">str</span>)</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    trips <span class="op">=</span> pd.read_csv(z.<span class="bu">open</span>(<span class="st">"trips.txt"</span>), usecols<span class="op">=</span>[<span class="st">"route_id"</span>, <span class="st">"trip_id"</span>], dtype<span class="op">=</span><span class="bu">str</span>)</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>    st <span class="op">=</span> pd.read_csv(z.<span class="bu">open</span>(<span class="st">"stop_times.txt"</span>), usecols<span class="op">=</span>[<span class="st">"trip_id"</span>, <span class="st">"stop_id"</span>], dtype<span class="op">=</span><span class="bu">str</span>)</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>routes[<span class="st">"mikro"</span>] <span class="op">=</span> routes[<span class="st">"route_short_name"</span>].fillna(<span class="st">""</span>).<span class="bu">str</span>.upper().<span class="bu">str</span>.startswith(<span class="st">"JAK"</span>)</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"GTFS routes:"</span>, <span class="bu">len</span>(routes), <span class="st">"| Mikrotrans routes:"</span>, routes[<span class="st">"mikro"</span>].<span class="bu">sum</span>())</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a><span class="co"># Which routes serve each stop</span></span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>sr <span class="op">=</span> (st.drop_duplicates()</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>        .merge(trips, on<span class="op">=</span><span class="st">"trip_id"</span>)</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>        .merge(routes[[<span class="st">"route_id"</span>, <span class="st">"route_short_name"</span>, <span class="st">"mikro"</span>]], on<span class="op">=</span><span class="st">"route_id"</span>)</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>        .drop_duplicates([<span class="st">"stop_id"</span>, <span class="st">"route_id"</span>]))</span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>per_stop <span class="op">=</span> sr.groupby(<span class="st">"stop_id"</span>).agg(</span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>    only_mikro<span class="op">=</span>(<span class="st">"mikro"</span>, <span class="st">"all"</span>),</span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>    routes<span class="op">=</span>(<span class="st">"route_short_name"</span>, <span class="kw">lambda</span> s: <span class="st">", "</span>.join(<span class="bu">sorted</span>(s.dropna().unique()))),</span>
+<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb5-19"><a href="#cb5-19" aria-hidden="true" tabindex="-1"></a>per_stop[<span class="st">"category"</span>] <span class="op">=</span> np.where(per_stop[<span class="st">"only_mikro"</span>], <span class="st">"Mikrotrans"</span>, <span class="st">"Transjakarta"</span>)</span>
+<span id="cb5-20"><a href="#cb5-20" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-21"><a href="#cb5-21" aria-hidden="true" tabindex="-1"></a>bus <span class="op">=</span> gstops.merge(per_stop, left_on<span class="op">=</span><span class="st">"stop_id"</span>, right_index<span class="op">=</span><span class="va">True</span>)   <span class="co"># served stops only</span></span>
+<span id="cb5-22"><a href="#cb5-22" aria-hidden="true" tabindex="-1"></a>bus <span class="op">=</span> gpd.GeoDataFrame(</span>
+<span id="cb5-23"><a href="#cb5-23" aria-hidden="true" tabindex="-1"></a>    {<span class="st">"type"</span>: <span class="st">"bus"</span>, <span class="st">"category"</span>: bus[<span class="st">"category"</span>], <span class="st">"name"</span>: bus[<span class="st">"stop_name"</span>], <span class="st">"routes"</span>: bus[<span class="st">"routes"</span>]},</span>
+<span id="cb5-24"><a href="#cb5-24" aria-hidden="true" tabindex="-1"></a>    geometry<span class="op">=</span>gpd.points_from_xy(bus[<span class="st">"stop_lon"</span>].astype(<span class="bu">float</span>), bus[<span class="st">"stop_lat"</span>].astype(<span class="bu">float</span>)),</span>
+<span id="cb5-25"><a href="#cb5-25" aria-hidden="true" tabindex="-1"></a>    crs<span class="op">=</span><span class="dv">4326</span>,</span>
+<span id="cb5-26"><a href="#cb5-26" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb5-27"><a href="#cb5-27" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(bus), <span class="st">"bus stops"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="combine-stops-inside-jabodetabek" class="level2">
+<h2 class="anchored" data-anchor-id="combine-stops-inside-jabodetabek">4. Combine stops inside Jabodetabek</h2>
+<div id="c10" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>stops <span class="op">=</span> gpd.GeoDataFrame(pd.concat([rail, bus], ignore_index<span class="op">=</span><span class="va">True</span>), crs<span class="op">=</span><span class="dv">4326</span>)</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>stops <span class="op">=</span> stops[stops.within(aoi_union)].reset_index(drop<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>stops.to_file(RAW <span class="op">/</span> <span class="st">"transit_stops.gpkg"</span>)</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>stops_utm <span class="op">=</span> stops.to_crs(UTM)</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(stops[<span class="st">"category"</span>].value_counts())</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="walking-area-streets-reachable-within-1-km" class="level2">
+<h2 class="anchored" data-anchor-id="walking-area-streets-reachable-within-1-km">5–7. Walking area: streets reachable within 1 km</h2>
+<p>The slowest part (30–60 min the first time). The result is cached in <code>reach_lines.gpkg</code>; if that file exists, steps 5–7 are skipped.</p>
+<div id="c12" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>reach_file <span class="op">=</span> RAW <span class="op">/</span> <span class="st">"reach_lines.gpkg"</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>NEED_NETWORK <span class="op">=</span> <span class="kw">not</span> reach_file.exists()</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">"Run network steps:"</span>, NEED_NETWORK)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<section id="walkable-street-network-openstreetmap-no-toll-roads" class="level3">
+<h3 class="anchored" data-anchor-id="walkable-street-network-openstreetmap-no-toll-roads">5. Walkable street network (OpenStreetMap, no toll roads)</h3>
+<p>Downloaded only within 1 km (straight line) of a stop: a 1 km walk can never leave that circle. <code>retain_all=True</code> keeps isolated network pieces around remote stations.</p>
+<div id="c14" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> NEED_NETWORK:</span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>    graph_file <span class="op">=</span> RAW <span class="op">/</span> <span class="st">"walk_network.graphml"</span></span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> graph_file.exists():</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>        G <span class="op">=</span> ox.load_graphml(graph_file)</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>        area <span class="op">=</span> gpd.GeoSeries([stops_utm.<span class="bu">buffer</span>(MAX_DIST).union_all()], crs<span class="op">=</span>UTM).to_crs(<span class="dv">4326</span>).iloc[<span class="dv">0</span>]</span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>        area <span class="op">=</span> area.intersection(aoi_union)</span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>        G <span class="op">=</span> ox.graph_from_polygon(area, network_type<span class="op">=</span><span class="st">"walk"</span>, retain_all<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>        ox.save_graphml(G, graph_file)</span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>    Gp <span class="op">=</span> ox.project_graph(G, to_crs<span class="op">=</span>UTM)</span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>    <span class="kw">del</span> G</span>
+<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>    gc.collect()</span>
+<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="st">"nodes:"</span>, <span class="bu">len</span>(Gp.nodes), <span class="st">"| edges:"</span>, <span class="bu">len</span>(Gp.edges))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="walking-distance-from-the-nearest-stop" class="level3">
+<h3 class="anchored" data-anchor-id="walking-distance-from-the-nearest-stop">6. Walking distance from the nearest stop</h3>
+<p>Each stop is snapped to its nearest network node; the snap distance counts toward the 1 km (no stop is dropped). A virtual source node linked to all stops lets one Dijkstra run cover all stops. Stops far from the network are mostly inside the Halim Perdanakusuma air force complex, where OSM streets are not public.</p>
+<div id="c16" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> NEED_NETWORK:</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    nodes, snap_m <span class="op">=</span> ox.distance.nearest_nodes(</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>        Gp, stops_utm.geometry.x.to_numpy(), stops_utm.geometry.y.to_numpy(), return_dist<span class="op">=</span><span class="va">True</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(pd.Series(snap_m).describe())</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>    snap <span class="op">=</span> pd.Series(snap_m).groupby(nodes).<span class="bu">min</span>()</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>    Gp.add_node(<span class="st">"SRC"</span>)</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">for</span> n, d <span class="kw">in</span> snap.items():</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>        Gp.add_edge(<span class="st">"SRC"</span>, n, length<span class="op">=</span>d)</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>    dist <span class="op">=</span> nx.single_source_dijkstra_path_length(Gp, <span class="st">"SRC"</span>, cutoff<span class="op">=</span>MAX_DIST, weight<span class="op">=</span><span class="st">"length"</span>)</span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>    Gp.remove_node(<span class="st">"SRC"</span>)</span>
+<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>    dist.pop(<span class="st">"SRC"</span>)</span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="bu">len</span>(dist), <span class="st">"of"</span>, <span class="bu">len</span>(Gp.nodes), <span class="st">"nodes within 1 km walk"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="reachable-street-segments" class="level3">
+<h3 class="anchored" data-anchor-id="reachable-street-segments">7. Reachable street segments</h3>
+<p>Partially reached segments are cut exactly at the 1 km limit (edge geometry runs from <code>u</code> to <code>v</code>).</p>
+<div id="c18" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> NEED_NETWORK:</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>    edges <span class="op">=</span> ox.graph_to_gdfs(Gp, nodes<span class="op">=</span><span class="va">False</span>)[[<span class="st">"geometry"</span>]].reset_index()</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    <span class="kw">del</span> Gp</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    gc.collect()</span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>    edges <span class="op">=</span> edges[edges[<span class="st">"u"</span>].isin(<span class="bu">list</span>(dist))]</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    remaining <span class="op">=</span> MAX_DIST <span class="op">-</span> edges[<span class="st">"u"</span>].<span class="bu">map</span>(dist)</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>    geoms <span class="op">=</span> [g <span class="cf">if</span> r <span class="op">&gt;=</span> g.length <span class="cf">else</span> substring(g, <span class="dv">0</span>, r)</span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>             <span class="cf">for</span> g, r <span class="kw">in</span> <span class="bu">zip</span>(edges.geometry, remaining)]</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a>    reach <span class="op">=</span> gpd.GeoSeries(geoms, crs<span class="op">=</span>UTM)</span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>    <span class="kw">del</span> edges, geoms</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a>    gc.collect()</span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>    gpd.GeoDataFrame(geometry<span class="op">=</span>reach).to_file(reach_file)</span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a><span class="cf">else</span>:</span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>    reach <span class="op">=</span> gpd.read_file(reach_file).geometry</span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(reach), <span class="st">"reachable segments"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+</section>
+<section id="population-grid-ghs-pop-2025-100-m" class="level2">
+<h2 class="anchored" data-anchor-id="population-grid-ghs-pop-2025-100-m">8. Population grid (GHS-POP 2025, 100 m)</h2>
+<p>Read in its native Mollweide grid (no resampling, so population totals are preserved). Each cell gets a region id by its center.</p>
+<div id="c20" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>aoi_m <span class="op">=</span> aoi.to_crs(MOLL)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>l, b, r, t <span class="op">=</span> aoi_m.total_bounds</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>l, b <span class="op">=</span> np.floor(np.array([l, b]) <span class="op">/</span> <span class="dv">100</span>) <span class="op">*</span> <span class="dv">100</span>     <span class="co"># snap bounds to the 100 m grid</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>r, t <span class="op">=</span> np.ceil(np.array([r, t]) <span class="op">/</span> <span class="dv">100</span>) <span class="op">*</span> <span class="dv">100</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>pop_arr, pop_tf <span class="op">=</span> merge([<span class="bu">str</span>(f) <span class="cf">for</span> f <span class="kw">in</span> GHS_FILES], bounds<span class="op">=</span>(l, b, r, t))</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>pop <span class="op">=</span> np.nan_to_num(pop_arr[<span class="dv">0</span>].astype(<span class="st">"float64"</span>))</span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a>pop[pop <span class="op">&lt;</span> <span class="dv">0</span>] <span class="op">=</span> <span class="dv">0</span>                                  <span class="co"># GHS nodata = -200</span></span>
+<span id="cb11-9"><a href="#cb11-9" aria-hidden="true" tabindex="-1"></a>h, w <span class="op">=</span> pop.shape</span>
+<span id="cb11-10"><a href="#cb11-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb11-11"><a href="#cb11-11" aria-hidden="true" tabindex="-1"></a>region_id <span class="op">=</span> rasterize(</span>
+<span id="cb11-12"><a href="#cb11-12" aria-hidden="true" tabindex="-1"></a>    ((g, i <span class="op">+</span> <span class="dv">1</span>) <span class="cf">for</span> i, g <span class="kw">in</span> <span class="bu">enumerate</span>(aoi_m.geometry)),</span>
+<span id="cb11-13"><a href="#cb11-13" aria-hidden="true" tabindex="-1"></a>    out_shape<span class="op">=</span>(h, w), transform<span class="op">=</span>pop_tf, fill<span class="op">=</span><span class="dv">0</span>, dtype<span class="op">=</span><span class="st">"uint8"</span>,</span>
+<span id="cb11-14"><a href="#cb11-14" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb11-15"><a href="#cb11-15" aria-hidden="true" tabindex="-1"></a>pop[region_id <span class="op">==</span> <span class="dv">0</span>] <span class="op">=</span> <span class="dv">0</span></span>
+<span id="cb11-16"><a href="#cb11-16" aria-hidden="true" tabindex="-1"></a>total <span class="op">=</span> pop.<span class="bu">sum</span>()</span>
+<span id="cb11-17"><a href="#cb11-17" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(h, <span class="st">"x"</span>, w, <span class="st">"cells |"</span>, <span class="bu">round</span>(total <span class="op">/</span> <span class="fl">1e6</span>, <span class="dv">2</span>), <span class="st">"million people"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="two-scenarios-on-a-10-m-sub-grid" class="level2">
+<h2 class="anchored" data-anchor-id="two-scenarios-on-a-10-m-sub-grid">9. Two scenarios on a 10 m sub-grid</h2>
+<p>Reachable segments are buffered by 50 m and burned into a 10 m sub-grid aligned with the GHS grid (in chunks, to keep memory low; no giant polygon union).</p>
+<p>Block interiors wider than 100 m are not touched by any corridor, even when every street around the block is reachable. Gaps fully enclosed by the walking area and smaller than <code>MAX_HOLE_HA</code> are therefore filled. The sensitivity test below justified 5 ha (Jakarta Pusat, scenario 2: 28.0% → 13.9% → 4.1% → 2.2% uncovered for 0 / 1 / 5 / 10 ha).</p>
+<div id="c22" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>sub_tf <span class="op">=</span> pop_tf <span class="op">*</span> rasterio.Affine.scale(<span class="dv">1</span> <span class="op">/</span> SUB)</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>fine_touch <span class="op">=</span> np.zeros((h <span class="op">*</span> SUB, w <span class="op">*</span> SUB), dtype<span class="op">=</span><span class="st">"uint8"</span>)</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>fine_center <span class="op">=</span> np.zeros_like(fine_touch)</span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>CHUNK <span class="op">=</span> <span class="dv">100_000</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">0</span>, <span class="bu">len</span>(reach), CHUNK):</span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>    polys <span class="op">=</span> reach.iloc[i:i <span class="op">+</span> CHUNK].<span class="bu">buffer</span>(ROAD_BUF, quad_segs<span class="op">=</span><span class="dv">4</span>).to_crs(MOLL)</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>    rasterize(((g, <span class="dv">1</span>) <span class="cf">for</span> g <span class="kw">in</span> polys), out<span class="op">=</span>fine_touch, transform<span class="op">=</span>sub_tf, all_touched<span class="op">=</span><span class="va">True</span>)</span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>    rasterize(((g, <span class="dv">1</span>) <span class="cf">for</span> g <span class="kw">in</span> polys), out<span class="op">=</span>fine_center, transform<span class="op">=</span>sub_tf, all_touched<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="bu">min</span>(i <span class="op">+</span> CHUNK, <span class="bu">len</span>(reach)), <span class="st">"/"</span>, <span class="bu">len</span>(reach))</span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> fill_small_holes(mask, max_ha):</span>
+<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Fill uncovered gaps fully enclosed by coverage, up to max_ha hectares (1 sub-cell = 0.01 ha)."""</span></span>
+<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> max_ha <span class="op">&lt;=</span> <span class="dv">0</span>:</span>
+<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> mask</span>
+<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a>    holes <span class="op">=</span> ndimage.binary_fill_holes(mask) <span class="op">&amp;</span> <span class="op">~</span>mask</span>
+<span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a>    lab, _ <span class="op">=</span> ndimage.label(holes)</span>
+<span id="cb12-19"><a href="#cb12-19" aria-hidden="true" tabindex="-1"></a>    small <span class="op">=</span> np.bincount(lab.ravel()) <span class="op">&lt;=</span> max_ha <span class="op">*</span> <span class="dv">100</span></span>
+<span id="cb12-20"><a href="#cb12-20" aria-hidden="true" tabindex="-1"></a>    small[<span class="dv">0</span>] <span class="op">=</span> <span class="va">False</span></span>
+<span id="cb12-21"><a href="#cb12-21" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> mask <span class="op">|</span> small[lab]</span>
+<span id="cb12-22"><a href="#cb12-22" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-23"><a href="#cb12-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-24"><a href="#cb12-24" aria-hidden="true" tabindex="-1"></a>fine_touch <span class="op">=</span> fine_touch.astype(<span class="bu">bool</span>)</span>
+<span id="cb12-25"><a href="#cb12-25" aria-hidden="true" tabindex="-1"></a>fine_center <span class="op">=</span> fine_center.astype(<span class="bu">bool</span>)</span>
+<span id="cb12-26"><a href="#cb12-26" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-27"><a href="#cb12-27" aria-hidden="true" tabindex="-1"></a><span class="co"># Sensitivity test for the gap threshold (scenario 2)</span></span>
+<span id="cb12-28"><a href="#cb12-28" aria-hidden="true" tabindex="-1"></a>jp <span class="op">=</span> region_id <span class="op">==</span> (<span class="bu">list</span>(aoi[<span class="st">"region"</span>]).index(<span class="st">"Jakarta Pusat"</span>) <span class="op">+</span> <span class="dv">1</span>)</span>
+<span id="cb12-29"><a href="#cb12-29" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> ha <span class="kw">in</span> [<span class="dv">0</span>, <span class="dv">1</span>, <span class="dv">5</span>, <span class="dv">10</span>]:</span>
+<span id="cb12-30"><a href="#cb12-30" aria-hidden="true" tabindex="-1"></a>    ins <span class="op">=</span> fill_small_holes(fine_center, ha).reshape(h, SUB, w, SUB).<span class="bu">all</span>(axis<span class="op">=</span>(<span class="dv">1</span>, <span class="dv">3</span>))</span>
+<span id="cb12-31"><a href="#cb12-31" aria-hidden="true" tabindex="-1"></a>    unc <span class="op">=</span> pop[<span class="op">~</span>ins].<span class="bu">sum</span>()</span>
+<span id="cb12-32"><a href="#cb12-32" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"max gap </span><span class="sc">{</span>ha<span class="sc">:&gt;2}</span><span class="ss"> ha | Jabodetabek uncovered </span><span class="sc">{</span>unc<span class="op">/</span><span class="fl">1e6</span><span class="sc">:.2f}</span><span class="ss"> M (</span><span class="sc">{</span><span class="dv">100</span><span class="op">*</span>unc<span class="op">/</span>total<span class="sc">:.1f}</span><span class="ss">%)"</span></span>
+<span id="cb12-33"><a href="#cb12-33" aria-hidden="true" tabindex="-1"></a>          <span class="ss">f" | Jakarta Pusat </span><span class="sc">{</span><span class="dv">100</span><span class="op">*</span>pop[jp <span class="op">&amp;</span> <span class="op">~</span>ins]<span class="sc">.</span><span class="bu">sum</span>()<span class="op">/</span>pop[jp]<span class="sc">.</span><span class="bu">sum</span>()<span class="sc">:.1f}</span><span class="ss">%"</span>)</span>
+<span id="cb12-34"><a href="#cb12-34" aria-hidden="true" tabindex="-1"></a>    <span class="kw">del</span> ins</span>
+<span id="cb12-35"><a href="#cb12-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb12-36"><a href="#cb12-36" aria-hidden="true" tabindex="-1"></a><span class="co"># Final scenarios</span></span>
+<span id="cb12-37"><a href="#cb12-37" aria-hidden="true" tabindex="-1"></a>touch <span class="op">=</span> fill_small_holes(fine_touch, MAX_HOLE_HA).reshape(h, SUB, w, SUB).<span class="bu">any</span>(axis<span class="op">=</span>(<span class="dv">1</span>, <span class="dv">3</span>))    <span class="co"># scenario 1</span></span>
+<span id="cb12-38"><a href="#cb12-38" aria-hidden="true" tabindex="-1"></a>inside <span class="op">=</span> fill_small_holes(fine_center, MAX_HOLE_HA).reshape(h, SUB, w, SUB).<span class="bu">all</span>(axis<span class="op">=</span>(<span class="dv">1</span>, <span class="dv">3</span>))  <span class="co"># scenario 2</span></span>
+<span id="cb12-39"><a href="#cb12-39" aria-hidden="true" tabindex="-1"></a><span class="kw">del</span> fine_touch, fine_center</span>
+<span id="cb12-40"><a href="#cb12-40" aria-hidden="true" tabindex="-1"></a>gc.collect()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="results-per-region-csv-for-the-website" class="level2">
+<h2 class="anchored" data-anchor-id="results-per-region-csv-for-the-website">10. Results per region (CSV for the website)</h2>
+<div id="c24" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>rows <span class="op">=</span> []</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> i, name <span class="kw">in</span> <span class="bu">enumerate</span>(aoi[<span class="st">"region"</span>], start<span class="op">=</span><span class="dv">1</span>):</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>    m <span class="op">=</span> region_id <span class="op">==</span> i</span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>    rows.append({</span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>        <span class="st">"region"</span>: name,</span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>        <span class="st">"population"</span>: pop[m].<span class="bu">sum</span>(),</span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>        <span class="st">"covered_intersect"</span>: pop[m <span class="op">&amp;</span> touch].<span class="bu">sum</span>(),</span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>        <span class="st">"covered_within"</span>: pop[m <span class="op">&amp;</span> inside].<span class="bu">sum</span>(),</span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>    })</span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> pd.DataFrame(rows)</span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>df.loc[<span class="bu">len</span>(df)] <span class="op">=</span> [<span class="st">"Jabodetabek"</span>, <span class="op">*</span>df[[<span class="st">"population"</span>, <span class="st">"covered_intersect"</span>, <span class="st">"covered_within"</span>]].<span class="bu">sum</span>()]</span>
+<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"uncovered_intersect"</span>] <span class="op">=</span> df[<span class="st">"population"</span>] <span class="op">-</span> df[<span class="st">"covered_intersect"</span>]</span>
+<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"uncovered_within"</span>] <span class="op">=</span> df[<span class="st">"population"</span>] <span class="op">-</span> df[<span class="st">"covered_within"</span>]</span>
+<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"pct_uncovered_intersect"</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> df[<span class="st">"uncovered_intersect"</span>] <span class="op">/</span> df[<span class="st">"population"</span>]</span>
+<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"pct_uncovered_within"</span>] <span class="op">=</span> <span class="dv">100</span> <span class="op">*</span> df[<span class="st">"uncovered_within"</span>] <span class="op">/</span> df[<span class="st">"population"</span>]</span>
+<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> df.<span class="bu">round</span>(<span class="dv">1</span>)</span>
+<span id="cb13-18"><a href="#cb13-18" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb13-19"><a href="#cb13-19" aria-hidden="true" tabindex="-1"></a>df.to_csv(SITE_DATA <span class="op">/</span> <span class="st">"jabodetabek_transit_coverage.csv"</span>, index<span class="op">=</span><span class="va">False</span>)</span>
+<span id="cb13-20"><a href="#cb13-20" aria-hidden="true" tabindex="-1"></a>df</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="quick-look-map-check-only-not-exported" class="level2">
+<h2 class="anchored" data-anchor-id="quick-look-map-check-only-not-exported">11. Quick-look map (check only, not exported)</h2>
+<div id="c26" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>status <span class="op">=</span> np.zeros((h, w), dtype<span class="op">=</span><span class="st">"uint8"</span>)   <span class="co"># 0 no people, 1 uncovered, 2 edge (scenario 1 only), 3 covered</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>populated <span class="op">=</span> pop <span class="op">&gt;</span> <span class="dv">0</span></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>status[populated <span class="op">&amp;</span> <span class="op">~</span>touch] <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>status[populated <span class="op">&amp;</span> touch <span class="op">&amp;</span> <span class="op">~</span>inside] <span class="op">=</span> <span class="dv">2</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>status[populated <span class="op">&amp;</span> inside] <span class="op">=</span> <span class="dv">3</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>colors <span class="op">=</span> [<span class="st">"white"</span>, <span class="st">"#d7301f"</span>, <span class="st">"#fdae61"</span>, <span class="st">"#2c7bb6"</span>]</span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>extent <span class="op">=</span> [pop_tf.c, pop_tf.c <span class="op">+</span> w <span class="op">*</span> pop_tf.a, pop_tf.f <span class="op">+</span> h <span class="op">*</span> pop_tf.e, pop_tf.f]</span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>fig, ax <span class="op">=</span> plt.subplots(figsize<span class="op">=</span>(<span class="dv">10</span>, <span class="dv">10</span>))</span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>ax.imshow(status, cmap<span class="op">=</span>ListedColormap(colors), vmin<span class="op">=</span><span class="dv">0</span>, vmax<span class="op">=</span><span class="dv">3</span>, interpolation<span class="op">=</span><span class="st">"nearest"</span>, extent<span class="op">=</span>extent)</span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>aoi_m.boundary.plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">"grey"</span>, linewidth<span class="op">=</span><span class="fl">0.5</span>)</span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>stops_utm[stops_utm[<span class="st">"type"</span>] <span class="op">==</span> <span class="st">"rail"</span>].to_crs(MOLL).plot(ax<span class="op">=</span>ax, color<span class="op">=</span><span class="st">"black"</span>, marker<span class="op">=</span><span class="st">"^"</span>, markersize<span class="op">=</span><span class="dv">8</span>)</span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>ax.legend(handles<span class="op">=</span>[</span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>    Patch(color<span class="op">=</span>colors[<span class="dv">1</span>], label<span class="op">=</span><span class="st">"Not covered (&gt; 1 km walk)"</span>),</span>
+<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>    Patch(color<span class="op">=</span>colors[<span class="dv">2</span>], label<span class="op">=</span><span class="st">"Edge cells (covered only in scenario 1)"</span>),</span>
+<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>    Patch(color<span class="op">=</span>colors[<span class="dv">3</span>], label<span class="op">=</span><span class="st">"Covered in both scenarios"</span>),</span>
+<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a>    Patch(color<span class="op">=</span><span class="st">"black"</span>, label<span class="op">=</span><span class="st">"Rail station"</span>),</span>
+<span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a>], loc<span class="op">=</span><span class="st">"lower left"</span>)</span>
+<span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a>ax.set_title(<span class="st">"Public transport walking coverage – Jabodetabek"</span>)</span>
+<span id="cb14-21"><a href="#cb14-21" aria-hidden="true" tabindex="-1"></a>ax.axis(<span class="st">"off"</span>)</span>
+<span id="cb14-22"><a href="#cb14-22" aria-hidden="true" tabindex="-1"></a>plt.show()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="website-files" class="level2">
+<h2 class="anchored" data-anchor-id="website-files">12. Website files</h2>
+<ul>
+<li>1 km grid (clickable numbers), aggregated from the 100 m results</li>
+<li>rail stations and bus stops (with category and routes for popups)</li>
+<li>one 100 m PNG per scenario in Web Mercator, plus its corner coordinates</li>
+</ul>
+<div id="c28" class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="co"># 1 km grid</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> to_1km(a):</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    a <span class="op">=</span> np.pad(a, ((<span class="dv">0</span>, <span class="op">-</span>a.shape[<span class="dv">0</span>] <span class="op">%</span> K), (<span class="dv">0</span>, <span class="op">-</span>a.shape[<span class="dv">1</span>] <span class="op">%</span> K)))   <span class="co"># pad edges to a multiple of K</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> a.reshape(a.shape[<span class="dv">0</span>] <span class="op">//</span> K, K, a.shape[<span class="dv">1</span>] <span class="op">//</span> K, K).<span class="bu">sum</span>(axis<span class="op">=</span>(<span class="dv">1</span>, <span class="dv">3</span>))</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>pop_k <span class="op">=</span> to_1km(pop)</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>unc1_k <span class="op">=</span> to_1km(np.where(touch, <span class="dv">0</span>, pop))</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>unc2_k <span class="op">=</span> to_1km(np.where(inside, <span class="dv">0</span>, pop))</span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>rows_k, cols_k <span class="op">=</span> np.nonzero(pop_k <span class="op">&gt;</span> <span class="dv">0</span>)</span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>size <span class="op">=</span> pop_tf.a <span class="op">*</span> K</span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>x0, y0 <span class="op">=</span> pop_tf.c, pop_tf.f</span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>grid <span class="op">=</span> gpd.GeoDataFrame(</span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a>    {</span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>        <span class="st">"pop"</span>: pop_k[rows_k, cols_k].<span class="bu">round</span>(),</span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>        <span class="st">"unc_intersect"</span>: unc1_k[rows_k, cols_k].<span class="bu">round</span>(),</span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>        <span class="st">"unc_within"</span>: unc2_k[rows_k, cols_k].<span class="bu">round</span>(),</span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>    },</span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>    geometry<span class="op">=</span>[box(x0 <span class="op">+</span> c <span class="op">*</span> size, y0 <span class="op">-</span> (r <span class="op">+</span> <span class="dv">1</span>) <span class="op">*</span> size, x0 <span class="op">+</span> (c <span class="op">+</span> <span class="dv">1</span>) <span class="op">*</span> size, y0 <span class="op">-</span> r <span class="op">*</span> size)</span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>              <span class="cf">for</span> r, c <span class="kw">in</span> <span class="bu">zip</span>(rows_k, cols_k)],</span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>    crs<span class="op">=</span>MOLL,</span>
+<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>).to_crs(<span class="dv">4326</span>)</span>
+<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a>grid.to_file(SITE_DATA <span class="op">/</span> <span class="st">"jabodetabek_transit_grid.geojson"</span>, driver<span class="op">=</span><span class="st">"GeoJSON"</span>, COORDINATE_PRECISION<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-25"><a href="#cb15-25" aria-hidden="true" tabindex="-1"></a><span class="co"># Stops</span></span>
+<span id="cb15-26"><a href="#cb15-26" aria-hidden="true" tabindex="-1"></a>stops[stops[<span class="st">"type"</span>] <span class="op">==</span> <span class="st">"rail"</span>][[<span class="st">"name"</span>, <span class="st">"geometry"</span>]].to_file(</span>
+<span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a>    SITE_DATA <span class="op">/</span> <span class="st">"jabodetabek_rail_stations.geojson"</span>, driver<span class="op">=</span><span class="st">"GeoJSON"</span>, COORDINATE_PRECISION<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb15-28"><a href="#cb15-28" aria-hidden="true" tabindex="-1"></a>stops[stops[<span class="st">"type"</span>] <span class="op">==</span> <span class="st">"bus"</span>][[<span class="st">"name"</span>, <span class="st">"category"</span>, <span class="st">"routes"</span>, <span class="st">"geometry"</span>]].to_file(</span>
+<span id="cb15-29"><a href="#cb15-29" aria-hidden="true" tabindex="-1"></a>    SITE_DATA <span class="op">/</span> <span class="st">"jabodetabek_bus_stops.geojson"</span>, driver<span class="op">=</span><span class="st">"GeoJSON"</span>, COORDINATE_PRECISION<span class="op">=</span><span class="dv">5</span>)</span>
+<span id="cb15-30"><a href="#cb15-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-31"><a href="#cb15-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a><span class="co"># Coverage PNGs (palette: 0 transparent, 1 red = not covered, 2 blue = covered)</span></span>
+<span id="cb15-33"><a href="#cb15-33" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> export_png(covered, name):</span>
+<span id="cb15-34"><a href="#cb15-34" aria-hidden="true" tabindex="-1"></a>    cls <span class="op">=</span> np.zeros((h, w), dtype<span class="op">=</span><span class="st">"uint8"</span>)</span>
+<span id="cb15-35"><a href="#cb15-35" aria-hidden="true" tabindex="-1"></a>    cls[(pop <span class="op">&gt;</span> <span class="dv">0</span>) <span class="op">&amp;</span> <span class="op">~</span>covered] <span class="op">=</span> <span class="dv">1</span></span>
+<span id="cb15-36"><a href="#cb15-36" aria-hidden="true" tabindex="-1"></a>    cls[(pop <span class="op">&gt;</span> <span class="dv">0</span>) <span class="op">&amp;</span> covered] <span class="op">=</span> <span class="dv">2</span></span>
+<span id="cb15-37"><a href="#cb15-37" aria-hidden="true" tabindex="-1"></a>    dst_tf, dw, dh <span class="op">=</span> calculate_default_transform(MOLL, WEB, w, h, <span class="op">*</span>array_bounds(h, w, pop_tf), resolution<span class="op">=</span><span class="dv">100</span>)</span>
+<span id="cb15-38"><a href="#cb15-38" aria-hidden="true" tabindex="-1"></a>    dst <span class="op">=</span> np.zeros((dh, dw), dtype<span class="op">=</span><span class="st">"uint8"</span>)</span>
+<span id="cb15-39"><a href="#cb15-39" aria-hidden="true" tabindex="-1"></a>    reproject(cls, dst, src_transform<span class="op">=</span>pop_tf, src_crs<span class="op">=</span>MOLL,</span>
+<span id="cb15-40"><a href="#cb15-40" aria-hidden="true" tabindex="-1"></a>              dst_transform<span class="op">=</span>dst_tf, dst_crs<span class="op">=</span>WEB, resampling<span class="op">=</span>Resampling.nearest)</span>
+<span id="cb15-41"><a href="#cb15-41" aria-hidden="true" tabindex="-1"></a>    img <span class="op">=</span> Image.fromarray(dst)</span>
+<span id="cb15-42"><a href="#cb15-42" aria-hidden="true" tabindex="-1"></a>    img.putpalette([<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>,  <span class="dv">215</span>, <span class="dv">48</span>, <span class="dv">31</span>,  <span class="dv">44</span>, <span class="dv">123</span>, <span class="dv">182</span>])</span>
+<span id="cb15-43"><a href="#cb15-43" aria-hidden="true" tabindex="-1"></a>    img.save(SITE_DATA <span class="op">/</span> <span class="ss">f"coverage_</span><span class="sc">{</span>name<span class="sc">}</span><span class="ss">.png"</span>, transparency<span class="op">=</span><span class="dv">0</span>)</span>
+<span id="cb15-44"><a href="#cb15-44" aria-hidden="true" tabindex="-1"></a>    west, south, east, north <span class="op">=</span> transform_bounds(WEB, <span class="dv">4326</span>, <span class="op">*</span>array_bounds(dh, dw, dst_tf))</span>
+<span id="cb15-45"><a href="#cb15-45" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> [[south, west], [north, east]]</span>
+<span id="cb15-46"><a href="#cb15-46" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-47"><a href="#cb15-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-48"><a href="#cb15-48" aria-hidden="true" tabindex="-1"></a>bounds <span class="op">=</span> export_png(touch, <span class="st">"intersect"</span>)</span>
+<span id="cb15-49"><a href="#cb15-49" aria-hidden="true" tabindex="-1"></a>export_png(inside, <span class="st">"within"</span>)</span>
+<span id="cb15-50"><a href="#cb15-50" aria-hidden="true" tabindex="-1"></a><span class="cf">with</span> <span class="bu">open</span>(SITE_DATA <span class="op">/</span> <span class="st">"coverage_bounds.json"</span>, <span class="st">"w"</span>) <span class="im">as</span> f:</span>
+<span id="cb15-51"><a href="#cb15-51" aria-hidden="true" tabindex="-1"></a>    json.dump(bounds, f)</span>
+<span id="cb15-52"><a href="#cb15-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb15-53"><a href="#cb15-53" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> f <span class="kw">in</span> <span class="bu">sorted</span>(SITE_DATA.glob(<span class="st">"jabodetabek_*"</span>)) <span class="op">+</span> <span class="bu">sorted</span>(SITE_DATA.glob(<span class="st">"coverage_*"</span>)):</span>
+<span id="cb15-54"><a href="#cb15-54" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f"</span><span class="sc">{</span>f<span class="sc">.</span>name<span class="sc">:40s}</span><span class="ss"> </span><span class="sc">{</span>f<span class="sc">.</span>stat()<span class="sc">.</span>st_size <span class="op">/</span> <span class="fl">1e6</span><span class="sc">:6.2f}</span><span class="ss"> MB"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/arvinrafim\.github\.io\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

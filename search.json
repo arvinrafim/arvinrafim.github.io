@@ -14,11 +14,193 @@
     "text": "Training programs\n\nWith Mengenal Spasial\nMengenal Spasial is an organization that promotes spatial literacy in Indonesia. This includes a series of workshops on spatial thinking and geospatial technologies for high school students, university students, and the general public, whether or not they have prior experience with geography, earth science, GIS, and any related field.\nEstablished in July 2026, Mengenal Spasial has been actively conducting workshops and training sessions. The first training was held in July 2026 about data analysis training for preparation of the Indonesian National Science Olympiad (OSN) in Earth Science. The training was attended by more than 30 students from various high schools in Indonesia. Even it was new, the training received positive feedback from the participants and has send five students from Province level to National level. One of them got gold medal, one silver medal, and two honorable mention.\nWhile the current focus of Mengenal Spasial is for Geography and Earth Science Olympiad preparation, the organization is keep expanding its programs. One of the successful program is IELTS maps training, which was held in October 2026. The participants are general public who are interested in improving their IELTS writing skills, especially in describing maps.\nIn the future, Mengenal Spasial will continue to provide training and workshops for students and general public, with the aim of promoting spatial literacy and geospatial technologies in Indonesia. The organization will also collaborate with other institutions and organizations to expand its reach and impact.\n\n\nPrivate\nI am open to private tutoring for Earth Science, Geography, and Astronomy for National Science Olympiad (Olimpiade Sains Nasional, OSN) preparation. The tutoring sessions can be conducted online or in-person, depending on the location and availability of the students. For this purpose, please contact me directly via email or social media to discuss the details and schedule of the tutoring sessions.\nI am also open for GIS tutoring. For now, I am able to teach general GIS with various software. I am proficient at ArcGIS and QGIS, and I can also teach programming for GIS using Python and R. I am also open to teach other GIS software, such as Google Earth Engine and its application using google colab, depending on the needs and interests."
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
+    "objectID": "scripts/transit_coverage.html",
+    "href": "scripts/transit_coverage.html",
+    "title": "Jabodetabek public transport walking coverage",
     "section": "",
-    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\nUrban Expansion of Jabodetabek, 1975–2020\n\n\n\nUrbanisation\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "How many people in Jabodetabek live more than a 1 km walk along the street network from a rail station, a Transjakarta stop or a Mikrotrans stop?\nTwo scenarios on the GHS-POP 100 m grid:\nHow to run (Windows): open a terminal, activate the Miniconda env, then start JupyterLab from the repo root (VS Code notebooks crash on this env because of conda activation issues):\nInputs (in data-raw/, not committed): - transjakarta_gtfs.zip: official Transjakarta GTFS, https://gtfs.transjakarta.co.id/files/file_gtfs.zip - GHS_POP_E2025*.tif: GHS-POP R2023A, epoch 2025, 100 m, Mollweide (tile R10_C29)\nOutputs (in data/, read by projects/jabodetabek-transit.qmd): jabodetabek_transit_coverage.csv, jabodetabek_transit_grid.geojson, jabodetabek_rail_stations.geojson, jabodetabek_bus_stops.geojson, coverage_intersect.png, coverage_within.png, coverage_bounds.json\nSlow steps are cached in data-raw/ (walk_network.graphml, reach_lines.gpkg), so a rerun after a crash skips them.\nClear outputs before committing: jupyter nbconvert --clear-output --inplace scripts/transit_coverage.ipynb"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#setup",
+    "href": "scripts/transit_coverage.html#setup",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "0. Setup",
+    "text": "0. Setup\n\nimport os, sys, gc, json, zipfile\nfrom pathlib import Path\n\n# GDAL data path for conda envs on Windows (silences GDAL_DATA warnings)\nos.environ.setdefault(\"GDAL_DATA\", os.path.join(sys.prefix, \"Library\", \"share\", \"gdal\"))\n\nimport numpy as np\nimport pandas as pd\nimport geopandas as gpd\nimport networkx as nx\nimport osmnx as ox\nimport rasterio\nimport matplotlib.pyplot as plt\nfrom matplotlib.colors import ListedColormap\nfrom matplotlib.patches import Patch\nfrom PIL import Image\nfrom rasterio.features import rasterize\nfrom rasterio.merge import merge\nfrom rasterio.transform import array_bounds\nfrom rasterio.warp import calculate_default_transform, reproject, transform_bounds, Resampling\nfrom scipy import ndimage\nfrom shapely.geometry import box\nfrom shapely.ops import substring\n\n# Paths (works when the notebook runs from scripts/ or from the repo root)\nROOT = Path.cwd().parent if Path.cwd().name == \"scripts\" else Path.cwd()\nRAW = ROOT / \"data-raw\"          # large inputs + caches, not committed\nSITE_DATA = ROOT / \"data\"        # small outputs for the website, committed\nSITE_DATA.mkdir(exist_ok=True)\n\nGTFS_ZIP = RAW / \"transjakarta_gtfs.zip\"\nGHS_FILES = sorted(RAW.glob(\"GHS_POP_E2025*.tif\"))\n\n# CRS\nUTM = \"EPSG:32748\"    # meters: network distances and buffers\nMOLL = \"ESRI:54009\"   # native GHS-POP grid (equal area)\nWEB = \"EPSG:3857\"     # Web Mercator: PNG overlays for Leaflet\n\n# Parameters\nMAX_DIST = 1000       # walking distance (m)\nROAD_BUF = 50         # half-width of the corridor around reachable streets (m)\nMAX_HOLE_HA = 5       # enclosed gaps up to this size count as reachable (see step 9)\nSUB = 10              # 10 x 10 sub-cells (10 m) per GHS cell\nK = 10                # 10 x 100 m = 1 km grid for the website\n\n# OSMnx: cache downloads; VK Maps Overpass mirror (the main server is often at capacity)\nox.settings.use_cache = True\nox.settings.cache_folder = str(RAW / \"cache\")\nox.settings.overpass_url = \"https://maps.mail.ru/osm/tools/overpass/api\"\nox.settings.overpass_rate_limit = False   # this mirror has no /status endpoint\nox.settings.requests_timeout = 600\n\nprint(\"GTFS:\", GTFS_ZIP.exists())\nprint(\"GHS-POP:\", GHS_FILES)"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#study-area-jabodetabek",
+    "href": "scripts/transit_coverage.html#study-area-jabodetabek",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "1. Study area: Jabodetabek",
+    "text": "1. Study area: Jabodetabek\n13 cities/regencies. Kepulauan Seribu is excluded (not reachable by the mainland street network).\n\naoi_file = RAW / \"aoi.gpkg\"\nif aoi_file.exists():\n    aoi = gpd.read_file(aoi_file)\nelse:\n    regions = {\n        \"Jakarta Pusat\": \"Jakarta Pusat, Indonesia\",\n        \"Jakarta Utara\": \"Jakarta Utara, Indonesia\",\n        \"Jakarta Barat\": \"Jakarta Barat, Indonesia\",\n        \"Jakarta Selatan\": \"Jakarta Selatan, Indonesia\",\n        \"Jakarta Timur\": \"Jakarta Timur, Indonesia\",\n        \"Kota Bogor\": \"Kota Bogor, Jawa Barat, Indonesia\",\n        \"Kabupaten Bogor\": \"Kabupaten Bogor, Jawa Barat, Indonesia\",\n        \"Kota Depok\": \"Kota Depok, Jawa Barat, Indonesia\",\n        \"Kota Tangerang\": \"Kota Tangerang, Banten, Indonesia\",\n        \"Kabupaten Tangerang\": \"Kabupaten Tangerang, Banten, Indonesia\",\n        \"Kota Tangerang Selatan\": \"Kota Tangerang Selatan, Banten, Indonesia\",\n        \"Kota Bekasi\": \"Kota Bekasi, Jawa Barat, Indonesia\",\n        \"Kabupaten Bekasi\": \"Kabupaten Bekasi, Jawa Barat, Indonesia\",\n    }\n    geo = ox.geocode_to_gdf(list(regions.values()))\n    aoi = gpd.GeoDataFrame({\"region\": list(regions.keys())}, geometry=geo.geometry.values, crs=4326)\n    aoi.to_file(aoi_file)\n\naoi_union = aoi.union_all()\nprint(len(aoi), \"regions\")"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#rail-stations-openstreetmap",
+    "href": "scripts/transit_coverage.html#rail-stations-openstreetmap",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "2. Rail stations (OpenStreetMap)",
+    "text": "2. Rail stations (OpenStreetMap)\nKRL Commuter Line, MRT, LRT Jakarta, LRT Jabodebek, Whoosh Halim.\n\nosm_rail = ox.features_from_polygon(aoi_union, {\"railway\": [\"station\", \"halt\"]}).reset_index()\nosm_rail = osm_rail[osm_rail[\"railway\"].isin([\"station\", \"halt\"])]\n\nrail = gpd.GeoDataFrame(\n    {\"type\": \"rail\", \"category\": \"Rail\", \"name\": osm_rail.get(\"name\"), \"routes\": None},\n    geometry=osm_rail.geometry.representative_point(),   # station polygons -&gt; points\n    crs=4326,\n)\nprint(len(rail), \"rail stations\")"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#transjakarta-and-mikrotrans-stops-official-gtfs",
+    "href": "scripts/transit_coverage.html#transjakarta-and-mikrotrans-stops-official-gtfs",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "3. Transjakarta and Mikrotrans stops (official GTFS)",
+    "text": "3. Transjakarta and Mikrotrans stops (official GTFS)\nA stop served only by Mikrotrans routes (codes starting with JAK) is “Mikrotrans”; a stop served by any other Transjakarta route (BRT, non-BRT, Transjabodetabek) is “Transjakarta”. Only stops with scheduled trips are kept.\n\nwith zipfile.ZipFile(GTFS_ZIP) as z:\n    gstops = pd.read_csv(z.open(\"stops.txt\"), dtype=str)\n    routes = pd.read_csv(z.open(\"routes.txt\"), dtype=str)\n    trips = pd.read_csv(z.open(\"trips.txt\"), usecols=[\"route_id\", \"trip_id\"], dtype=str)\n    st = pd.read_csv(z.open(\"stop_times.txt\"), usecols=[\"trip_id\", \"stop_id\"], dtype=str)\n\nroutes[\"mikro\"] = routes[\"route_short_name\"].fillna(\"\").str.upper().str.startswith(\"JAK\")\nprint(\"GTFS routes:\", len(routes), \"| Mikrotrans routes:\", routes[\"mikro\"].sum())\n\n# Which routes serve each stop\nsr = (st.drop_duplicates()\n        .merge(trips, on=\"trip_id\")\n        .merge(routes[[\"route_id\", \"route_short_name\", \"mikro\"]], on=\"route_id\")\n        .drop_duplicates([\"stop_id\", \"route_id\"]))\nper_stop = sr.groupby(\"stop_id\").agg(\n    only_mikro=(\"mikro\", \"all\"),\n    routes=(\"route_short_name\", lambda s: \", \".join(sorted(s.dropna().unique()))),\n)\nper_stop[\"category\"] = np.where(per_stop[\"only_mikro\"], \"Mikrotrans\", \"Transjakarta\")\n\nbus = gstops.merge(per_stop, left_on=\"stop_id\", right_index=True)   # served stops only\nbus = gpd.GeoDataFrame(\n    {\"type\": \"bus\", \"category\": bus[\"category\"], \"name\": bus[\"stop_name\"], \"routes\": bus[\"routes\"]},\n    geometry=gpd.points_from_xy(bus[\"stop_lon\"].astype(float), bus[\"stop_lat\"].astype(float)),\n    crs=4326,\n)\nprint(len(bus), \"bus stops\")"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#combine-stops-inside-jabodetabek",
+    "href": "scripts/transit_coverage.html#combine-stops-inside-jabodetabek",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "4. Combine stops inside Jabodetabek",
+    "text": "4. Combine stops inside Jabodetabek\n\nstops = gpd.GeoDataFrame(pd.concat([rail, bus], ignore_index=True), crs=4326)\nstops = stops[stops.within(aoi_union)].reset_index(drop=True)\nstops.to_file(RAW / \"transit_stops.gpkg\")\nstops_utm = stops.to_crs(UTM)\nprint(stops[\"category\"].value_counts())"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#walking-area-streets-reachable-within-1-km",
+    "href": "scripts/transit_coverage.html#walking-area-streets-reachable-within-1-km",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "5–7. Walking area: streets reachable within 1 km",
+    "text": "5–7. Walking area: streets reachable within 1 km\nThe slowest part (30–60 min the first time). The result is cached in reach_lines.gpkg; if that file exists, steps 5–7 are skipped.\n\nreach_file = RAW / \"reach_lines.gpkg\"\nNEED_NETWORK = not reach_file.exists()\nprint(\"Run network steps:\", NEED_NETWORK)\n\n\n5. Walkable street network (OpenStreetMap, no toll roads)\nDownloaded only within 1 km (straight line) of a stop: a 1 km walk can never leave that circle. retain_all=True keeps isolated network pieces around remote stations.\n\nif NEED_NETWORK:\n    graph_file = RAW / \"walk_network.graphml\"\n    if graph_file.exists():\n        G = ox.load_graphml(graph_file)\n    else:\n        area = gpd.GeoSeries([stops_utm.buffer(MAX_DIST).union_all()], crs=UTM).to_crs(4326).iloc[0]\n        area = area.intersection(aoi_union)\n        G = ox.graph_from_polygon(area, network_type=\"walk\", retain_all=True)\n        ox.save_graphml(G, graph_file)\n    Gp = ox.project_graph(G, to_crs=UTM)\n    del G\n    gc.collect()\n    print(\"nodes:\", len(Gp.nodes), \"| edges:\", len(Gp.edges))\n\n\n\n6. Walking distance from the nearest stop\nEach stop is snapped to its nearest network node; the snap distance counts toward the 1 km (no stop is dropped). A virtual source node linked to all stops lets one Dijkstra run cover all stops. Stops far from the network are mostly inside the Halim Perdanakusuma air force complex, where OSM streets are not public.\n\nif NEED_NETWORK:\n    nodes, snap_m = ox.distance.nearest_nodes(\n        Gp, stops_utm.geometry.x.to_numpy(), stops_utm.geometry.y.to_numpy(), return_dist=True\n    )\n    print(pd.Series(snap_m).describe())\n\n    snap = pd.Series(snap_m).groupby(nodes).min()\n    Gp.add_node(\"SRC\")\n    for n, d in snap.items():\n        Gp.add_edge(\"SRC\", n, length=d)\n    dist = nx.single_source_dijkstra_path_length(Gp, \"SRC\", cutoff=MAX_DIST, weight=\"length\")\n    Gp.remove_node(\"SRC\")\n    dist.pop(\"SRC\")\n    print(len(dist), \"of\", len(Gp.nodes), \"nodes within 1 km walk\")\n\n\n\n7. Reachable street segments\nPartially reached segments are cut exactly at the 1 km limit (edge geometry runs from u to v).\n\nif NEED_NETWORK:\n    edges = ox.graph_to_gdfs(Gp, nodes=False)[[\"geometry\"]].reset_index()\n    del Gp\n    gc.collect()\n    edges = edges[edges[\"u\"].isin(list(dist))]\n    remaining = MAX_DIST - edges[\"u\"].map(dist)\n    geoms = [g if r &gt;= g.length else substring(g, 0, r)\n             for g, r in zip(edges.geometry, remaining)]\n    reach = gpd.GeoSeries(geoms, crs=UTM)\n    del edges, geoms\n    gc.collect()\n    gpd.GeoDataFrame(geometry=reach).to_file(reach_file)\nelse:\n    reach = gpd.read_file(reach_file).geometry\n\nprint(len(reach), \"reachable segments\")"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#population-grid-ghs-pop-2025-100-m",
+    "href": "scripts/transit_coverage.html#population-grid-ghs-pop-2025-100-m",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "8. Population grid (GHS-POP 2025, 100 m)",
+    "text": "8. Population grid (GHS-POP 2025, 100 m)\nRead in its native Mollweide grid (no resampling, so population totals are preserved). Each cell gets a region id by its center.\n\naoi_m = aoi.to_crs(MOLL)\nl, b, r, t = aoi_m.total_bounds\nl, b = np.floor(np.array([l, b]) / 100) * 100     # snap bounds to the 100 m grid\nr, t = np.ceil(np.array([r, t]) / 100) * 100\n\npop_arr, pop_tf = merge([str(f) for f in GHS_FILES], bounds=(l, b, r, t))\npop = np.nan_to_num(pop_arr[0].astype(\"float64\"))\npop[pop &lt; 0] = 0                                  # GHS nodata = -200\nh, w = pop.shape\n\nregion_id = rasterize(\n    ((g, i + 1) for i, g in enumerate(aoi_m.geometry)),\n    out_shape=(h, w), transform=pop_tf, fill=0, dtype=\"uint8\",\n)\npop[region_id == 0] = 0\ntotal = pop.sum()\nprint(h, \"x\", w, \"cells |\", round(total / 1e6, 2), \"million people\")"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#two-scenarios-on-a-10-m-sub-grid",
+    "href": "scripts/transit_coverage.html#two-scenarios-on-a-10-m-sub-grid",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "9. Two scenarios on a 10 m sub-grid",
+    "text": "9. Two scenarios on a 10 m sub-grid\nReachable segments are buffered by 50 m and burned into a 10 m sub-grid aligned with the GHS grid (in chunks, to keep memory low; no giant polygon union).\nBlock interiors wider than 100 m are not touched by any corridor, even when every street around the block is reachable. Gaps fully enclosed by the walking area and smaller than MAX_HOLE_HA are therefore filled. The sensitivity test below justified 5 ha (Jakarta Pusat, scenario 2: 28.0% → 13.9% → 4.1% → 2.2% uncovered for 0 / 1 / 5 / 10 ha).\n\nsub_tf = pop_tf * rasterio.Affine.scale(1 / SUB)\nfine_touch = np.zeros((h * SUB, w * SUB), dtype=\"uint8\")\nfine_center = np.zeros_like(fine_touch)\n\nCHUNK = 100_000\nfor i in range(0, len(reach), CHUNK):\n    polys = reach.iloc[i:i + CHUNK].buffer(ROAD_BUF, quad_segs=4).to_crs(MOLL)\n    rasterize(((g, 1) for g in polys), out=fine_touch, transform=sub_tf, all_touched=True)\n    rasterize(((g, 1) for g in polys), out=fine_center, transform=sub_tf, all_touched=False)\n    print(min(i + CHUNK, len(reach)), \"/\", len(reach))\n\n\ndef fill_small_holes(mask, max_ha):\n    \"\"\"Fill uncovered gaps fully enclosed by coverage, up to max_ha hectares (1 sub-cell = 0.01 ha).\"\"\"\n    if max_ha &lt;= 0:\n        return mask\n    holes = ndimage.binary_fill_holes(mask) & ~mask\n    lab, _ = ndimage.label(holes)\n    small = np.bincount(lab.ravel()) &lt;= max_ha * 100\n    small[0] = False\n    return mask | small[lab]\n\n\nfine_touch = fine_touch.astype(bool)\nfine_center = fine_center.astype(bool)\n\n# Sensitivity test for the gap threshold (scenario 2)\njp = region_id == (list(aoi[\"region\"]).index(\"Jakarta Pusat\") + 1)\nfor ha in [0, 1, 5, 10]:\n    ins = fill_small_holes(fine_center, ha).reshape(h, SUB, w, SUB).all(axis=(1, 3))\n    unc = pop[~ins].sum()\n    print(f\"max gap {ha:&gt;2} ha | Jabodetabek uncovered {unc/1e6:.2f} M ({100*unc/total:.1f}%)\"\n          f\" | Jakarta Pusat {100*pop[jp & ~ins].sum()/pop[jp].sum():.1f}%\")\n    del ins\n\n# Final scenarios\ntouch = fill_small_holes(fine_touch, MAX_HOLE_HA).reshape(h, SUB, w, SUB).any(axis=(1, 3))    # scenario 1\ninside = fill_small_holes(fine_center, MAX_HOLE_HA).reshape(h, SUB, w, SUB).all(axis=(1, 3))  # scenario 2\ndel fine_touch, fine_center\ngc.collect()"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#results-per-region-csv-for-the-website",
+    "href": "scripts/transit_coverage.html#results-per-region-csv-for-the-website",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "10. Results per region (CSV for the website)",
+    "text": "10. Results per region (CSV for the website)\n\nrows = []\nfor i, name in enumerate(aoi[\"region\"], start=1):\n    m = region_id == i\n    rows.append({\n        \"region\": name,\n        \"population\": pop[m].sum(),\n        \"covered_intersect\": pop[m & touch].sum(),\n        \"covered_within\": pop[m & inside].sum(),\n    })\ndf = pd.DataFrame(rows)\ndf.loc[len(df)] = [\"Jabodetabek\", *df[[\"population\", \"covered_intersect\", \"covered_within\"]].sum()]\n\ndf[\"uncovered_intersect\"] = df[\"population\"] - df[\"covered_intersect\"]\ndf[\"uncovered_within\"] = df[\"population\"] - df[\"covered_within\"]\ndf[\"pct_uncovered_intersect\"] = 100 * df[\"uncovered_intersect\"] / df[\"population\"]\ndf[\"pct_uncovered_within\"] = 100 * df[\"uncovered_within\"] / df[\"population\"]\ndf = df.round(1)\n\ndf.to_csv(SITE_DATA / \"jabodetabek_transit_coverage.csv\", index=False)\ndf"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#quick-look-map-check-only-not-exported",
+    "href": "scripts/transit_coverage.html#quick-look-map-check-only-not-exported",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "11. Quick-look map (check only, not exported)",
+    "text": "11. Quick-look map (check only, not exported)\n\nstatus = np.zeros((h, w), dtype=\"uint8\")   # 0 no people, 1 uncovered, 2 edge (scenario 1 only), 3 covered\npopulated = pop &gt; 0\nstatus[populated & ~touch] = 1\nstatus[populated & touch & ~inside] = 2\nstatus[populated & inside] = 3\n\ncolors = [\"white\", \"#d7301f\", \"#fdae61\", \"#2c7bb6\"]\nextent = [pop_tf.c, pop_tf.c + w * pop_tf.a, pop_tf.f + h * pop_tf.e, pop_tf.f]\n\nfig, ax = plt.subplots(figsize=(10, 10))\nax.imshow(status, cmap=ListedColormap(colors), vmin=0, vmax=3, interpolation=\"nearest\", extent=extent)\naoi_m.boundary.plot(ax=ax, color=\"grey\", linewidth=0.5)\nstops_utm[stops_utm[\"type\"] == \"rail\"].to_crs(MOLL).plot(ax=ax, color=\"black\", marker=\"^\", markersize=8)\nax.legend(handles=[\n    Patch(color=colors[1], label=\"Not covered (&gt; 1 km walk)\"),\n    Patch(color=colors[2], label=\"Edge cells (covered only in scenario 1)\"),\n    Patch(color=colors[3], label=\"Covered in both scenarios\"),\n    Patch(color=\"black\", label=\"Rail station\"),\n], loc=\"lower left\")\nax.set_title(\"Public transport walking coverage – Jabodetabek\")\nax.axis(\"off\")\nplt.show()"
+  },
+  {
+    "objectID": "scripts/transit_coverage.html#website-files",
+    "href": "scripts/transit_coverage.html#website-files",
+    "title": "Jabodetabek public transport walking coverage",
+    "section": "12. Website files",
+    "text": "12. Website files\n\n1 km grid (clickable numbers), aggregated from the 100 m results\nrail stations and bus stops (with category and routes for popups)\none 100 m PNG per scenario in Web Mercator, plus its corner coordinates\n\n\n# 1 km grid\ndef to_1km(a):\n    a = np.pad(a, ((0, -a.shape[0] % K), (0, -a.shape[1] % K)))   # pad edges to a multiple of K\n    return a.reshape(a.shape[0] // K, K, a.shape[1] // K, K).sum(axis=(1, 3))\n\npop_k = to_1km(pop)\nunc1_k = to_1km(np.where(touch, 0, pop))\nunc2_k = to_1km(np.where(inside, 0, pop))\nrows_k, cols_k = np.nonzero(pop_k &gt; 0)\nsize = pop_tf.a * K\nx0, y0 = pop_tf.c, pop_tf.f\n\ngrid = gpd.GeoDataFrame(\n    {\n        \"pop\": pop_k[rows_k, cols_k].round(),\n        \"unc_intersect\": unc1_k[rows_k, cols_k].round(),\n        \"unc_within\": unc2_k[rows_k, cols_k].round(),\n    },\n    geometry=[box(x0 + c * size, y0 - (r + 1) * size, x0 + (c + 1) * size, y0 - r * size)\n              for r, c in zip(rows_k, cols_k)],\n    crs=MOLL,\n).to_crs(4326)\ngrid.to_file(SITE_DATA / \"jabodetabek_transit_grid.geojson\", driver=\"GeoJSON\", COORDINATE_PRECISION=5)\n\n# Stops\nstops[stops[\"type\"] == \"rail\"][[\"name\", \"geometry\"]].to_file(\n    SITE_DATA / \"jabodetabek_rail_stations.geojson\", driver=\"GeoJSON\", COORDINATE_PRECISION=5)\nstops[stops[\"type\"] == \"bus\"][[\"name\", \"category\", \"routes\", \"geometry\"]].to_file(\n    SITE_DATA / \"jabodetabek_bus_stops.geojson\", driver=\"GeoJSON\", COORDINATE_PRECISION=5)\n\n\n# Coverage PNGs (palette: 0 transparent, 1 red = not covered, 2 blue = covered)\ndef export_png(covered, name):\n    cls = np.zeros((h, w), dtype=\"uint8\")\n    cls[(pop &gt; 0) & ~covered] = 1\n    cls[(pop &gt; 0) & covered] = 2\n    dst_tf, dw, dh = calculate_default_transform(MOLL, WEB, w, h, *array_bounds(h, w, pop_tf), resolution=100)\n    dst = np.zeros((dh, dw), dtype=\"uint8\")\n    reproject(cls, dst, src_transform=pop_tf, src_crs=MOLL,\n              dst_transform=dst_tf, dst_crs=WEB, resampling=Resampling.nearest)\n    img = Image.fromarray(dst)\n    img.putpalette([0, 0, 0,  215, 48, 31,  44, 123, 182])\n    img.save(SITE_DATA / f\"coverage_{name}.png\", transparency=0)\n    west, south, east, north = transform_bounds(WEB, 4326, *array_bounds(dh, dw, dst_tf))\n    return [[south, west], [north, east]]\n\n\nbounds = export_png(touch, \"intersect\")\nexport_png(inside, \"within\")\nwith open(SITE_DATA / \"coverage_bounds.json\", \"w\") as f:\n    json.dump(bounds, f)\n\nfor f in sorted(SITE_DATA.glob(\"jabodetabek_*\")) + sorted(SITE_DATA.glob(\"coverage_*\")):\n    print(f\"{f.name:40s} {f.stat().st_size / 1e6:6.2f} MB\")"
+  },
+  {
+    "objectID": "projects/visa-map.html",
+    "href": "projects/visa-map.html",
+    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
+    "section": "",
+    "text": "This map shows the entry requirements for every country and territory for holders of an ordinary Indonesian passport. The categories follow the legend of the map on the Wikipedia page Visa requirements for Indonesian citizens. Click a country on the map or in the list to see its requirements and notes.\nTurn on I have a Schengen visa to see the destinations that open up once you hold a Schengen visa. Besides the 29 Schengen member states, the visa also works for microstates such as Andorra and Vatican City, and for countries such as Taiwan, Saudi Arabia, Mexico and several Balkan states."
+  },
+  {
+    "objectID": "projects/visa-map.html#how-it-works",
+    "href": "projects/visa-map.html#how-it-works",
+    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
+    "section": "How it works",
+    "text": "How it works\nThe data is scraped from Wikipedia with scrape_visa.py and saved as visa_indonesia.json. Each row of the table gets a category from its Visa requirement column. The “substitute visa” categories and the Schengen-visa status are read from the notes column.\npython scrape_visa.py   # refresh visa_indonesia.json\nquarto render"
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html",
+    "href": "projects/jabodetabek-transit.html",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "",
+    "text": "How many people in Greater Jakarta live within walking distance of reliable public transport? This analysis measures a 1 km walk along the street network from the nearest rail station, Transjakarta stop or Mikrotrans stop, and counts the residents who are left outside.\nOn the Map, the red areas show the population that is not covered by public transport. The table below shows the numbers by city and regency. The non-shaded area is assumed that there is no population living there, such as industrial areas, forests, and water bodies. The population data is based on the 2025 population grid from the European Commission Joint Research Centre (GHS-POP R2023A).\nLoading…"
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html#results-by-city-and-regency",
+    "href": "projects/jabodetabek-transit.html#results-by-city-and-regency",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Results by city and regency",
+    "text": "Results by city and regency"
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html#two-scenarios",
+    "href": "projects/jabodetabek-transit.html#two-scenarios",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Two scenarios",
+    "text": "Two scenarios\nThe population grid has 100 m cells, while the walking area follows streets. Each cell is therefore counted in two ways:\n\nScenario 1 (upper bound of coverage): a cell counts as covered if any part of it touches the 1 km walking area.\nScenario 2 (lower bound of coverage): a cell counts as covered only if it lies entirely inside the walking area.\n\nThe true figure lies between the two."
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html#method",
+    "href": "projects/jabodetabek-transit.html#method",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Method",
+    "text": "Method\n\nTransit stops. Rail stations (KRL Commuter Line, MRT, LRT Jakarta, LRT Jabodebek, Whoosh Halim) from OpenStreetMap; all Transjakarta services including Mikrotrans from the official Transjakarta GTFS feed. Regional city buses (Trans Pakuan, Trans Patriot, Tayo, Trans Anggrek) are excluded because of their low ridership and frequency.\nWalking network. OpenStreetMap walkable streets (via OSMnx), excluding toll roads. Walking distance is measured along the network from the nearest stop, and the distance from each stop to the network counts toward the 1 km.\nWalking area. Reachable street segments are buffered by 50 m. Gaps fully enclosed by reachable streets and smaller than 5 ha are treated as reachable; the threshold was chosen from a sensitivity test (0, 1, 5 and 10 ha).\nPopulation. GHS-POP R2023A, epoch 2025, 100 m grid. Cells are tested on a 10 m sub-grid. The interactive map shows 100 m cells; the clickable grid aggregates them to 1 km."
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html#limitations",
+    "href": "projects/jabodetabek-transit.html#limitations",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Limitations",
+    "text": "Limitations\n\nResults depend on how completely OpenStreetMap maps small alleys (gang). Roads inside closed areas, such as the Halim Perdanakusuma air force complex, are not part of the public walking network.\nGHS-POP is a modelled population estimate, not a census count.\nService frequency and operating hours are not considered; a stop counts as access regardless of how often it is served."
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html#data-sources",
+    "href": "projects/jabodetabek-transit.html#data-sources",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Data sources",
+    "text": "Data sources\nRail stations and street network © OpenStreetMap contributors (ODbL) · Transjakarta GTFS, PT Transportasi Jakarta · GHS-POP R2023A, European Commission Joint Research Centre (CC BY 4.0)"
+  },
+  {
+    "objectID": "mengenalspasial.html",
+    "href": "mengenalspasial.html",
+    "title": "Mengenal Spasial",
+    "section": "",
+    "text": "Follow @mengenalspasial on instagram for updated info\nThis site is reserved for Mengenal Spasial."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Arvin",
+    "section": "",
+    "text": "I’m a geospatial developer and researcher based in Indonesia. I work on Geographic Information Systems Data Analytics."
+  },
+  {
+    "objectID": "index.html#my-education-background",
+    "href": "index.html#my-education-background",
+    "title": "Hi, I’m Arvin",
+    "section": "My Education Background",
+    "text": "My Education Background\n\nMaster of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)\nBachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)"
+  },
+  {
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Hi, I’m Arvin",
+    "section": "What I do",
+    "text": "What I do\n\nSpatial data analysis with Python, GeoPandas, and DuckDB\nRemote sensing with Google Earth Engine\nCoaching students for the national Earth Science Olympiad"
+  },
+  {
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
+    "title": "Hi, I’m Arvin",
+    "section": "Get in touch",
+    "text": "Get in touch\nCheck my past work on This Presentation on Google Slides.\nFind my current work on GitHub or email me at arvin.rafi.muhammad@gmail.com.\nConnect with me on LinkedIn for updates"
+  },
+  {
+    "objectID": "projects/foodpricemap.html",
+    "href": "projects/foodpricemap.html",
+    "title": "Healthy Diet Costs and Affordability",
+    "section": "",
+    "text": "This map combines two indicators from the World Bank Food Prices for Nutrition database:\n\nCost of a healthy diet (CoHD_PPP): cost per person per day, in 2021 PPP dollars.\nPopulation unable to afford it (CoHD_headcount): as a percentage of the population.\n\nEach indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.\n\n\n\n\n\n\n  Year: \n  \n\n\n\n\n  \n    \n      \n      \n    \n  \n\n\n\n\nNotes:\n\nTertile classes are recalculated every year, so the colors show each country’s position relative to others in that year, not absolute change over time.\nThe unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see CoHD_unafford_n.\nCountry boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.\n\nSource: World Bank, Food Prices for Nutrition (July 2026 update), read directly from data/food_prices_for_nutrition.csv."
+  },
+  {
+    "objectID": "projects/jabodetabek_urban.html",
+    "href": "projects/jabodetabek_urban.html",
+    "title": "Urban Expansion of Jabodetabek, 1975–2020",
+    "section": "",
+    "text": "This map shows how the built-up area of Jabodetabek grew between 1975 and 2020. Move the slider to see the extent of the city in each year. Colors show when each 200 m cell first became built-up (more than 20% of its area covered by buildings).\nData: GHSL Built-up Surface (European Commission, JRC), processed with the Google Earth Engine Python API. Boundaries: geoBoundaries (CC BY 4.0)."
   },
   {
     "objectID": "projects/shinkansen-map.html",
@@ -77,67 +259,11 @@
     "text": "Map\nDashed lines show the Akita and Yamagata “mini-Shinkansen”, which run on upgraded conventional lines shared with local trains.\n\n\nMake this Notebook Trusted to load map: File -&gt; Trust Notebook"
   },
   {
-    "objectID": "projects/jabodetabek_urban.html",
-    "href": "projects/jabodetabek_urban.html",
-    "title": "Urban Expansion of Jabodetabek, 1975–2020",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "This map shows how the built-up area of Jabodetabek grew between 1975 and 2020. Move the slider to see the extent of the city in each year. Colors show when each 200 m cell first became built-up (more than 20% of its area covered by buildings).\nData: GHSL Built-up Surface (European Commission, JRC), processed with the Google Earth Engine Python API. Boundaries: geoBoundaries (CC BY 4.0)."
-  },
-  {
-    "objectID": "mengenalspasial.html",
-    "href": "mengenalspasial.html",
-    "title": "Mengenal Spasial",
-    "section": "",
-    "text": "Follow @mengenalspasial on instagram for updated info\nThis site is reserved for Mengenal Spasial."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Hi, I’m Arvin",
-    "section": "",
-    "text": "I’m a geospatial developer and researcher based in Indonesia. I work on Geographic Information Systems Data Analytics."
-  },
-  {
-    "objectID": "index.html#my-education-background",
-    "href": "index.html#my-education-background",
-    "title": "Hi, I’m Arvin",
-    "section": "My Education Background",
-    "text": "My Education Background\n\nMaster of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)\nBachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)"
-  },
-  {
-    "objectID": "index.html#what-i-do",
-    "href": "index.html#what-i-do",
-    "title": "Hi, I’m Arvin",
-    "section": "What I do",
-    "text": "What I do\n\nSpatial data analysis with Python, GeoPandas, and DuckDB\nRemote sensing with Google Earth Engine\nCoaching students for the national Earth Science Olympiad"
-  },
-  {
-    "objectID": "index.html#get-in-touch",
-    "href": "index.html#get-in-touch",
-    "title": "Hi, I’m Arvin",
-    "section": "Get in touch",
-    "text": "Get in touch\nCheck my past work on This Presentation on Google Slides.\nFind my current work on GitHub or email me at arvin.rafi.muhammad@gmail.com.\nConnect with me on LinkedIn for updates"
-  },
-  {
-    "objectID": "projects/foodpricemap.html",
-    "href": "projects/foodpricemap.html",
-    "title": "Healthy Diet Costs and Affordability",
-    "section": "",
-    "text": "This map combines two indicators from the World Bank Food Prices for Nutrition database:\n\nCost of a healthy diet (CoHD_PPP): cost per person per day, in 2021 PPP dollars.\nPopulation unable to afford it (CoHD_headcount): as a percentage of the population.\n\nEach indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.\n\n\n\n\n\n\n  Year: \n  \n\n\n\n\n  \n    \n      \n      \n    \n  \n\n\n\n\nNotes:\n\nTertile classes are recalculated every year, so the colors show each country’s position relative to others in that year, not absolute change over time.\nThe unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see CoHD_unafford_n.\nCountry boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.\n\nSource: World Bank, Food Prices for Nutrition (July 2026 update), read directly from data/food_prices_for_nutrition.csv."
-  },
-  {
-    "objectID": "projects/visa-map.html",
-    "href": "projects/visa-map.html",
-    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
-    "section": "",
-    "text": "This map shows the entry requirements for every country and territory for holders of an ordinary Indonesian passport. The categories follow the legend of the map on the Wikipedia page Visa requirements for Indonesian citizens. Click a country on the map or in the list to see its requirements and notes.\nTurn on I have a Schengen visa to see the destinations that open up once you hold a Schengen visa. Besides the 29 Schengen member states, the visa also works for microstates such as Andorra and Vatican City, and for countries such as Taiwan, Saudi Arabia, Mexico and several Balkan states."
-  },
-  {
-    "objectID": "projects/visa-map.html#how-it-works",
-    "href": "projects/visa-map.html#how-it-works",
-    "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
-    "section": "How it works",
-    "text": "How it works\nThe data is scraped from Wikipedia with scrape_visa.py and saved as visa_indonesia.json. Each row of the table gets a category from its Visa requirement column. The “substitute visa” categories and the Schengen-visa status are read from the notes column.\npython scrape_visa.py   # refresh visa_indonesia.json\nquarto render"
+    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nJabodetabek Transit Inequality : Jakarta vs Bodetabek\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUrban Expansion of Jabodetabek, 1975–2020\n\n\n\nUrbanisation\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 14, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "services.html",
