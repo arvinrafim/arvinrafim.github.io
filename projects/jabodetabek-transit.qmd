@@ -1,0 +1,208 @@
+---
+title: "Jabodetabek Transit Inequality : Jakarta vs Bodetabek"
+format:
+  html:
+    page-layout: full
+image: ../images/transjakarta.jpg
+---
+
+How many people in Greater Jakarta live within walking distance of reliable public transport?
+This analysis measures a **1 km walk along the street network** from the nearest rail station,
+Transjakarta stop or Mikrotrans stop, and counts the residents who are left outside.
+
+On the Map, the red areas show the population that is not covered by public transport. The table below shows the numbers by city and regency. The non-shaded area is assumed that there is no population living there, such as industrial areas, forests, and water bodies. The population data is based on the 2025 population grid from the European Commission Joint Research Centre (GHS-POP R2023A).
+
+```{=html}
+<p id="headline" style="font-size:1.15rem;"><i>Loading…</i></p>
+```
+
+```{=html}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<style>
+  /* Keep 100 m cells crisp when zooming in (no blur) */
+  .leaflet-image-layer { image-rendering: pixelated; }
+</style>
+
+<div id="map" style="height: 600px;"></div>
+
+<script>
+const map = L.map("map").setView([-6.35, 106.85], 10);
+
+L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+  maxZoom: 18,
+  attribution: "© OpenStreetMap contributors"
+}).addTo(map);
+
+// One layer control for the whole map: radio = scenarios, checkboxes = points (next step)
+const control = L.control.layers(null, null, { collapsed: false }).addTo(map);
+
+// Coverage images, one per scenario
+fetch("../data/coverage_bounds.json")
+  .then(r => r.json())
+  .then(bounds => {
+    const s1 = L.imageOverlay("../data/coverage_intersect.png", bounds, { opacity: 0.6 });
+    const s2 = L.imageOverlay("../data/coverage_within.png", bounds, { opacity: 0.6 });
+
+    s1.addTo(map);   // scenario 1 shown by default
+    control.addBaseLayer(s1, "Scenario 1: cell touches the 1 km walk area");
+    control.addBaseLayer(s2, "Scenario 2: cell fully inside the 1 km walk area");
+  });
+
+// Canvas renderer: draws thousands of points much faster than the default SVG
+const canvas = L.canvas();
+
+// Rail stations (shown by default)
+fetch("../data/jabodetabek_rail_stations.geojson")
+  .then(r => r.json())
+  .then(data => {
+    const rail = L.geoJSON(data, {
+      pointToLayer: (f, latlng) => L.circleMarker(latlng, {
+        renderer: canvas, radius: 5, color: "#fff", weight: 1.5,
+        fillColor: "#000", fillOpacity: 1
+      }),
+      onEachFeature: (f, layer) =>
+        layer.bindPopup(`<b>${f.properties.name ?? "Station"}</b><br>Rail station`)
+    }).addTo(map);
+    control.addOverlay(rail, "Rail stations");
+  });
+
+// Bus stops, split into Transjakarta and Mikrotrans (hidden by default)
+fetch("../data/jabodetabek_bus_stops.geojson")
+  .then(r => r.json())
+  .then(data => {
+    const makeLayer = (category, color) => L.geoJSON(data, {
+      filter: f => f.properties.category === category,
+      pointToLayer: (f, latlng) => L.circleMarker(latlng, {
+        renderer: canvas, radius: 3, color: "#333", weight: 0.5,
+        fillColor: color, fillOpacity: 0.9
+      }),
+      onEachFeature: (f, layer) => layer.bindPopup(
+        `<b>${f.properties.name}</b><br>${category}<br>Routes: ${f.properties.routes}`)
+    });
+    control.addOverlay(makeLayer("Transjakarta", "#ffd92f"), "Transjakarta stops");
+    control.addOverlay(makeLayer("Mikrotrans", "#1b9e77"), "Mikrotrans stops");
+  });
+// Pane below the points, so clicking a stop still opens the stop popup
+map.createPane("grid");
+map.getPane("grid").style.zIndex = 350;
+const gridCanvas = L.canvas({ pane: "grid" });
+
+const fmt = n => Math.round(n).toLocaleString("en-US");
+const pct = (a, b) => b > 0 ? ` (${Math.round(100 * a / b)}%)` : "";
+
+// 1 km grid: thin outlines, click for numbers (same canvas as the points)
+fetch("../data/jabodetabek_transit_grid.geojson")
+  .then(r => r.json())
+  .then(data => {
+    const grid = L.geoJSON(data, {
+      renderer: canvas,
+      style: { color: "#555", weight: 0.3, opacity: 0.4, fillOpacity: 0 },
+      onEachFeature: (f, layer) => {
+        const p = f.properties;
+        layer.bindPopup(
+          `<b>1 km² cell</b><br>` +
+          `Population: ${fmt(p.pop)}<br>` +
+          `Not covered, scenario 1: ${fmt(p.unc_intersect)}${pct(p.unc_intersect, p.pop)}<br>` +
+          `Not covered, scenario 2: ${fmt(p.unc_within)}${pct(p.unc_within, p.pop)}`
+        );
+      }
+    }).addTo(map);
+    grid.bringToBack();   // keep the grid under the stops
+
+    // When the grid is switched off and on again, push it back under the stops
+    map.on("overlayadd", e => { if (e.layer === grid) grid.bringToBack(); });
+
+    control.addOverlay(grid, "1 km grid (click for numbers)");
+  });
+
+// Legend
+const legend = L.control({ position: "bottomleft" });
+legend.onAdd = () => {
+  const div = L.DomUtil.create("div");
+  div.style.cssText = "background:white;padding:8px 10px;border-radius:4px;" +
+                      "box-shadow:0 1px 4px rgba(0,0,0,.3);font-size:13px;line-height:1.6";
+  const box = c => `<span style="display:inline-block;width:12px;height:12px;background:${c};opacity:.7;margin-right:6px"></span>`;
+  const dot = c => `<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${c};border:1px solid #333;margin-right:6px"></span>`;
+  div.innerHTML =
+    `<b>Within 1 km walk?</b><br>` +
+    `${box("#2c7bb6")}Covered<br>` +
+    `${box("#d7301f")}Not covered<br>` +
+    `${dot("#000")}Rail station<br>` +
+    `${dot("#ffd92f")}Transjakarta stop<br>` +
+    `${dot("#1b9e77")}Mikrotrans stop`;
+  return div;
+};
+legend.addTo(map);
+</script>
+```
+
+## Results by city and regency
+
+```{=html}
+<div id="coverage-table"></div>
+
+<script>
+fetch("../data/jabodetabek_transit_coverage.csv")
+  .then(r => r.text())
+  .then(txt => {
+    // Simple CSV parse (no commas inside values); handles Windows line endings
+    const [head, ...lines] = txt.trim().split(/\r?\n/);
+    const cols = head.split(",");
+    const rows = lines.map(l => Object.fromEntries(l.split(",").map((v, i) => [cols[i], v])));
+
+    const M = n => (Number(n) / 1e6).toFixed(1) + " M";
+    const N = n => Math.round(Number(n)).toLocaleString("en-US");
+
+    // Headline from the Jabodetabek total row
+    const t = rows.find(r => r.region === "Jabodetabek");
+    document.getElementById("headline").innerHTML =
+      `Of <b>${M(t.population)}</b> residents, between <b>${M(t.uncovered_intersect)}</b> ` +
+      `(${t.pct_uncovered_intersect}%) and <b>${M(t.uncovered_within)}</b> ` +
+      `(${t.pct_uncovered_within}%) live more than a 1 km walk from public transport.`;
+
+    // Table
+    let html = `<table class="table table-sm"><thead><tr>
+      <th>Region</th><th style="text-align:right">Population</th>
+      <th style="text-align:right">Not covered (scenario 1)</th>
+      <th style="text-align:right">Not covered (scenario 2)</th></tr></thead><tbody>`;
+    for (const r of rows) {
+      const b = r.region === "Jabodetabek" ? "font-weight:bold;" : "";
+      html += `<tr style="${b}"><td>${r.region}</td>
+        <td style="text-align:right">${N(r.population)}</td>
+        <td style="text-align:right">${N(r.uncovered_intersect)} (${r.pct_uncovered_intersect}%)</td>
+        <td style="text-align:right">${N(r.uncovered_within)} (${r.pct_uncovered_within}%)</td></tr>`;
+    }
+    document.getElementById("coverage-table").innerHTML = html + "</tbody></table>";
+  });
+</script>
+```
+
+## Two scenarios
+
+The population grid has 100 m cells, while the walking area follows streets. Each cell is therefore counted in two ways:
+
+- **Scenario 1 (upper bound of coverage):** a cell counts as covered if any part of it touches the 1 km walking area.
+- **Scenario 2 (lower bound of coverage):** a cell counts as covered only if it lies entirely inside the walking area.
+
+The true figure lies between the two.
+
+## Method
+
+- **Transit stops.** Rail stations (KRL Commuter Line, MRT, LRT Jakarta, LRT Jabodebek, Whoosh Halim) from OpenStreetMap; all Transjakarta services including Mikrotrans from the official Transjakarta GTFS feed. Regional city buses (Trans Pakuan, Trans Patriot, Tayo, Trans Anggrek) are excluded because of their low ridership and frequency.
+- **Walking network.** OpenStreetMap walkable streets (via OSMnx), excluding toll roads. Walking distance is measured along the network from the nearest stop, and the distance from each stop to the network counts toward the 1 km.
+- **Walking area.** Reachable street segments are buffered by 50 m. Gaps fully enclosed by reachable streets and smaller than 5 ha are treated as reachable; the threshold was chosen from a sensitivity test (0, 1, 5 and 10 ha).
+- **Population.** GHS-POP R2023A, epoch 2025, 100 m grid. Cells are tested on a 10 m sub-grid. The interactive map shows 100 m cells; the clickable grid aggregates them to 1 km.
+
+## Limitations
+
+- Results depend on how completely OpenStreetMap maps small alleys (*gang*). Roads inside closed areas, such as the Halim Perdanakusuma air force complex, are not part of the public walking network.
+- GHS-POP is a modelled population estimate, not a census count.
+- Service frequency and operating hours are not considered; a stop counts as access regardless of how often it is served.
+
+## Data sources
+
+Rail stations and street network © OpenStreetMap contributors (ODbL) ·
+Transjakarta GTFS, PT Transportasi Jakarta ·
+GHS-POP R2023A, European Commission Joint Research Centre (CC BY 4.0)

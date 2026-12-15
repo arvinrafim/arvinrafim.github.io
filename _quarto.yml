@@ -1,7 +1,7 @@
 project:
   type: website
   resources:
-  - data/
+    - "data/"
 
 website:
   title: "Arvin Portfolio"
