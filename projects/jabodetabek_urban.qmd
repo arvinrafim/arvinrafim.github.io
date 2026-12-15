@@ -1,0 +1,69 @@
+---
+title: "Urban Expansion of Jabodetabek, 1975–2020"
+date: 2026-12-14
+categories: [Urbanisation, Web Map]
+format:
+  html:
+    page-layout: full
+---
+
+This map shows when each 200 m cell in Jabodetabek first became built-up
+(more than 20% of its area covered by buildings). Use the layer control
+to turn each period on or off.
+
+Data: GHSL Built-up Surface (European Commission, JRC), processed with the
+Google Earth Engine Python API.
+
+```{=html}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<div id="map" style="height: 600px;"></div>
+
+<script>
+  const map = L.map('map', { preferCanvas: true }).setView([-6.3, 106.85], 10);
+
+  // Basemaps (only one can be active at a time)
+  const dark = L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap contributors &copy; CARTO'
+  }).addTo(map);
+  const light = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: '&copy; OpenStreetMap contributors &copy; CARTO'
+  });
+  const basemaps = { 'Dark': dark, 'Light': light };
+
+  const colors = {
+    1975: '#3b0f70',
+    1990: '#8c2981',
+    2000: '#de4968',
+    2010: '#fe9f6d',
+    2020: '#fcfdbf'
+  };
+
+  fetch('../data/jabodetabek_urban.geojson')
+    .then(response => response.json())
+    .then(data => {
+      const overlays = {};
+      const allLayers = L.featureGroup();
+
+      // One layer per year
+      Object.keys(colors).forEach(year => {
+        const layer = L.geoJSON(data, {
+          filter: feature => feature.properties.year === Number(year),
+          style: { fillColor: colors[year], fillOpacity: 0.8, weight: 0 },
+          onEachFeature: (feature, l) => l.bindPopup(`Built-up by ${year}`)
+        }).addTo(map);
+
+        // The layer name can be HTML, so the color box works as a legend
+        const label = `<span style="background:${colors[year]};width:12px;height:12px;display:inline-block;margin-right:4px;border:1px solid #999;"></span>`
+          + (year === '1975' ? '1975 or earlier' : year);
+
+        overlays[label] = layer;
+        allLayers.addLayer(layer);
+      });
+
+      L.control.layers(basemaps, overlays, { collapsed: false }).addTo(map);
+      map.fitBounds(allLayers.getBounds());
+    });
+</script>
+```
