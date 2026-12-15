@@ -81,7 +81,7 @@
     "href": "projects/jabodetabek_urban.html",
     "title": "Urban Expansion of Jabodetabek, 1975–2020",
     "section": "",
-    "text": "This map shows when each 200 m cell in Jabodetabek first became built-up (more than 20% of its area covered by buildings). Use the layer control to turn each period on or off.\nData: GHSL Built-up Surface (European Commission, JRC), processed with the Google Earth Engine Python API."
+    "text": "This map shows how the built-up area of Jabodetabek grew between 1975 and 2020. Move the slider to see the extent of the city in each year. Colors show when each 200 m cell first became built-up (more than 20% of its area covered by buildings).\nData: GHSL Built-up Surface (European Commission, JRC), processed with the Google Earth Engine Python API. Boundaries: geoBoundaries (CC BY 4.0)."
   },
   {
     "objectID": "mengenalspasial.html",
