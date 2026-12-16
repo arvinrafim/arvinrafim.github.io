@@ -1,6 +1,6 @@
 ---
 title: "Urban Expansion of Jabodetabek, 1975–2020"
-date: 2026-12-14
+date: 2026-12-15
 categories: [Urbanisation, Web Map]
 format:
   html:

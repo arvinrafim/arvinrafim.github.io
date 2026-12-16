@@ -1,0 +1,254 @@
+---
+title: "New York - City with a Lot of Endangered Languages"
+subtitle: "Where nearly 700 languages live, where they come from, and how they are written"
+date: 2026-12-16
+format:
+  html:
+    code-fold: true
+    toc: true
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+        <style>
+          .lang-label { display: none; font-size: 11px; padding: 0 3px; }
+          .show-labels .lang-label { display: block; }
+        </style>
+image: ../images/nyc_language.jpg
+jupyter: python3
+---
+
+
+
+## Explore the map
+
+One dot per language per neighbourhood. Choose how dots are coloured and labelled; labels appear when you zoom in. Click a dot for details.
+
+```{ojs}
+//| echo: false
+data = FileAttachment("../data/nyc_languages.csv").csv({ typed: true })
+L = require("leaflet@1.9.4")
+
+viewof symbolize = Inputs.select(
+  new Map([["World region", "region_group"], ["Community size", "size"], ["Status", "status"]]),
+  { label: "Colour by" }
+)
+viewof labelBy = Inputs.radio(
+  new Map([["Language", "language"], ["Endonym", "endonym"]]),
+  { label: "Label by", value: "language" }
+)
+```
+
+```{ojs}
+//| echo: false
+palette = {
+  const fixedOrder = {
+    size: ["Smallest", "Small", "Medium", "Large", "Largest"],
+    status: ["Residential", "Community", "Historical", "Liturgical", "Reviving"]
+  };
+  const domain = fixedOrder[symbolize] ?? [...new Set(data.map(d => d[symbolize]))].sort();
+  const range = symbolize === "size"
+    ? d3.quantize(d3.interpolateYlOrRd, domain.length + 2).slice(2)
+    : d3.schemeTableau10.slice(0, domain.length);
+  return { domain, range, color: d3.scaleOrdinal(domain, range) };
+}
+
+Plot.legend({ color: { type: "categorical", domain: palette.domain, range: palette.range } })
+```
+
+```{ojs}
+//| echo: false
+layer = L.layerGroup()
+
+map = {
+  const container = html`<div style="height: 600px;"></div>`;
+  yield container;
+  const m = L.map(container).setView([40.72, -73.92], 11);
+  L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+    { attribution: "Tiles &copy; Esri", maxZoom: 16 }
+  ).addTo(m);
+  layer.addTo(m);
+  // show labels only when zoomed in, so the city view stays readable
+  m.on("zoomend", () => container.classList.toggle("show-labels", m.getZoom() >= 15));
+  invalidation.then(() => m.remove());
+}
+
+// redraw the dots whenever a control changes
+{
+  layer.clearLayers();
+  for (const d of data) {
+    const label = d[labelBy] ?? d.language;  // some languages have no endonym
+    L.circleMarker([d.lat_j, d.lon_j], {
+      radius: 5, weight: 0.5, color: "#333",
+      fillColor: palette.color(d[symbolize]), fillOpacity: 0.9
+    })
+      .bindTooltip(label, { permanent: true, direction: "right", className: "lang-label" })
+      .bindPopup(`<b>${d.language}</b>${d.endonym ? ` (${d.endonym})` : ""}<br>
+        ${d.location}<br>${d.world_region} · ${d.size} · ${d.status}`)
+      .addTo(layer);
+  }
+}
+```
+
+```{python}
+#| label: setup
+import pandas as pd
+import geopandas as gpd
+import xyzservices.providers as xyz
+
+nta = gpd.read_file("../data/nyc_nta_languages.geojson")
+langs = pd.read_csv("../data/nyc_languages.csv")
+
+TILES = xyz.Esri.WorldGrayCanvas
+POPUP_STYLE = {"style": "display:block; max-height:300px; overflow-y:auto;"}
+
+def base_map():
+    """All NTA outlines in grey, as the background of every map."""
+    return nta.explore(
+        tiles=TILES, color="#bbbbbb", tooltip=False, popup=False,
+        style_kwds={"weight": 0.5, "fillOpacity": 0.1},
+    )
+```
+### How to read the categories
+
+Definitions follow the [Languages of New York City glossary](https://languagemap.nyc/Info/Help#glossary).
+
+**World region**: the UN geoscheme region of the country where the language is mainly spoken. Each language gets one region. I grouped the source's regions into 8 broader ones (e.g. Western, Eastern and Middle Africa become *Africa*) so the colours stay distinguishable.
+
+**Community size**: estimated number of local speakers (native, second-language and heritage) in the surrounding multi-neighbourhood area, based on community estimates and Census data for larger languages.
+
+| Size | Speakers |
+|---|---|
+| Smallest | 0–100 |
+| Small | 100–1,000 |
+| Medium | 1,000–10,000 |
+| Large | 10,000–30,000 |
+| Largest | 30,000+ |
+
+**Status**: how the language is, or was, used at that site:
+
+- *Residential*: speakers live in the area and use the language at home.
+- *Community*: speakers may live elsewhere but gather regularly at a significant site here.
+- *Historical*: the language was once widely used here, but its speakers have since declined.
+- *Liturgical*: the language is used only for religious purposes, usually no longer spoken day to day.
+- *Reviving*: mostly second-language speakers bring the language back through teaching.
+
+## About the data
+
+The data comes from the [Languages of New York City](https://languagemap.nyc) map by the Endangered Language Alliance. Each row is one language recorded at one neighbourhood. I keep only the five boroughs (**`{python} langs["language"].nunique()` languages**) and place each neighbourhood inside its 2020 Neighborhood Tabulation Area (NTA).
+
+The data is focusing only for the endangered languages. Some greyed areas might have language spoken other than english but it is not documented by Endangered Language Alliance.
+
+## Overview: how many languages, and which ones?
+
+Click an area to see its languages, with their names in their own scripts.
+
+```{python}
+#| label: map-overview
+nta[nta["n_languages"] > 0].explore(
+    m=base_map(),
+    column="n_languages", cmap="YlOrRd", scheme="NaturalBreaks", k=5,
+    tooltip=["ntaname", "n_languages"],
+    tooltip_kwds={"aliases": ["Area", "Languages"]},
+    popup=["ntaname", "neighbourhoods", "languages"],
+    popup_kwds={"aliases": ["Area", "Recorded at", "Languages"], **POPUP_STYLE},
+    legend_kwds={"caption": "Number of languages"},
+)
+```
+
+<!-- Your interpretation: e.g. western Queens (Elmhurst, Astoria, Jackson Heights, Woodside) stands out. -->
+
+## Where do the communities come from?
+
+Each area is coloured by the world region most of its languages come from.
+
+```{python}
+#| label: map-origin
+nta[nta["n_languages"] > 0].explore(
+    m=base_map(),
+    column="dominant_region", categorical=True, cmap="tab10",
+    tooltip=["ntaname", "dominant_region", "n_languages"],
+    tooltip_kwds={"aliases": ["Area", "Dominant region", "Languages"]},
+    legend_kwds={"caption": "Dominant region of origin"},
+)
+```
+
+## Which scripts are written where?
+
+Scripts are detected from each language's endonym (its name in its own language), so an area with Greek, Georgian and Arabic names counts three non-Latin scripts.
+
+```{python}
+#| label: map-scripts
+nta[nta["n_scripts_nonlatin"] > 0].explore(
+    m=base_map(),
+    column="n_scripts_nonlatin", cmap="Blues",
+    tooltip=["ntaname", "n_scripts_nonlatin", "scripts_nonlatin"],
+    tooltip_kwds={"aliases": ["Area", "Non-Latin scripts", "Which ones"]},
+    legend_kwds={"caption": "Number of non-Latin scripts"},
+)
+```
+
+```{python}
+#| label: table-scripts
+(nta.nlargest(8, "n_scripts_nonlatin")
+    [["ntaname", "n_scripts_nonlatin", "scripts_nonlatin"]]
+    .rename(columns={"ntaname": "Area", "n_scripts_nonlatin": "Scripts",
+                     "scripts_nonlatin": "Which ones"})
+    .style.hide(axis="index"))
+```
+
+## Rare languages with a home in NYC
+
+Languages with fewer than 10,000 speakers worldwide. Click an area to see the estimated number of local speakers at each site.
+
+```{python}
+#| label: map-rare
+nta[nta["n_rare"] > 0].explore(
+    m=base_map(),
+    column="n_rare", cmap="Purples",
+    tooltip=["ntaname", "n_rare"],
+    tooltip_kwds={"aliases": ["Area", "Rare languages"]},
+    popup=["ntaname", "rare_languages"],
+    popup_kwds={"aliases": ["Area", "Languages"], **POPUP_STYLE},
+    legend_kwds={"caption": "Languages with < 10,000 speakers"},
+)
+```
+
+```{python}
+#| label: table-rare
+# Speaker range for each community-size class (from the ELA glossary)
+SIZE_RANGE = {"Smallest": (0, 100), "Small": (100, 1_000), "Medium": (1_000, 10_000),
+              "Large": (10_000, 30_000), "Largest": (30_000, None)}
+
+def total_size(sizes):
+    """Add up the speaker ranges of all sites, e.g. Smallest + Small = 100-1,100."""
+    lows, highs = zip(*(SIZE_RANGE[s] for s in sizes))
+    if None in highs:
+        return f"{sum(lows):,}+"
+    return f"{sum(lows):,}–{sum(highs):,}"
+
+rare = (langs[langs["global_speakers"] < 10_000]
+        .drop_duplicates(["language", "location"])
+        .fillna({"endonym": "–"}))
+
+(rare.assign(site=rare["location"] + " (" + rare["size"] + ")",
+             global_speakers=rare["global_speakers"].astype(int))
+     .groupby(["language", "endonym", "world_region", "global_speakers"])
+     .agg(sites=("site", lambda s: ", ".join(sorted(s))),
+          local=("size", total_size))
+     .reset_index()
+     .sort_values("global_speakers")
+     .rename(columns={"language": "Language", "endonym": "Endonym",
+                      "world_region": "World region",
+                      "global_speakers": "Global speakers",
+                      "sites": "Sites (community size)",
+                      "local": "Est. NYC speakers"})
+     .style.hide(axis="index"))
+```
+
+## Limitations
+
+- *Global speakers* counts speakers worldwide, not in New York. Community size in NYC is only given as a category (Smallest to Largest).
+- Some languages have no endonym in the data, so scripts such as Han (Mandarin) and Gurmukhi (Punjabi) are under-counted.
+- Each recorded neighbourhood is a single geocoded point placed in one NTA, so a community that spans several areas is counted in only one.
+- All maps show what the Endangered Language Alliance has documented, not every place a language is spoken. Large languages such as Spanish or Mandarin are spoken citywide but recorded at only a few sites.

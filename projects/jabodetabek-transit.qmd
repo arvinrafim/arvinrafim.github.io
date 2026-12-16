@@ -1,5 +1,6 @@
 ---
 title: "Jabodetabek Transit Inequality : Jakarta vs Bodetabek"
+date: 2026-12-15
 format:
   html:
     page-layout: full
