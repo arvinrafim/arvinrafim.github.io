@@ -2,6 +2,7 @@
   {
     "listing": "/projects.html",
     "items": [
+      "/projects/nyc-languages.html",
       "/projects/jabodetabek-transit.html",
       "/projects/jabodetabek_urban.html",
       "/projects/foodpricemap.html",
