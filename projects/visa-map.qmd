@@ -24,6 +24,8 @@ Schengen visa. Besides the 29 Schengen member states, the visa also works for mi
 such as Andorra and Vatican City, and for countries such as Taiwan, Saudi Arabia, Mexico and
 several Balkan states.
 
+NOTES : ALWAYS CHECK THE OFFICIAL GOVERNMENT SOURCES BEFORE TRAVELING. VISA REQUIREMENTS MAY CHANGE ANYTIME WITHOUT NOTICE.
+
 ::: {#peta-visa .column-page data-src="../data/visa_indonesia.json"}
 :::
 
