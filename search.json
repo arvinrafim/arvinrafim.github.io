@@ -25,7 +25,7 @@
     "href": "projects/visa-map.html#how-it-works",
     "title": "Is Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?",
     "section": "How it works",
-    "text": "How it works\nThe data is scraped from Wikipedia with scrape_visa.py and saved as visa_indonesia.json. Each row of the table gets a category from its Visa requirement column. The “substitute visa” categories and the Schengen-visa status are read from the notes column.\npython scrape_visa.py   # refresh visa_indonesia.json\nquarto render"
+    "text": "How it works\nThe data is scraped from Wikipedia with scrape_visa.py and saved as visa_indonesia.json. Each row of the table gets a category from its Visa requirement column. The “substitute visa” categories and the Schengen-visa status are read from the notes column."
   },
   {
     "objectID": "projects/jabodetabek_urban.html",
