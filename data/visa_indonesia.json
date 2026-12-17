@@ -2552,10 +2552,13 @@
   "requirement": "Visa required",
   "stay": "",
   "notes": [
-   "Visa requirement is waived for holders of Schengen family residency permits"
+   "Gibraltar now is a part of Schengen area, therefore a Schengen visa is required to enter. Under new rule, third country nationals with UK visa can't enter Gibraltar without valid Schengen Visa"
   ],
-  "cat": "R",
-  "sch": null
+  "cat": "P",
+  "sch": {
+   "cat": "S",
+   "note": "Needs a multiple-entry Schengen visa to enter."
+  }
  },
  {
   "name": "Guernsey",
