@@ -36,7 +36,4 @@ The data is scraped from Wikipedia with `scrape_visa.py` and saved as
 column. The "substitute visa" categories and the Schengen-visa status are read from the
 notes column.
 
-```bash
-python scrape_visa.py   # refresh visa_indonesia.json
-quarto render
-```
+
