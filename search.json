@@ -28,102 +28,60 @@
     "text": "How it works\nThe data is scraped from Wikipedia with scrape_visa.py and saved as visa_indonesia.json. Each row of the table gets a category from its Visa requirement column. The “substitute visa” categories and the Schengen-visa status are read from the notes column."
   },
   {
-    "objectID": "projects/jabodetabek_urban.html",
-    "href": "projects/jabodetabek_urban.html",
-    "title": "Urban Expansion of Jabodetabek, 1975–2020",
+    "objectID": "projects/shinkansen-map.html",
+    "href": "projects/shinkansen-map.html",
+    "title": "Mapping Japan’s Shinkansen Network",
     "section": "",
-    "text": "This map shows how the built-up area of Jabodetabek grew between 1975 and 2020. Move the slider to see the extent of the city in each year. Colors show when each 200 m cell first became built-up (more than 20% of its area covered by buildings).\nData: GHSL Built-up Surface (European Commission, JRC), processed with the Google Earth Engine Python API. Boundaries: geoBoundaries (CC BY 4.0)."
+    "text": "Japan’s Shinkansen is one of the world’s best-known high-speed rail networks. This project maps each Shinkansen line and the train types that run on it."
   },
   {
-    "objectID": "projects/foodpricemap.html",
-    "href": "projects/foodpricemap.html",
-    "title": "Healthy Diet Costs and Affordability",
+    "objectID": "projects/shinkansen-map.html#overview",
+    "href": "projects/shinkansen-map.html#overview",
+    "title": "Mapping Japan’s Shinkansen Network",
     "section": "",
-    "text": "This map combines two indicators from the World Bank Food Prices for Nutrition database:\n\nCost of a healthy diet (CoHD_PPP): cost per person per day, in 2021 PPP dollars.\nPopulation unable to afford it (CoHD_headcount): as a percentage of the population.\n\nEach indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.\n\n\n\n\n\n\n  Year: \n  \n\n\n\n\n  \n    \n      \n      \n    \n  \n\n\n\n\nNotes:\n\nTertile classes are recalculated every year, so the colors show each country’s position relative to others in that year, not absolute change over time.\nThe unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see CoHD_unafford_n.\nCountry boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.\n\nSource: World Bank, Food Prices for Nutrition (July 2026 update), read directly from data/food_prices_for_nutrition.csv."
+    "text": "Japan’s Shinkansen is one of the world’s best-known high-speed rail networks. This project maps each Shinkansen line and the train types that run on it."
   },
   {
-    "objectID": "mengenalspasial.html",
-    "href": "mengenalspasial.html",
-    "title": "Mengenal Spasial",
-    "section": "",
-    "text": "Follow @mengenalspasial on instagram for updated info\nThis site is reserved for Mengenal Spasial."
+    "objectID": "projects/shinkansen-map.html#goals",
+    "href": "projects/shinkansen-map.html#goals",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Goals",
+    "text": "Goals\n\nMap all Shinkansen lines in one interactive map\nShow which train types operate on each line\nMake the map clickable: click a line to see its details"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Hi, I’m Arvin",
-    "section": "",
-    "text": "I’m a geospatial developer and researcher based in Indonesia. I work on Geographic Information Systems Data Analytics."
+    "objectID": "projects/shinkansen-map.html#data",
+    "href": "projects/shinkansen-map.html#data",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Data",
+    "text": "Data\n\nLine routes: OpenStreetMap\nTrain types: (source to be added)"
   },
   {
-    "objectID": "index.html#my-education-background",
-    "href": "index.html#my-education-background",
-    "title": "Hi, I’m Arvin",
-    "section": "My Education Background",
-    "text": "My Education Background\n\nMaster of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)\nBachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)"
+    "objectID": "projects/shinkansen-map.html#shinkansen-lines-and-train-types",
+    "href": "projects/shinkansen-map.html#shinkansen-lines-and-train-types",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Shinkansen lines and train types",
+    "text": "Shinkansen lines and train types\nTrain types as of December 2026. Inspection trains are not included.\n\n\n\n\n\n\n\nLine\nRoute\nTrain types\n\n\n\n\nTokaido\nTokyo – Shin-Osaka\nN700S; N700A\n\n\nSanyo\nShin-Osaka – Hakata\nN700S; N700A; N700; 700\n\n\nKyushu\nHakata – Kagoshima-Chuo\nN700 (7000/8000); 800\n\n\nNishi-Kyushu\nTakeo-Onsen – Nagasaki\nN700S (8000)\n\n\nTohoku\nTokyo – Shin-Aomori\nE5; H5; E6 (Komachi; coupled with E5); E8 (Tsubasa; coupled with E5); E2 (limited)\n\n\nJoetsu\nTokyo – Niigata\nE7\n\n\nHokuriku\nTokyo – Tsuruga\nE7; W7\n\n\nHokkaido\nShin-Aomori – Shin-Hakodate-Hokuto\nH5; E5\n\n\nAkita\nTokyo – Akita\nE6\n\n\nYamagata\nTokyo – Shinjo\nE8"
   },
   {
-    "objectID": "index.html#what-i-do",
-    "href": "index.html#what-i-do",
-    "title": "Hi, I’m Arvin",
-    "section": "What I do",
-    "text": "What I do\n\nSpatial data analysis with Python, GeoPandas, and DuckDB\nRemote sensing with Google Earth Engine\nCoaching students for the national Earth Science Olympiad"
+    "objectID": "projects/shinkansen-map.html#train-gallery",
+    "href": "projects/shinkansen-map.html#train-gallery",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Train gallery",
+    "text": "Train gallery\n\n\n\n\n\n\nN700S (Tokaido, Sanyo, Nishi-Kyushu). Photo: MaedaAkihiko, CC BY-SA 4.0\n\n\n\n\n\n\n\n800 series (Kyushu). Photo: MK Products, CC BY-SA 4.0\n\n\n\n\n\n\n\nE5 (Tohoku, Hokkaido). Photo: Gzzz, CC BY-SA 4.0\n\n\n\n\n\n\n\n\n\nE6 (Akita). Photo: MaedaAkihiko, CC BY-SA 4.0\n\n\n\n\n\n\n\nE7 (Joetsu, Hokuriku). Photo: Toki200, CC BY-SA 4.0\n\n\n\n\n\n\n\nE8 (Yamagata). Photo: 掬茶, CC BY-SA 4.0"
   },
   {
-    "objectID": "index.html#get-in-touch",
-    "href": "index.html#get-in-touch",
-    "title": "Hi, I’m Arvin",
-    "section": "Get in touch",
-    "text": "Get in touch\nCheck my past work on This Presentation on Google Slides.\nFind my current work on GitHub or email me at arvin.rafi.muhammad@gmail.com.\nConnect with me on LinkedIn for updates"
+    "objectID": "projects/shinkansen-map.html#workflow",
+    "href": "projects/shinkansen-map.html#workflow",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Workflow",
+    "text": "Workflow\n\n\n\n\n\n\nflowchart LR\n    A[N02 railway data&lt;br&gt;MLIT Japan] --&gt; B[Filter Shinkansen&lt;br&gt;+ Akita & Yamagata]\n    B --&gt; C[Simplify geometry&lt;br&gt;shinkansen.geojson]\n    D[train_types.csv&lt;br&gt;Dec 2026] --&gt; E[Attribute join]\n    C --&gt; E\n    E --&gt; F[Interactive map&lt;br&gt;Folium]\n    D --&gt; G[Table]"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew York - City with a Lot of Endangered Languages\n\n\n\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nJabodetabek Transit Inequality : Jakarta vs Bodetabek\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\n\n\n\n\nUrban Expansion of Jabodetabek, 1975–2020\n\n\n\nUrbanisation\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "projects/jabodetabek-transit.html",
-    "href": "projects/jabodetabek-transit.html",
-    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
-    "section": "",
-    "text": "How many people in Greater Jakarta live within walking distance of reliable public transport? This analysis measures a 1 km walk along the street network from the nearest rail station, Transjakarta stop or Mikrotrans stop, and counts the residents who are left outside.\nOn the Map, the red areas show the population that is not covered by public transport. The table below shows the numbers by city and regency. The non-shaded area is assumed that there is no population living there, such as industrial areas, forests, and water bodies. The population data is based on the 2025 population grid from the European Commission Joint Research Centre (GHS-POP R2023A).\nLoading…"
-  },
-  {
-    "objectID": "projects/jabodetabek-transit.html#results-by-city-and-regency",
-    "href": "projects/jabodetabek-transit.html#results-by-city-and-regency",
-    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
-    "section": "Results by city and regency",
-    "text": "Results by city and regency"
-  },
-  {
-    "objectID": "projects/jabodetabek-transit.html#two-scenarios",
-    "href": "projects/jabodetabek-transit.html#two-scenarios",
-    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
-    "section": "Two scenarios",
-    "text": "Two scenarios\nThe population grid has 100 m cells, while the walking area follows streets. Each cell is therefore counted in two ways:\n\nScenario 1 (upper bound of coverage): a cell counts as covered if any part of it touches the 1 km walking area.\nScenario 2 (lower bound of coverage): a cell counts as covered only if it lies entirely inside the walking area.\n\nThe true figure lies between the two."
-  },
-  {
-    "objectID": "projects/jabodetabek-transit.html#method",
-    "href": "projects/jabodetabek-transit.html#method",
-    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
-    "section": "Method",
-    "text": "Method\n\nTransit stops. Rail stations (KRL Commuter Line, MRT, LRT Jakarta, LRT Jabodebek, Whoosh Halim) from OpenStreetMap; all Transjakarta services including Mikrotrans from the official Transjakarta GTFS feed. Regional city buses (Trans Pakuan, Trans Patriot, Tayo, Trans Anggrek) are excluded because of their low ridership and frequency.\nWalking network. OpenStreetMap walkable streets (via OSMnx), excluding toll roads. Walking distance is measured along the network from the nearest stop, and the distance from each stop to the network counts toward the 1 km.\nWalking area. Reachable street segments are buffered by 50 m. Gaps fully enclosed by reachable streets and smaller than 5 ha are treated as reachable; the threshold was chosen from a sensitivity test (0, 1, 5 and 10 ha).\nPopulation. GHS-POP R2023A, epoch 2025, 100 m grid. Cells are tested on a 10 m sub-grid. The interactive map shows 100 m cells; the clickable grid aggregates them to 1 km."
-  },
-  {
-    "objectID": "projects/jabodetabek-transit.html#limitations",
-    "href": "projects/jabodetabek-transit.html#limitations",
-    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
-    "section": "Limitations",
-    "text": "Limitations\n\nResults depend on how completely OpenStreetMap maps small alleys (gang). Roads inside closed areas, such as the Halim Perdanakusuma air force complex, are not part of the public walking network.\nGHS-POP is a modelled population estimate, not a census count.\nService frequency and operating hours are not considered; a stop counts as access regardless of how often it is served."
-  },
-  {
-    "objectID": "projects/jabodetabek-transit.html#data-sources",
-    "href": "projects/jabodetabek-transit.html#data-sources",
-    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
-    "section": "Data sources",
-    "text": "Data sources\nRail stations and street network © OpenStreetMap contributors (ODbL) · Transjakarta GTFS, PT Transportasi Jakarta · GHS-POP R2023A, European Commission Joint Research Centre (CC BY 4.0)"
+    "objectID": "projects/shinkansen-map.html#map",
+    "href": "projects/shinkansen-map.html#map",
+    "title": "Mapping Japan’s Shinkansen Network",
+    "section": "Map",
+    "text": "Map\nDashed lines show the Akita and Yamagata “mini-Shinkansen”, which run on upgraded conventional lines shared with local trains.\n\n\nMake this Notebook Trusted to load map: File -&gt; Trust Notebook"
   },
   {
     "objectID": "projects/nyc-languages.html",
@@ -182,60 +140,158 @@
     "text": "Limitations\n\nGlobal speakers counts speakers worldwide, not in New York. Community size in NYC is only given as a category (Smallest to Largest).\nSome languages have no endonym in the data, so scripts such as Han (Mandarin) and Gurmukhi (Punjabi) are under-counted.\nEach recorded neighbourhood is a single geocoded point placed in one NTA, so a community that spans several areas is counted in only one.\nAll maps show what the Endangered Language Alliance has documented, not every place a language is spoken. Large languages such as Spanish or Mandarin are spoken citywide but recorded at only a few sites."
   },
   {
-    "objectID": "projects/shinkansen-map.html",
-    "href": "projects/shinkansen-map.html",
-    "title": "Mapping Japan’s Shinkansen Network",
+    "objectID": "projects/jabodetabek-transit.html",
+    "href": "projects/jabodetabek-transit.html",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
     "section": "",
-    "text": "Japan’s Shinkansen is one of the world’s best-known high-speed rail networks. This project maps each Shinkansen line and the train types that run on it."
+    "text": "How many people in Greater Jakarta live within walking distance of reliable public transport? This analysis measures a 1 km walk along the street network from the nearest rail station, Transjakarta stop or Mikrotrans stop, and counts the residents who are left outside.\nOn the Map, the red areas show the population that is not covered by public transport. The table below shows the numbers by city and regency. The non-shaded area is assumed that there is no population living there, such as industrial areas, forests, and water bodies. The population data is based on the 2025 population grid from the European Commission Joint Research Centre (GHS-POP R2023A).\nLoading…"
   },
   {
-    "objectID": "projects/shinkansen-map.html#overview",
-    "href": "projects/shinkansen-map.html#overview",
-    "title": "Mapping Japan’s Shinkansen Network",
+    "objectID": "projects/jabodetabek-transit.html#results-by-city-and-regency",
+    "href": "projects/jabodetabek-transit.html#results-by-city-and-regency",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Results by city and regency",
+    "text": "Results by city and regency"
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html#two-scenarios",
+    "href": "projects/jabodetabek-transit.html#two-scenarios",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Two scenarios",
+    "text": "Two scenarios\nThe population grid has 100 m cells, while the walking area follows streets. Each cell is therefore counted in two ways:\n\nScenario 1 (upper bound of coverage): a cell counts as covered if any part of it touches the 1 km walking area.\nScenario 2 (lower bound of coverage): a cell counts as covered only if it lies entirely inside the walking area.\n\nThe true figure lies between the two."
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html#method",
+    "href": "projects/jabodetabek-transit.html#method",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Method",
+    "text": "Method\n\nTransit stops. Rail stations (KRL Commuter Line, MRT, LRT Jakarta, LRT Jabodebek, Whoosh Halim) from OpenStreetMap; all Transjakarta services including Mikrotrans from the official Transjakarta GTFS feed. Regional city buses (Trans Pakuan, Trans Patriot, Tayo, Trans Anggrek) are excluded because of their low ridership and frequency.\nWalking network. OpenStreetMap walkable streets (via OSMnx), excluding toll roads. Walking distance is measured along the network from the nearest stop, and the distance from each stop to the network counts toward the 1 km.\nWalking area. Reachable street segments are buffered by 50 m. Gaps fully enclosed by reachable streets and smaller than 5 ha are treated as reachable; the threshold was chosen from a sensitivity test (0, 1, 5 and 10 ha).\nPopulation. GHS-POP R2023A, epoch 2025, 100 m grid. Cells are tested on a 10 m sub-grid. The interactive map shows 100 m cells; the clickable grid aggregates them to 1 km."
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html#limitations",
+    "href": "projects/jabodetabek-transit.html#limitations",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Limitations",
+    "text": "Limitations\n\nResults depend on how completely OpenStreetMap maps small alleys (gang). Roads inside closed areas, such as the Halim Perdanakusuma air force complex, are not part of the public walking network.\nGHS-POP is a modelled population estimate, not a census count.\nService frequency and operating hours are not considered; a stop counts as access regardless of how often it is served."
+  },
+  {
+    "objectID": "projects/jabodetabek-transit.html#data-sources",
+    "href": "projects/jabodetabek-transit.html#data-sources",
+    "title": "Jabodetabek Transit Inequality : Jakarta vs Bodetabek",
+    "section": "Data sources",
+    "text": "Data sources\nRail stations and street network © OpenStreetMap contributors (ODbL) · Transjakarta GTFS, PT Transportasi Jakarta · GHS-POP R2023A, European Commission Joint Research Centre (CC BY 4.0)"
+  },
+  {
+    "objectID": "projects/bali-night-lights.html",
+    "href": "projects/bali-night-lights.html",
+    "title": "Bali: before, during, and after pandemic",
     "section": "",
-    "text": "Japan’s Shinkansen is one of the world’s best-known high-speed rail networks. This project maps each Shinkansen line and the train types that run on it."
+    "text": "Bali’s economy runs on visitors. When the borders closed in 2020, the island went quiet; after they reopened, it filled up again, and many people describe it as busier than before. This page asks a simple question: can we see that from space?\nNight lights are a proxy for human activity: they capture hotels, roads, construction and street lighting together. This page uses satellite night-light data to compare Bali’s brightness before the pandemic (2019), during the pandemic (2021), and after the borders reopened (2025).\nThe maps use yearly night-light radiance from the VIIRS Day/Night Band (NASA/NOAA Suomi NPP satellite), compared across three years: 2019 (before), 2021 (during), and 2025 (after)."
   },
   {
-    "objectID": "projects/shinkansen-map.html#goals",
-    "href": "projects/shinkansen-map.html#goals",
-    "title": "Mapping Japan’s Shinkansen Network",
-    "section": "Goals",
-    "text": "Goals\n\nMap all Shinkansen lines in one interactive map\nShow which train types operate on each line\nMake the map clickable: click a line to see its details"
+    "objectID": "projects/bali-night-lights.html#night-lights-in-2019-2021-and-2025",
+    "href": "projects/bali-night-lights.html#night-lights-in-2019-2021-and-2025",
+    "title": "Bali: before, during, and after pandemic",
+    "section": "1. Night lights in 2019, 2021, and 2025",
+    "text": "1. Night lights in 2019, 2021, and 2025\nSwitch between years with the control in the top-right corner."
   },
   {
-    "objectID": "projects/shinkansen-map.html#data",
-    "href": "projects/shinkansen-map.html#data",
-    "title": "Mapping Japan’s Shinkansen Network",
+    "objectID": "projects/bali-night-lights.html#where-did-bali-get-brighter",
+    "href": "projects/bali-night-lights.html#where-did-bali-get-brighter",
+    "title": "Bali: before, during, and after pandemic",
+    "section": "2. Where did Bali get brighter?",
+    "text": "2. Where did Bali get brighter?\nChange in radiance between 2019 and 2025. Red areas are brighter in 2025; blue areas are dimmer. Pixels with almost no change are left transparent."
+  },
+  {
+    "objectID": "projects/bali-night-lights.html#hot-spots-by-desa-and-kelurahan",
+    "href": "projects/bali-night-lights.html#hot-spots-by-desa-and-kelurahan",
+    "title": "Bali: before, during, and after pandemic",
+    "section": "3. Hot spots by desa and kelurahan",
+    "text": "3. Hot spots by desa and kelurahan\nTo find where the increase is clustered, rather than just high in one place, the average change in each of Bali’s 716 desa and kelurahan was tested with the Getis-Ord Gi* statistic (8 nearest neighbours, 999 permutations). Hot spots are desa or kelurahan surrounded by neighbours with large increases; only hot spots are shown, since no significant clusters of decline were found. Click a desa or kelurahan to see its values."
+  },
+  {
+    "objectID": "projects/bali-night-lights.html#method",
+    "href": "projects/bali-night-lights.html#method",
+    "title": "Bali: before, during, and after pandemic",
+    "section": "Method",
+    "text": "Method\n\nMonthly VIIRS composites (stray-light corrected) were masked where a pixel had fewer than 3 cloud-free nights, then reduced to a yearly median.\nEach year was clipped to Bali, and change was computed as 2025 minus 2019.\nMean radiance and change were calculated for all 716 desa and kelurahan (Dukcapil boundaries, December 2019).\nHot spots of change were identified with Getis-Ord Gi* (90%, 95% and 99% confidence)."
+  },
+  {
+    "objectID": "projects/bali-night-lights.html#limitations",
+    "href": "projects/bali-night-lights.html#limitations",
+    "title": "Bali: before, during, and after pandemic",
+    "section": "Limitations",
+    "text": "Limitations\n\nNight lights are a proxy, not a count of people or visitors. They capture hotels, roads, construction and street lighting together, and cannot tell foreign residents from anyone else.\nPixels are about 460 m wide. Many desa and kelurahan in south Bali are smaller than one pixel, so neighbours can share the same values.\n2025 is affected by the rainy season: months with too few cloud-free nights were excluded before computing the yearly median."
+  },
+  {
+    "objectID": "projects/bali-night-lights.html#data",
+    "href": "projects/bali-night-lights.html#data",
+    "title": "Bali: before, during, and after pandemic",
     "section": "Data",
-    "text": "Data\n\nLine routes: OpenStreetMap\nTrain types: (source to be added)"
+    "text": "Data\n\nNight lights: VIIRS DNB monthly composites, Earth Observation Group, Colorado School of Mines, via Google Earth Engine.\nDesa and kelurahan boundaries: Dukcapil, December 2019.\nBasemap: Esri."
   },
   {
-    "objectID": "projects/shinkansen-map.html#shinkansen-lines-and-train-types",
-    "href": "projects/shinkansen-map.html#shinkansen-lines-and-train-types",
-    "title": "Mapping Japan’s Shinkansen Network",
-    "section": "Shinkansen lines and train types",
-    "text": "Shinkansen lines and train types\nTrain types as of December 2026. Inspection trains are not included.\n\n\n\n\n\n\n\nLine\nRoute\nTrain types\n\n\n\n\nTokaido\nTokyo – Shin-Osaka\nN700S; N700A\n\n\nSanyo\nShin-Osaka – Hakata\nN700S; N700A; N700; 700\n\n\nKyushu\nHakata – Kagoshima-Chuo\nN700 (7000/8000); 800\n\n\nNishi-Kyushu\nTakeo-Onsen – Nagasaki\nN700S (8000)\n\n\nTohoku\nTokyo – Shin-Aomori\nE5; H5; E6 (Komachi; coupled with E5); E8 (Tsubasa; coupled with E5); E2 (limited)\n\n\nJoetsu\nTokyo – Niigata\nE7\n\n\nHokuriku\nTokyo – Tsuruga\nE7; W7\n\n\nHokkaido\nShin-Aomori – Shin-Hakodate-Hokuto\nH5; E5\n\n\nAkita\nTokyo – Akita\nE6\n\n\nYamagata\nTokyo – Shinjo\nE8"
+    "objectID": "mengenalspasial.html",
+    "href": "mengenalspasial.html",
+    "title": "Mengenal Spasial",
+    "section": "",
+    "text": "Follow @mengenalspasial on instagram for updated info\nThis site is reserved for Mengenal Spasial."
   },
   {
-    "objectID": "projects/shinkansen-map.html#train-gallery",
-    "href": "projects/shinkansen-map.html#train-gallery",
-    "title": "Mapping Japan’s Shinkansen Network",
-    "section": "Train gallery",
-    "text": "Train gallery\n\n\n\n\n\n\nN700S (Tokaido, Sanyo, Nishi-Kyushu). Photo: MaedaAkihiko, CC BY-SA 4.0\n\n\n\n\n\n\n\n800 series (Kyushu). Photo: MK Products, CC BY-SA 4.0\n\n\n\n\n\n\n\nE5 (Tohoku, Hokkaido). Photo: Gzzz, CC BY-SA 4.0\n\n\n\n\n\n\n\n\n\nE6 (Akita). Photo: MaedaAkihiko, CC BY-SA 4.0\n\n\n\n\n\n\n\nE7 (Joetsu, Hokuriku). Photo: Toki200, CC BY-SA 4.0\n\n\n\n\n\n\n\nE8 (Yamagata). Photo: 掬茶, CC BY-SA 4.0"
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hi, I’m Arvin",
+    "section": "",
+    "text": "I’m a geospatial developer and researcher based in Indonesia. I work on Geographic Information Systems Data Analytics."
   },
   {
-    "objectID": "projects/shinkansen-map.html#workflow",
-    "href": "projects/shinkansen-map.html#workflow",
-    "title": "Mapping Japan’s Shinkansen Network",
-    "section": "Workflow",
-    "text": "Workflow\n\n\n\n\n\n\nflowchart LR\n    A[N02 railway data&lt;br&gt;MLIT Japan] --&gt; B[Filter Shinkansen&lt;br&gt;+ Akita & Yamagata]\n    B --&gt; C[Simplify geometry&lt;br&gt;shinkansen.geojson]\n    D[train_types.csv&lt;br&gt;Dec 2026] --&gt; E[Attribute join]\n    C --&gt; E\n    E --&gt; F[Interactive map&lt;br&gt;Folium]\n    D --&gt; G[Table]"
+    "objectID": "index.html#my-education-background",
+    "href": "index.html#my-education-background",
+    "title": "Hi, I’m Arvin",
+    "section": "My Education Background",
+    "text": "My Education Background\n\nMaster of Science in Urban Spatial Science, Centre for Advanced Spatial Analysis, University College London (UCL)\nBachelor of Geodesy and Geomatics Engineering, Bandung Institute of Technology (ITB)"
   },
   {
-    "objectID": "projects/shinkansen-map.html#map",
-    "href": "projects/shinkansen-map.html#map",
-    "title": "Mapping Japan’s Shinkansen Network",
-    "section": "Map",
-    "text": "Map\nDashed lines show the Akita and Yamagata “mini-Shinkansen”, which run on upgraded conventional lines shared with local trains.\n\n\nMake this Notebook Trusted to load map: File -&gt; Trust Notebook"
+    "objectID": "index.html#what-i-do",
+    "href": "index.html#what-i-do",
+    "title": "Hi, I’m Arvin",
+    "section": "What I do",
+    "text": "What I do\n\nSpatial data analysis with Python, GeoPandas, and DuckDB\nRemote sensing with Google Earth Engine\nCoaching students for the national Earth Science Olympiad"
+  },
+  {
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
+    "title": "Hi, I’m Arvin",
+    "section": "Get in touch",
+    "text": "Get in touch\nCheck my past work on This Presentation on Google Slides.\nFind my current work on GitHub or email me at arvin.rafi.muhammad@gmail.com.\nConnect with me on LinkedIn for updates"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBali: before, during, and after pandemic\n\n\n\n\n\n\n\n\n\nDec 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nUnderground, Metro or Rapid Transit?\n\n\n\n\n\n\n\n\n\nDec 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew York - City with a Lot of Endangered Languages\n\n\n\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nJabodetabek Transit Inequality : Jakarta vs Bodetabek\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\n\n\n\n\nUrban Expansion of Jabodetabek, 1975–2020\n\n\n\nUrbanisation\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "projects/foodpricemap.html",
+    "href": "projects/foodpricemap.html",
+    "title": "Healthy Diet Costs and Affordability",
+    "section": "",
+    "text": "This map combines two indicators from the World Bank Food Prices for Nutrition database:\n\nCost of a healthy diet (CoHD_PPP): cost per person per day, in 2021 PPP dollars.\nPopulation unable to afford it (CoHD_headcount): as a percentage of the population.\n\nEach indicator is split into three classes (low, medium, high) based on country tertiles for the selected year. Only countries with data for both indicators are colored. Hover over a country to see its values.\n\n\n\n\n\n\n  Year: \n  \n\n\n\n\n  \n    \n      \n      \n    \n  \n\n\n\n\nNotes:\n\nTertile classes are recalculated every year, so the colors show each country’s position relative to others in that year, not absolute change over time.\nThe unaffordability indicator is a share of the population, so countries of different sizes can be compared directly. For absolute numbers of people, see CoHD_unafford_n.\nCountry boundaries use Natural Earth at 1:110m scale. Small countries (such as Singapore, Malta and Caribbean islands) are shown as circles.\n\nSource: World Bank, Food Prices for Nutrition (July 2026 update), read directly from data/food_prices_for_nutrition.csv."
+  },
+  {
+    "objectID": "projects/jabodetabek_urban.html",
+    "href": "projects/jabodetabek_urban.html",
+    "title": "Urban Expansion of Jabodetabek, 1975–2020",
+    "section": "",
+    "text": "This map shows how the built-up area of Jabodetabek grew between 1975 and 2020. Move the slider to see the extent of the city in each year. Colors show when each 200 m cell first became built-up (more than 20% of its area covered by buildings).\nData: GHSL Built-up Surface (European Commission, JRC), processed with the Google Earth Engine Python API. Boundaries: geoBoundaries (CC BY 4.0)."
+  },
+  {
+    "objectID": "projects/urban-rail-naming.html",
+    "href": "projects/urban-rail-naming.html",
+    "title": "Underground, Metro or Rapid Transit?",
+    "section": "",
+    "text": "Cities around the world use different words for their urban rail systems. This map groups the name of every system in Wikipedia’s List of metro systems into three families:\n\nUnderground: Underground, Subway, U-Bahn (e.g. London Underground, New York City Subway, Berlin U-Bahn)\nMetro: Metro, Metrorail (e.g. Paris Metro, Delhi Metro, Moscow Metro)\nRapid transit: MRT, LRT, Rapid KL, MTR and other “rapid / mass transit” names (e.g. Singapore MRT, Jakarta MRT, Hong Kong MTR)\n\nNames with none of these words (SkyTrain, PATH, Chinese “Rail Transit”, Japanese “Line” names) are labelled other and only colour a country when it has no system in the three main families. Click a country to see its systems.\n\n\n\n\n\n\n  Colour countries by the most common name\n   by number of systems\n   by annual ridership\n\n\n\n\n\n\nMethod. Each system was classified from its English name with simple keyword rules (rapid, MRT, LRT, mass transit → rapid transit; subway, underground, U-Bahn → underground; metro → metro). BART and MARTA count as rapid transit because their full names contain “Rapid Transit”. Hong Kong and Macau are shown separately from mainland China. Switch to by annual ridership to see where a few very busy systems outweigh many smaller ones (for example Japan, South Korea and the United States)."
   },
   {
     "objectID": "services.html",

@@ -1,0 +1,66 @@
+country,iso_n3,n_systems,dominant_by_count,dominant_by_ridership,n_underground,n_metro,n_rapid,n_other
+Algeria,012,1,metro,metro,0,1,0,0
+Argentina,032,1,underground,underground,1,0,0,0
+Armenia,051,1,metro,metro,0,1,0,0
+Australia,036,1,metro,metro,0,1,0,0
+Austria,040,1,underground,underground,1,0,0,0
+Azerbaijan,031,1,metro,metro,0,1,0,0
+Bangladesh,050,1,metro,metro,0,1,0,0
+Belarus,112,1,metro,metro,0,1,0,0
+Belgium,056,1,metro,metro,0,1,0,0
+Brazil,076,8,metro,metro,0,8,0,0
+Bulgaria,100,1,metro,metro,0,1,0,0
+Canada,124,4,underground,underground,1,1,0,2
+Chile,152,1,metro,metro,0,1,0,0
+China,156,45,metro,metro,2,34,0,9
+Colombia,170,1,metro,metro,0,1,0,0
+Czech Republic,203,1,metro,metro,0,1,0,0
+Denmark,208,1,metro,metro,0,1,0,0
+Dominican Republic,214,1,metro,metro,0,1,0,0
+Ecuador,218,1,metro,metro,0,1,0,0
+Egypt,818,1,metro,metro,0,1,0,0
+Finland,246,1,metro,metro,0,1,0,0
+France,250,6,metro,metro,0,6,0,0
+Georgia,268,1,metro,metro,0,1,0,0
+Germany,276,4,underground,underground,4,0,0,0
+Greece,300,2,metro,metro,0,2,0,0
+Hong Kong,344,1,rapid,rapid,0,0,1,0
+Hungary,348,1,metro,metro,0,1,0,0
+India,356,22,metro,metro,0,21,1,0
+Indonesia,360,4,rapid,rapid,0,0,4,0
+Iran,364,6,metro,metro,0,5,0,1
+Italy,380,7,metro,metro,0,7,0,0
+Japan,392,21,underground,metro,8,2,2,9
+Kazakhstan,398,2,metro,metro,0,2,0,0
+Macau,446,1,rapid,rapid,0,0,1,0
+Malaysia,458,1,rapid,rapid,0,0,1,0
+Mexico,484,3,metro,metro,0,2,0,1
+Netherlands,528,2,metro,metro,0,2,0,0
+Nigeria,566,1,rapid,rapid,0,0,1,0
+North Korea,408,1,metro,metro,0,1,0,0
+Norway,578,1,metro,metro,0,1,0,0
+Pakistan,586,1,metro,metro,0,1,0,0
+Panama,591,1,metro,metro,0,1,0,0
+Peru,604,1,metro,metro,0,1,0,0
+Philippines,608,2,rapid,rapid,0,0,2,0
+Poland,616,1,metro,metro,0,1,0,0
+Portugal,620,1,metro,metro,0,1,0,0
+Qatar,634,1,metro,metro,0,1,0,0
+Romania,642,1,metro,metro,0,1,0,0
+Russia,643,7,metro,metro,0,7,0,0
+Saudi Arabia,682,2,metro,metro,0,2,0,0
+Singapore,702,1,rapid,rapid,0,0,1,0
+South Korea,410,8,metro,underground,2,4,0,2
+Spain,724,3,metro,metro,0,3,0,0
+Sweden,752,1,metro,metro,0,1,0,0
+Switzerland,756,1,metro,metro,0,1,0,0
+Taiwan,158,5,metro,metro,0,3,2,0
+Thailand,764,2,rapid,rapid,0,0,1,1
+Turkey,792,5,metro,metro,0,4,0,1
+Ukraine,804,3,metro,metro,0,3,0,0
+United Arab Emirates,784,1,metro,metro,0,1,0,0
+United Kingdom,826,3,underground,underground,2,0,0,1
+United States,840,16,metro,underground,3,4,3,6
+Uzbekistan,860,1,metro,metro,0,1,0,0
+Venezuela,862,3,metro,metro,0,3,0,0
+Vietnam,704,2,metro,metro,0,2,0,0
