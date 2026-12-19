@@ -1,6 +1,6 @@
 ---
-title: "Bali: before, during, and after pandemic"
-subtitle: "Reading Bali's recovery from satellite night lights, 2019–2025"
+title: "Bali: Before, During, and After Pandemic"
+subtitle: "Reading Bali's recovery from Satellite Night Lights, 2019–2025"
 date: 2026-12-19
 image: ../images/bali_tourism.jpg
 ---
