@@ -1,0 +1,168 @@
+---
+title: "Bali: before, during, and after pandemic"
+subtitle: "Reading Bali's recovery from satellite night lights, 2019–2025"
+date: 2026-12-19
+image: ../images/bali_tourism.jpg
+---
+
+```{=html}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+  .ntl-map { height: 520px; border-radius: 6px; margin: 1rem 0 2rem; background: #1a1a1a; }
+  .leaflet-image-layer { image-rendering: pixelated; }
+  .legend { background: rgba(20, 20, 20, 0.85); color: #eee; padding: 8px 10px;
+            border-radius: 4px; font: 12px/1.5 sans-serif; }
+  .legend .bar { width: 170px; height: 10px; margin: 4px 0 2px; }
+  .legend .ticks { display: flex; justify-content: space-between; }
+  .legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; vertical-align: middle; }
+</style>
+```
+
+Bali's economy runs on visitors. When the borders closed in 2020, the island went quiet; after they reopened, it filled up again, and many people describe it as busier than before. This page asks a simple question: **can we see that from space?**
+
+Night lights are a proxy for human activity: they capture hotels, roads, construction and street lighting together. This page uses satellite night-light data to compare Bali's brightness before the pandemic (2019), during the pandemic (2021), and after the borders reopened (2025).
+
+The maps use yearly night-light radiance from the VIIRS Day/Night Band (NASA/NOAA Suomi NPP satellite), compared across three years: **2019** (before), **2021** (during), and **2025** (after).
+
+## 1. Night lights in 2019, 2021, and 2025
+
+Switch between years with the control in the top-right corner.
+
+```{=html}
+<div id="map-years" class="ntl-map"></div>
+```
+
+<!-- TODO: describe what you see, e.g. which areas dimmed in 2021 and how 2025 compares with 2019. -->
+
+## 2. Where did Bali get brighter?
+
+Change in radiance between 2019 and 2025. Red areas are brighter in 2025; blue areas are dimmer. Pixels with almost no change are left transparent.
+
+```{=html}
+<div id="map-change" class="ntl-map"></div>
+```
+
+<!-- TODO: name the top districts and what they have in common. -->
+
+## 3. Hot spots by desa and kelurahan
+
+To find where the increase is *clustered*, rather than just high in one place, the average change in each of Bali's 716 *desa* and *kelurahan* was tested with the Getis-Ord Gi\* statistic (8 nearest neighbours, 999 permutations). Hot spots are desa or kelurahan surrounded by neighbours with large increases; only hot spots are shown, since no significant clusters of decline were found. Click a desa or kelurahan to see its values.
+
+```{=html}
+<div id="map-hotspots" class="ntl-map"></div>
+```
+
+<!-- TODO: summarise the hot spot clusters. -->
+
+## Method
+
+1. Monthly VIIRS composites (stray-light corrected) were masked where a pixel had fewer than 3 cloud-free nights, then reduced to a yearly median.
+2. Each year was clipped to Bali, and change was computed as 2025 minus 2019.
+3. Mean radiance and change were calculated for all 716 desa and kelurahan (Dukcapil boundaries, December 2019).
+4. Hot spots of change were identified with Getis-Ord Gi\* (90%, 95% and 99% confidence).
+
+## Limitations
+
+- **Night lights are a proxy**, not a count of people or visitors. They capture hotels, roads, construction and street lighting together, and cannot tell foreign residents from anyone else.
+- **Pixels are about 460 m wide.** Many desa and kelurahan in south Bali are smaller than one pixel, so neighbours can share the same values.
+- **2025 is affected by the rainy season**: months with too few cloud-free nights were excluded before computing the yearly median.
+
+## Data
+
+- Night lights: VIIRS DNB monthly composites, Earth Observation Group, Colorado School of Mines, via Google Earth Engine.
+- Desa and kelurahan boundaries: Dukcapil, December 2019.
+- Basemap: Esri.
+
+```{=html}
+<script>
+const DATA = '../data/bali_ntl/';
+const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/';
+
+function makeMap(id) {
+  const map = L.map(id, { scrollWheelZoom: false }).setView([-8.4, 115.2], 9);
+  L.tileLayer(ESRI + 'World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Basemap &copy; Esri', maxZoom: 16
+  }).addTo(map);
+  map.createPane('labels');
+  map.getPane('labels').style.zIndex = 650;
+  map.getPane('labels').style.pointerEvents = 'none';
+  L.tileLayer(ESRI + 'World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}', {
+    pane: 'labels', maxZoom: 16
+  }).addTo(map);
+  return map;
+}
+
+function addLegend(map, html) {
+  const ctrl = L.control({ position: 'bottomright' });
+  ctrl.onAdd = () => {
+    const div = L.DomUtil.create('div', 'legend');
+    div.innerHTML = html;
+    return div;
+  };
+  ctrl.addTo(map);
+}
+
+function gradient(title, colors, ticks) {
+  return `<b>${title}</b>
+    <div class="bar" style="background: linear-gradient(to right, ${colors.join(',')})"></div>
+    <div class="ticks">${ticks.map(t => `<span>${t}</span>`).join('')}</div>`;
+}
+
+const fmt = v => (v === null || v === undefined) ? '–' : v.toFixed(2);
+const MAGMA = ['#000004', '#3b0f70', '#8c2981', '#de4968', '#fe9f6d', '#fcfdbf'];
+const RDBU = ['#2166ac', '#67a9cf', '#f7f7f7', '#ef8a62', '#b2182b'];
+const HOTSPOT_COLORS = {
+  'Hot spot (99%)': '#b2182b',
+  'Hot spot (95%)': '#ef8a62',
+  'Hot spot (90%)': '#fddbc7',
+  'Not significant': '#888888'
+};
+
+fetch(DATA + 'bali_ntl_meta.json').then(r => r.json()).then(meta => {
+  const bounds = meta.bounds;
+
+  // Map 1: yearly night lights with a year switcher
+  const m1 = makeMap('map-years');
+  const years = {};
+  meta.years.forEach(y => {
+    years[y] = L.imageOverlay(`${DATA}bali_ntl_${y}.png`, bounds, { opacity: 0.9 });
+  });
+  years[meta.years[0]].addTo(m1);
+  L.control.layers(years, null, { collapsed: false }).addTo(m1);
+  m1.fitBounds(bounds);
+  addLegend(m1, gradient('Radiance (nW/cm²/sr)', MAGMA, ['0', '15', '30+']));
+
+  // Map 2: change 2025 − 2019
+  const m2 = makeMap('map-change');
+  L.imageOverlay(DATA + 'bali_ntl_change.png', bounds, { opacity: 0.9 }).addTo(m2);
+  m2.fitBounds(bounds);
+  addLegend(m2, gradient('Change, 2025 − 2019', RDBU, ['−10', '0', '+10']));
+});
+
+// Map 3: hot spots by desa and kelurahan
+const m3 = makeMap('map-hotspots');
+fetch(DATA + 'bali_desa_ntl.geojson').then(r => r.json()).then(geo => {
+  const layer = L.geoJSON(geo, {
+    style: f => {
+      const hot = f.properties.hotspot !== 'Not significant';
+      return {
+        fillColor: HOTSPOT_COLORS[f.properties.hotspot] || HOTSPOT_COLORS['Not significant'],
+        fillOpacity: hot ? 0.75 : 0.08,
+        color: '#444', weight: 0.4
+      };
+    },
+    onEachFeature: (f, l) => {
+      const p = f.properties;
+      l.bindPopup(`<b>${p.DESA}</b><br>${p.KECAMATAN}, ${p.KAB_KOTA}<hr style="margin:4px 0">
+        2019: ${fmt(p.ntl_2019)}<br>2021: ${fmt(p.ntl_2021)}<br>2025: ${fmt(p.ntl_2025)}<br>
+        Change: <b>${fmt(p.ntl_change)}</b><br>${p.hotspot}`);
+    }
+  }).addTo(m3);
+  m3.fitBounds(layer.getBounds());
+  const items = Object.entries(HOTSPOT_COLORS)
+    .map(([k, c]) => `<i style="background:${c}"></i>${k}`).join('<br>');
+  addLegend(m3, `<b>Gi* hot spots of change</b><br>${items}`);
+});
+</script>
+```

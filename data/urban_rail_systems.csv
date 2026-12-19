@@ -1,0 +1,236 @@
+system,city,country,opened,stations,length_km,ridership_m,ridership_year,category
+Algiers Metro,Algiers,Algeria,2011,19,18.5,46.0,2023,metro
+Buenos Aires Underground,Buenos Aires,Argentina,1913,78,56.7,192.2,2025,underground
+Yerevan Metro,Yerevan,Armenia,1981,10,12.1,26.4,2024,metro
+Sydney Metro,Sydney,Australia,2019,31,66.0,71.7,2025,metro
+Vienna U-Bahn,Vienna,Austria,1978,99,83.3,404.8,2024,underground
+Baku Metro,Baku,Azerbaijan,1967,25,40.7,223.3,2024,metro
+Dhaka Metro Rail,Dhaka,Bangladesh,2022,16,20.1,100.38,2024,metro
+Minsk Metro,Minsk,Belarus,1984,33,44.9,250.3,2024,metro
+Brussels Metro,Brussels,Belgium,1976,59,39.9,138.3,2024,metro
+Belo Horizonte Metro,Belo Horizonte,Brazil,1986,20,29.8,54.4,2019,metro
+Federal District Metro,Brasília,Brazil,2001,27,42.4,39.1,2022,metro
+Fortaleza Metro,Fortaleza,Brazil,2012,20,24.1,8.9,2022,metro
+Porto Alegre Metro,Porto Alegre,Brazil,1985,22,43.8,31.9,2022,metro
+Recife Metro,Recife,Brazil,1985,28,39.5,93.5,2019,metro
+Rio de Janeiro Metro,Rio de Janeiro,Brazil,1979,41,58.0,188.9,2023,metro
+Salvador Metro,Salvador,Brazil,2014,22,38.0,117.5,2024,metro
+São Paulo Metro,São Paulo,Brazil,1974,103,116.85,1265.0,2025,metro
+Sofia Metro,Sofia,Bulgaria,1998,50,55.0,127.2,2024,metro
+Montreal Metro,Montreal,Canada,1966,68,69.2,330.8,2024,metro
+Réseau express métropolitain,Montreal,Canada,2023,23,64.0,25.0,2026,other
+Toronto subway,Toronto,Canada,1954,70,70.5,331.8,2024,underground
+SkyTrain,Vancouver,Canada,1985,54,79.6,149.1,2024,other
+Santiago Metro,Santiago,Chile,1975,126,149.0,640.0,2024,metro
+Beijing Subway,Beijing,China,1971,410,909.0,3573.6,2025,underground
+Changchun Rail Transit,Changchun,China,2017,108,159.8,281.3,2025,other
+Changsha Metro,Changsha,China,2014,148,228.49,1012.4,2025,metro
+Changzhou Metro,Changzhou,China,2019,43,54.0,74.1,2025,metro
+Chengdu Metro,Chengdu,China,2010,363,716.37,2244.5,2025,metro
+Chongqing Rail Transit,Chongqing,China,2004,297,624.0,1498.7,2025,other
+Dalian Metro,Dalian,China,2003,100,237.7,261.3,2025,metro
+Dongguan Rail Transit,Dongguan,China,2016,39,95.26,55.3,2025,other
+Foshan Metro,Foshan,China,2010,49,98.5,191.1,2025,metro
+Fuzhou Metro,Fuzhou,China,2016,106,211.35,315.0,2025,metro
+Guangzhou Metro,Guangzhou,China,1997,317,779.9,3321.1,2025,metro
+Guiyang Metro,Guiyang,China,2017,82,149.05,286.7,2025,metro
+Hangzhou Metro,Hangzhou,China,2012,254,516.2,1501.5,2025,metro
+Harbin Metro,Harbin,China,2013,78,91.57,416.3,2025,metro
+Hefei Metro,Hefei,China,2016,204,306.8,569.3,2025,metro
+Hohhot Metro,Hohhot,China,2019,43,49.0,81.7,2025,metro
+Mass Transit Railway,Hong Kong,Hong Kong,1979,99,209.1,1714.4,2025,rapid
+Jinan Metro,Jinan,China,2019,103,182.4,133.8,2025,metro
+Jinhua Rail Transit,Jinhua,China,2022,30,107.17,48.3,2024,other
+Kunming Metro,Kunming,China,2012,103,165.85,298.6,2025,metro
+Lanzhou Metro,Lanzhou,China,2019,27,35.0,143.7,2025,metro
+Luoyang Subway,Luoyang,China,2021,33,43.6,67.4,2025,underground
+Macau Light Rapid Transit,Macau,Macau,2019,15,16.3,9.62,2025,rapid
+Nanchang Metro,Nanchang,China,2015,113,160.2,431.7,2025,metro
+Nanjing Metro,Nanjing,China,2005,272,658.1,1130.0,2025,metro
+Nanning Metro,Nanning,China,2016,95,132.0,375.6,2025,metro
+Nantong Rail Transit,Nantong,China,2022,43,60.0,48.8,2025,other
+Ningbo Rail Transit,Ningbo,China,2014,164,359.05,402.7,2025,other
+Qingdao Metro,Qingdao,China,2015,176,359.36,535.8,2025,metro
+Shanghai Metro,Shanghai,China,1993,415,889.96,3700.2,2025,metro
+Shaoxing Metro,Shaoxing,China,2021,40,65.2,45.1,2025,metro
+Shenyang Metro,Shenyang,China,2010,143,216.7,700.1,2025,metro
+Shenzhen Metro,Shenzhen,China,2004,339,642.02,3285.1,2025,metro
+Shijiazhuang Metro,Shijiazhuang,China,2017,60,76.5,189.3,2025,metro
+Suzhou Metro,Suzhou,China,2012,285,346.76,660.0,2025,metro
+Taiyuan Metro,Taiyuan,China,2020,47,52.384,101.3,2025,metro
+Taizhou Rail Transit,Taizhou,China,2022,15,52.4,12.2,2024,other
+Tianjin Metro,Tianjin,China,1984,251,401.8,668.6,2025,metro
+Ürümqi Metro,Ürümqi,China,2018,31,45.46,44.4,2025,metro
+Wenzhou Rail Transit,Wenzhou,China,2019,36,116.5,21.1,2025,other
+Wuhan Metro,Wuhan,China,2004,297,581.02,1443.8,2025,metro
+Wuhu Rail Transit,Wuhu,China,2021,36,46.2,37.5,2025,other
+Wuxi Metro,Wuxi,China,2014,94,152.3,228.0,2025,metro
+Xiamen Metro,Xiamen,China,2017,70,98.4,275.9,2025,metro
+Xi'an Metro,Xi'an,China,2011,244,423.91,1524.1,2025,metro
+Xuzhou Metro,Xuzhou,China,2019,67,95.452,119.1,2025,metro
+Zhengzhou Metro,Zhengzhou,China,2013,233,449.81,823.3,2025,metro
+Medellín Metro,Medellín,Colombia,1995,27,31.3,202.5,2025,metro
+Prague Metro,Prague,Czech Republic,1974,61,65.4,378.8,2024,metro
+Copenhagen Metro,Copenhagen,Denmark,2002,44,43.3,125.6,2024,metro
+Santo Domingo Metro,Santo Domingo,Dominican Republic,2009,38,38.6,103.4,2025,metro
+Quito Metro,Quito,Ecuador,2023,15,22.6,54.4,2024,metro
+Cairo Metro,Cairo,Egypt,1987,84,106.8,1460.0,2023,metro
+Helsinki Metro,Helsinki,Finland,1982,30,43.0,79.0,2023,metro
+Lille Metro,Lille,France,1983,60,45.0,126.1,2024,metro
+Lyon Metro,Lyon,France,1978,42,34.4,230.1,2024,metro
+Marseille Metro,Marseille,France,1977,29,22.7,76.8,2024,metro
+Paris Metro,Paris,France,1900,321,245.6,1523.0,2025,metro
+Rennes Metro,Rennes,France,2002,28,22.4,53.7,2024,metro
+Toulouse Metro,Toulouse,France,1993,37,28.2,118.3,2024,metro
+Tbilisi Metro,Tbilisi,Georgia,1966,23,27.3,78.4,2024,metro
+Berlin U-Bahn,Berlin,Germany,1902,175,155.6,554.3,2024,underground
+Hamburg U-Bahn,Hamburg,Germany,1912,93,106.0,259.4,2024,underground
+Munich U-Bahn,Munich,Germany,1971,96,95.0,452.0,2024,underground
+Nuremberg U-Bahn,Nuremberg,Germany,1972,49,38.4,114.4,2025,underground
+Athens Metro,Athens,Greece,1904,66,91.7,240.0,2024,metro
+Thessaloniki Metro,Thessaloniki,Greece,2024,18,14.38,27.0,2025,metro
+Budapest Metro,Budapest,Hungary,1896,48,39.2,382.6,2023,metro
+Agra Metro,Agra,India,2024,6,5.2,1.7,2024,metro
+Ahmedabad Metro,Ahmedabad,India,2019,54,68.23,48.4,2025,metro
+Namma Metro,Bengaluru,India,2011,88,103.6,310.49,2026,metro
+Bhopal Metro,Bhopal,India,2025,8,6.22,,,metro
+Chennai Metro,Chennai,India,2015,51,68.74,111.9,2025,metro
+Delhi Metro,Delhi,India,2002,243,375.94,2358.0,2025,metro
+Delhi–Meerut Regional Rapid Transit System,Delhi,India,2023,15,82.15,,,rapid
+Gurugram Metro,Gurgaon,India,2013,11,12.854,17.0,2024,metro
+Hyderabad Metro,Hyderabad,India,2017,57,69.2,162.06,2023,metro
+Indore Metro,Indore,India,2025,16,17.0,,,metro
+Jaipur Metro,Jaipur,India,2015,11,11.979,19.2,2025,metro
+Kanpur Metro,Kanpur,India,2021,14,16.0,,,metro
+Kochi Metro,Kochi,India,2017,25,28.125,36.5,2025,metro
+Kolkata Metro,Kolkata,India,1984,55,73.12,236.0,2025,metro
+Lucknow Metro,Lucknow,India,2017,21,22.878,26.82,2023,metro
+Mumbai Metro,Mumbai,India,2014,77,91.36,412.8,2026,metro
+Meerut Metro,Meerut,India,2026,12,23.6,,,metro
+Nagpur Metro,Nagpur,India,2019,37,38.215,40.15,2025,metro
+Navi Mumbai Metro,Navi Mumbai,India,2023,11,11.1,5.75,2025,metro
+Noida Metro,Noida,India,2019,21,29.168,20.0,2024,metro
+Patna Metro,Patna,India,2025,4,6.2,,,metro
+Pune Metro,Pune,India,2022,46,56.3,59.87,2025,metro
+Jakarta MRT,Jakarta,Indonesia,2019,13,15.7,45.5,2025,rapid
+Jakarta LRT,Jakarta,Indonesia,2019,11,12.0,1.3,2025,rapid
+Jabodebek LRT,Jakarta,Indonesia,2023,18,44.5,7.25,2023,rapid
+Palembang LRT,Palembang,Indonesia,2018,13,23.4,4.2,2024,rapid
+Isfahan Metro,Isfahan,Iran,2015,20,20.2,27.0,2023,metro
+Mashhad Urban Railway,Mashhad,Iran,2011,38,43.3,50.7,2018,other
+Shiraz Metro,Shiraz,Iran,2014,24,32.5,18.0,2018,metro
+Karaj Metro,Karaj,Iran,2023,4,10.5,,,metro
+Tabriz Metro,Tabriz,Iran,2015,18,17.2,,,metro
+Tehran Metro,Tehran,Iran,2000,132,224.6,820.0,2018,metro
+Brescia Metro,Brescia,Italy,2013,17,13.7,17.0,2023,metro
+Catania Metro,Catania,Italy,1999,12,10.5,6.5,2019,metro
+Genoa Metro,Genoa,Italy,1990,8,7.1,15.3,2018,metro
+Milan Metro,Milan,Italy,1964,125,111.8,341.0,2024,metro
+Naples Metro,Naples,Italy,1993,31,36.4,41.1,2019,metro
+Rome Metro,Rome,Italy,1955,74,62.5,161.5,2023,metro
+Turin Metro,Turin,Italy,2006,23,15.1,39.0,2024,metro
+Tōyō Rapid Railway Line,Chiba Prefecture,Japan,1996,9,16.2,56.1,2024,rapid
+Fukuoka City Subway,Fukuoka,Japan,1981,36,31.4,191.3,2024,underground
+Astram Line,Hiroshima,Japan,1994,22,18.4,24.0,2024,other
+Kobe Municipal Subway,Kobe,Japan,1977,28,38.1,112.3,2024,underground
+Kobe New Transit,Kobe,Japan,1977,18,15.1,36.5,2023,other
+Kyoto Municipal Subway,Kyoto,Japan,1981,31,31.2,146.8,2024,underground
+Nagoya Municipal Subway,Nagoya,Japan,1957,87,93.3,461.0,2024,underground
+Osaka Metro,Osaka,Japan,1933,109,141.0,935.0,2024,metro
+Kita-Osaka Kyuko Railway,Osaka,Japan,1970,6,8.4,32.8,2025,other
+New Shuttle,Saitama Prefecture,Japan,1983,13,12.7,37.1,2023,other
+Saitama Rapid Railway Line,Saitama Prefecture,Japan,2001,8,14.6,45.0,2024,rapid
+Sapporo Municipal Subway,Sapporo,Japan,1971,46,48.0,229.9,2024,underground
+Sendai Subway,Sendai,Japan,1987,29,28.7,93.2,2024,underground
+Toei Subway,Tokyo,Japan,1960,99,109.0,963.9,2024,underground
+Nippori-Toneri Liner,Tokyo,Japan,2008,13,9.7,32.9,2023,other
+Yurikamome,Tokyo,Japan,1995,16,14.7,45.6,2023,other
+Tokyo Metro,Tokyo,Japan,1927,142,195.1,2496.8,2024,metro
+Rinkai Line,Tokyo,Japan,1996,8,12.2,82.3,2024,other
+Yokohama Municipal Subway,Yokohama,Japan,1972,40,53.4,228.2,2024,underground
+Minatomirai Line,Yokohama,Japan,2004,6,4.1,78.7,2024,other
+Kanazawa Seaside Line,Yokohama,Japan,1989,14,10.6,20.8,2024,other
+Almaty Metro,Almaty,Kazakhstan,2011,12,15.4,27.1,2024,metro
+Astana Light Metro,Astana,Kazakhstan,2026,18,22.4,,,metro
+Pyongyang Metro,Pyongyang,North Korea,1973,17,22.5,36.0,2009,metro
+Busan Metro,Busan,South Korea,1985,125,139.1,246.3,2020,metro
+Daegu Metro,Daegu,South Korea,1997,91,82.9,151.4,2025,metro
+Daejeon Metro,Daejeon,South Korea,2006,22,22.6,40.0,2019,metro
+Gimpo Goldline,Gimpo,South Korea,2019,10,23.67,,,other
+Gwangju Metro,Gwangju,South Korea,2004,20,20.1,19.0,2019,metro
+Incheon Subway,Incheon,South Korea,1999,68,80.5,228.1,2024,underground
+Seoul Metropolitan Subway,Seoul,South Korea,1974,338,358.46,2710.4,2024,underground
+Shinbundang Line (Neo Trans),Seoul,South Korea,2011,16,33.4,122.5,2019,other
+Rapid KL,Kuala Lumpur,Malaysia,1996,156,241.6,330.2,2025,rapid
+SITEUR,Guadalajara,Mexico,1994,28,46.5,168.6,2024,other
+Mexico City Metro,Mexico City,Mexico,1969,163,200.9,1172.0,2024,metro
+Metrorrey,Monterrey,Mexico,1991,38,40.2,134.9,2023,metro
+Amsterdam Metro,Amsterdam,Netherlands,1977,39,41.2,110.9,2025,metro
+Rotterdam Metro,Rotterdam,Netherlands,1968,71,102.3,100.7,2024,metro
+Lagos Rail Mass Transit,Lagos,Nigeria,2023,5,13.0,3.5,2025,rapid
+Oslo Metro,Oslo,Norway,1966,101,85.0,116.0,2024,metro
+Lahore Metro,Lahore,Pakistan,2020,26,27.1,91.3,2025,metro
+Panama Metro,Panama City,Panama,2014,33,41.2,114.9,2025,metro
+Lima and Callao Metro,Lima,Peru,2011,31,39.4,171.9,2023,metro
+Manila Light Rail Transit System,Manila,Philippines,1984,38,43.5,218.2,2019,rapid
+Manila Metro Rail Transit System,Manila,Philippines,1999,13,16.9,129.0,2023,rapid
+Warsaw Metro,Warsaw,Poland,1995,39,41.2,197.3,2024,metro
+Lisbon Metro,Lisbon,Portugal,1959,56,44.2,161.8,2023,metro
+Doha Metro,Doha,Qatar,2019,37,76.0,53.0,2023,metro
+Bucharest Metro,Bucharest,Romania,1979,64,79.36,152.0,2024,metro
+Kazan Metro,Kazan,Russia,2005,11,16.8,39.4,2024,metro
+Moscow Metro,Moscow,Russia,1935,251,541.9,2288.5,2023,metro
+Nizhny Novgorod Metro,Nizhny Novgorod,Russia,1985,15,21.8,35.9,2024,metro
+Novosibirsk Metro,Novosibirsk,Russia,1986,14,15.9,86.1,2024,metro
+Saint Petersburg Metro,Saint Petersburg,Russia,1955,66,131.3,686.1,2024,metro
+Samara Metro,Samara,Russia,1987,10,12.7,12.6,2024,metro
+Yekaterinburg Metro,Yekaterinburg,Russia,1991,9,12.7,48.6,2024,metro
+Mecca Metro,Mecca,Saudi Arabia,2010,9,18.1,1.87,2025,metro
+Riyadh Metro,Riyadh,Saudi Arabia,2024,85,176.0,150.0,2025,metro
+Mass Rapid Transit,Singapore,Singapore,1987,146,246.6,1240.0,2024,rapid
+Barcelona Metro,Barcelona,Spain,1924,132,128.3,465.0,2024,metro
+Bilbao Metro,Bilbao,Spain,1995,42,45.1,104.5,2025,metro
+Madrid Metro,Madrid,Spain,1919,242,296.4,715.0,2024,metro
+Stockholm Metro,Stockholm,Sweden,1950,100,108.0,462.0,2019,metro
+Lausanne Metro,Lausanne,Switzerland,2008,14,5.9,36.0,2024,metro
+Kaohsiung Rapid Transit,Kaohsiung,Taiwan,2008,38,45.5,71.3,2025,rapid
+New Taipei Metro,New Taipei,Taiwan,2026,12,14.29,,,metro
+Taipei Metro,Taipei,Taiwan,1996,120,154.3,767.1,2025,metro
+Taichung MRT,Taichung,Taiwan,2021,18,16.7,17.2,2025,rapid
+Taoyuan Metro,Taoyuan,Taiwan,2017,22,53.1,46.6,2025,metro
+BTS Skytrain,Bangkok,Thailand,1999,64,70.05,266.7,2024,other
+Metropolitan Rapid Transit,Bangkok,Thailand,2004,109,133.0,213.1,2024,rapid
+Adana Metro,Adana,Turkey,2009,13,13.5,14.0,2011,metro
+Ankara Metro,Ankara,Turkey,1997,57,67.4,158.5,2023,metro
+Bursaray,Bursa,Turkey,2002,40,40.0,104.4,2024,other
+Istanbul Metro,Istanbul,Turkey,1989,155,265.2,688.9,2024,metro
+İzmir Metro,İzmir,Turkey,2000,24,27.0,93.8,2024,metro
+Dnipro Metro,Dnipro,Ukraine,1995,6,7.8,7.5,2018,metro
+Kharkiv Metro,Kharkiv,Ukraine,1975,27,38.7,231.1,2018,metro
+Kyiv Metro,Kyiv,Ukraine,1960,49,67.7,496.1,2018,metro
+Dubai Metro,Dubai,United Arab Emirates,2009,53,89.3,294.7,2025,metro
+Glasgow Subway,Glasgow,United Kingdom,1896,15,10.4,13.1,2024,underground
+London Underground,London,United Kingdom,1890,272,402.0,1216.0,2024,underground
+Docklands Light Railway,London,United Kingdom,1987,45,34.0,99.0,2024,other
+MARTA,Atlanta,United States,1979,38,76.6,30.4,2025,rapid
+Baltimore Metro SubwayLink,Baltimore,United States,1983,14,24.9,4.6,2025,underground
+MBTA subway,Boston,United States,1901,52,63.9,101.1,2025,underground
+"Chicago ""L""",Chicago,United States,1892,146,165.4,135.2,2025,other
+Red Line (RTA Rapid Transit),Cleveland,United States,1955,18,31.0,2.9,2025,rapid
+Skyline,Honolulu,United States,2023,13,25.9,1.7,2025,other
+Metro Rail,Los Angeles,United States,1993,19,34.31,21.0,2025,metro
+Metrorail,Miami,United States,1984,23,39.3,15.0,2025,metro
+New York City Subway,New York City,United States,1904,424,399.0,1282.0,2025,underground
+Staten Island Railway,New York City,United States,1925,21,22.5,5.4,2025,other
+PATH,New York City,United States,1908,13,22.2,64.3,2025,other
+"SEPTA Metro: L, B, M",Philadelphia,United States,1907,53,59.1,65.5,2025,metro
+PATCO Speedline,Philadelphia,United States,1936,14,22.9,5.9,2025,other
+BART,San Francisco (Bay Area),United States,1972,47,192.0,53.7,2025,rapid
+Washington Metro,"Washington, D.C.",United States,1976,98,208.0,188.5,2025,metro
+Tren Urbano,San Juan,United States,2004,16,17.2,4.4,2024,other
+Tashkent Metro,Tashkent,Uzbekistan,1977,45,70.8,270.3,2024,metro
+Caracas Metro,Caracas,Venezuela,1983,49,67.2,164.3,2025,metro
+Maracaibo Metro,Maracaibo,Venezuela,2006,6,6.5,,,metro
+Metro Valencia,Valencia,Venezuela,2006,9,6.2,,,metro
+Hanoi Metro,Hanoi,Vietnam,2021,20,21.6,20.65,2025,metro
+Ho Chi Minh City Metro,Ho Chi Minh City,Vietnam,2024,14,19.7,20.5,2025,metro

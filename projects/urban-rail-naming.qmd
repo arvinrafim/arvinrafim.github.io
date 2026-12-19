@@ -1,0 +1,166 @@
+---
+title: "Underground, Metro or Rapid Transit?"
+subtitle: "What each country calls its urban rail system"
+date: 2026-12-18
+image: ../images/urban_rail_naming.jpg
+format:
+  html:
+    page-layout: full
+---
+
+Cities around the world use different words for their urban rail systems.
+This map groups the name of every system in Wikipedia's *List of metro systems*
+into three families:
+
+- **Underground**: Underground, Subway, U-Bahn (e.g. London Underground, New York City Subway, Berlin U-Bahn)
+- **Metro**: Metro, Metrorail (e.g. Paris Metro, Delhi Metro, Moscow Metro)
+- **Rapid transit**: MRT, LRT, Rapid KL, MTR and other "rapid / mass transit" names (e.g. Singapore MRT, Jakarta MRT, Hong Kong MTR)
+
+Names with none of these words (SkyTrain, PATH, Chinese "Rail Transit", Japanese "Line" names) are labelled **other**
+and only colour a country when it has no system in the three main families.
+Click a country to see its systems.
+
+```{=html}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+
+<div id="mode">
+  Colour countries by the most common name
+  <label><input type="radio" name="mode" value="count" checked> by number of systems</label>
+  <label><input type="radio" name="mode" value="ridership"> by annual ridership</label>
+</div>
+<div id="map"></div>
+
+<style>
+  #map { height: 600px; border-radius: 6px; }
+  #mode { margin: 0 0 8px; font-size: 0.95rem; }
+  #mode label { margin-left: 12px; cursor: pointer; }
+  .legend { background: white; padding: 8px 10px; border-radius: 4px; line-height: 1.6; font-size: 13px; }
+  .legend i { display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 2px; vertical-align: -1px; }
+  .popup-table td { padding: 1px 6px 1px 0; font-size: 12px; }
+</style>
+
+<script>
+// ---- 1. Settings -------------------------------------------------------
+const COLORS = {
+  underground: "#d95f02",
+  metro: "#1b6ca8",
+  rapid: "#1a9e77",
+  other: "#9e9e9e"
+};
+const LABELS = {
+  underground: "Underground / Subway / U-Bahn",
+  metro: "Metro",
+  rapid: "Rapid transit (MRT, LRT, MTR…)",
+  other: "Other names"
+};
+// Places too small to see at world zoom get a dot as well
+const SMALL = {
+  "Singapore": [1.35, 103.82], "Hong Kong": [22.32, 114.17],
+  "Macau": [22.17, 113.55], "Qatar": [25.29, 51.53]
+};
+
+// ---- 2. Base map ---------------------------------------------------------
+const map = L.map("map", { worldCopyJump: true }).setView([25, 15], 2);
+L.tileLayer(
+  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+  { attribution: "Tiles &copy; Esri | Data: Wikipedia, List of metro systems", maxZoom: 16 }
+).addTo(map);
+
+// ---- 3. Load data ----------------------------------------------------------
+Promise.all([
+  d3.csv("../data/urban_rail_countries.csv"),
+  d3.csv("../data/urban_rail_systems.csv"),
+  d3.json("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json")
+]).then(([countries, systems, world]) => {
+
+  // Look-up tables: ISO code -> country row, country name -> list of systems
+  const byIso = new Map(countries.map(d => [d.iso_n3, d]));
+  const systemsOf = d3.group(systems, d => d.country);
+
+  const shapes = topojson.feature(world, world.objects.countries);
+
+  function unwrap(ring) {
+  let shift = 0;
+  return ring.map((p, i) => {
+    if (i > 0) {
+      const jump = p[0] - ring[i - 1][0];
+      if (jump > 180) shift -= 360;
+      if (jump < -180) shift += 360;
+    }
+    return [p[0] + shift, p[1]];
+  });
+}
+shapes.features.forEach(f => {
+  const g = f.geometry;
+  if (!g) return;
+  if (g.type === "Polygon") g.coordinates = g.coordinates.map(unwrap);
+  if (g.type === "MultiPolygon") g.coordinates = g.coordinates.map(poly => poly.map(unwrap));
+});
+  let mode = "count";
+  const category = row => mode === "count" ? row.dominant_by_count : row.dominant_by_ridership;
+
+  // Popup: one line per system
+  function popupHtml(row) {
+    const list = systemsOf.get(row.country)
+      .slice()
+      .sort((a, b) => (+b.ridership_m || 0) - (+a.ridership_m || 0))
+      .map(s => `<tr><td><i style="color:${COLORS[s.category]}">●</i> ${s.system}</td>
+                 <td>${s.city}</td>
+                 <td style="text-align:right">${s.ridership_m ? (+s.ridership_m).toLocaleString() + " M" : "–"}</td></tr>`)
+      .join("");
+    return `<b>${row.country}</b><br>Most common name: <b>${LABELS[category(row)]}</b>
+            <table class="popup-table">${list}</table>
+            <small>Ridership in millions of trips per year</small>`;
+  }
+
+  // ---- 4. Country polygons ---------------------------------------------------
+  const countryLayer = L.geoJSON(shapes, {
+    filter: f => byIso.has(f.id),
+    onEachFeature: (f, layer) => layer.bindPopup(() => popupHtml(byIso.get(f.id)), { maxWidth: 360 })
+  }).addTo(map);
+
+  // ---- 5. Dots for small places ----------------------------------------------
+  const dots = countries
+    .filter(d => SMALL[d.country])
+    .map(d => L.circleMarker(SMALL[d.country], { radius: 6, weight: 1, color: "#fff", fillOpacity: 1 })
+      .bindPopup(() => popupHtml(d), { maxWidth: 360 })
+      .addTo(map));
+
+  function restyle() {
+    countryLayer.setStyle(f => ({
+      fillColor: COLORS[category(byIso.get(f.id))],
+      fillOpacity: 0.75, color: "#fff", weight: 0.6
+    }));
+    dots.forEach((dot, i) => {
+      const row = countries.filter(d => SMALL[d.country])[i];
+      dot.setStyle({ fillColor: COLORS[category(row)] });
+    });
+  }
+  restyle();
+
+  document.querySelectorAll("input[name=mode]").forEach(input =>
+    input.addEventListener("change", e => { mode = e.target.value; restyle(); })
+  );
+
+  // ---- 6. Legend -------------------------------------------------------------
+  const legend = L.control({ position: "bottomleft" });
+  legend.onAdd = () => {
+    const div = L.DomUtil.create("div", "legend");
+    div.innerHTML = Object.keys(COLORS)
+      .map(k => `<i style="background:${COLORS[k]}"></i>${LABELS[k]}`).join("<br>");
+    return div;
+  };
+  legend.addTo(map);
+});
+</script>
+```
+
+**Method.** Each system was classified from its English name with simple keyword rules
+(*rapid, MRT, LRT, mass transit* → rapid transit; *subway, underground, U-Bahn* → underground;
+*metro* → metro). BART and MARTA count as rapid transit because their full names contain "Rapid Transit".
+Hong Kong and Macau are shown separately from mainland China.
+Switch to **by annual ridership** to see where a few very busy systems outweigh many smaller ones
+(for example Japan, South Korea and the United States).
