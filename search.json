@@ -184,49 +184,49 @@
   {
     "objectID": "projects/bali-night-lights.html",
     "href": "projects/bali-night-lights.html",
-    "title": "Bali: before, during, and after pandemic",
+    "title": "Bali: Before, During, and After Pandemic",
     "section": "",
     "text": "Bali’s economy runs on visitors. When the borders closed in 2020, the island went quiet; after they reopened, it filled up again, and many people describe it as busier than before. This page asks a simple question: can we see that from space?\nNight lights are a proxy for human activity: they capture hotels, roads, construction and street lighting together. This page uses satellite night-light data to compare Bali’s brightness before the pandemic (2019), during the pandemic (2021), and after the borders reopened (2025).\nThe maps use yearly night-light radiance from the VIIRS Day/Night Band (NASA/NOAA Suomi NPP satellite), compared across three years: 2019 (before), 2021 (during), and 2025 (after)."
   },
   {
     "objectID": "projects/bali-night-lights.html#night-lights-in-2019-2021-and-2025",
     "href": "projects/bali-night-lights.html#night-lights-in-2019-2021-and-2025",
-    "title": "Bali: before, during, and after pandemic",
+    "title": "Bali: Before, During, and After Pandemic",
     "section": "1. Night lights in 2019, 2021, and 2025",
     "text": "1. Night lights in 2019, 2021, and 2025\nSwitch between years with the control in the top-right corner."
   },
   {
     "objectID": "projects/bali-night-lights.html#where-did-bali-get-brighter",
     "href": "projects/bali-night-lights.html#where-did-bali-get-brighter",
-    "title": "Bali: before, during, and after pandemic",
+    "title": "Bali: Before, During, and After Pandemic",
     "section": "2. Where did Bali get brighter?",
     "text": "2. Where did Bali get brighter?\nChange in radiance between 2019 and 2025. Red areas are brighter in 2025; blue areas are dimmer. Pixels with almost no change are left transparent."
   },
   {
     "objectID": "projects/bali-night-lights.html#hot-spots-by-desa-and-kelurahan",
     "href": "projects/bali-night-lights.html#hot-spots-by-desa-and-kelurahan",
-    "title": "Bali: before, during, and after pandemic",
+    "title": "Bali: Before, During, and After Pandemic",
     "section": "3. Hot spots by desa and kelurahan",
     "text": "3. Hot spots by desa and kelurahan\nTo find where the increase is clustered, rather than just high in one place, the average change in each of Bali’s 716 desa and kelurahan was tested with the Getis-Ord Gi* statistic (8 nearest neighbours, 999 permutations). Hot spots are desa or kelurahan surrounded by neighbours with large increases; only hot spots are shown, since no significant clusters of decline were found. Click a desa or kelurahan to see its values."
   },
   {
     "objectID": "projects/bali-night-lights.html#method",
     "href": "projects/bali-night-lights.html#method",
-    "title": "Bali: before, during, and after pandemic",
+    "title": "Bali: Before, During, and After Pandemic",
     "section": "Method",
     "text": "Method\n\nMonthly VIIRS composites (stray-light corrected) were masked where a pixel had fewer than 3 cloud-free nights, then reduced to a yearly median.\nEach year was clipped to Bali, and change was computed as 2025 minus 2019.\nMean radiance and change were calculated for all 716 desa and kelurahan (Dukcapil boundaries, December 2019).\nHot spots of change were identified with Getis-Ord Gi* (90%, 95% and 99% confidence)."
   },
   {
     "objectID": "projects/bali-night-lights.html#limitations",
     "href": "projects/bali-night-lights.html#limitations",
-    "title": "Bali: before, during, and after pandemic",
+    "title": "Bali: Before, During, and After Pandemic",
     "section": "Limitations",
     "text": "Limitations\n\nNight lights are a proxy, not a count of people or visitors. They capture hotels, roads, construction and street lighting together, and cannot tell foreign residents from anyone else.\nPixels are about 460 m wide. Many desa and kelurahan in south Bali are smaller than one pixel, so neighbours can share the same values.\n2025 is affected by the rainy season: months with too few cloud-free nights were excluded before computing the yearly median."
   },
   {
     "objectID": "projects/bali-night-lights.html#data",
     "href": "projects/bali-night-lights.html#data",
-    "title": "Bali: before, during, and after pandemic",
+    "title": "Bali: Before, During, and After Pandemic",
     "section": "Data",
     "text": "Data\n\nNight lights: VIIRS DNB monthly composites, Earth Observation Group, Colorado School of Mines, via Google Earth Engine.\nDesa and kelurahan boundaries: Dukcapil, December 2019.\nBasemap: Esri."
   },
@@ -270,7 +270,7 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBali: before, during, and after pandemic\n\n\n\n\n\n\n\n\n\nDec 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nUnderground, Metro or Rapid Transit?\n\n\n\n\n\n\n\n\n\nDec 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew York - City with a Lot of Endangered Languages\n\n\n\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nJabodetabek Transit Inequality : Jakarta vs Bodetabek\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\n\n\n\n\nUrban Expansion of Jabodetabek, 1975–2020\n\n\n\nUrbanisation\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "A selection of my geospatial analysis work.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nBali: Before, During, and After Pandemic\n\n\n\n\n\n\n\n\n\nDec 19, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nUnderground, Metro or Rapid Transit?\n\n\n\n\n\n\n\n\n\nDec 18, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nNew York - City with a Lot of Endangered Languages\n\n\n\n\n\n\n\n\n\nDec 16, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nJabodetabek Transit Inequality : Jakarta vs Bodetabek\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\n\n\n\n\nUrban Expansion of Jabodetabek, 1975–2020\n\n\n\nUrbanisation\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 15, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nHealthy Diet Costs and Affordability\n\n\n\nFood\n\nWeb Map\n\n\n\n\n\n\n\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMapping Japan’s Shinkansen Network\n\n\n\nTransportation\n\nWeb Map\n\nPython\n\n\n\nAn interactive map of Japan’s high-speed rail lines and the train types running on each line.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nIs Indonesian passport weak because of Schengen Area? What if an Indonesian citizen has a Schengen visa?\n\n\n\nWeb Map\n\nJavaScript\n\nPython\n\n\n\nAn interactive map of visa requirements for Indonesian ordinary passport holders, with a Schengen-visa option.\n\n\n\n\n\n\nDec 6, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "projects/foodpricemap.html",
